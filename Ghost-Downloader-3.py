@@ -14,7 +14,7 @@ if TYPE_CHECKING:
     from app.platform.instance import PrimaryInstance
 
 
-def _exceptionHook(exceptionType, value, tb):
+def logUnhandledException(exceptionType, value, tb):
     from loguru import logger
     info = (exceptionType, value, tb)
     logger.opt(exception=info).error("Unhandled application exception")
@@ -25,7 +25,7 @@ def _exceptionHook(exceptionType, value, tb):
 def setupEnvironment() -> None:
     from loguru import logger
     logger.add(f"{APP_DATA_DIR}/GhostDownloader.log", rotation="512 KB", retention=5)
-    sys.excepthook = _exceptionHook
+    sys.excepthook = logUnhandledException
 
     from app.config.cfg import cfg
     from app.config.constants import VERSION
@@ -50,13 +50,6 @@ def setupEnvironment() -> None:
         os.environ["QT_ENABLE_HIGHDPI_SCALING"] = "0"
         os.environ["QT_SCALE_FACTOR"] = str(cfg.dpiScale.value)
 
-    if sys.platform == "win32":
-        from PySide6.QtGui import QFont
-        from PySide6.QtWidgets import QApplication
-        font = QFont()
-        font.setHintingPreference(QFont.HintingPreference.PreferNoHinting)
-        QApplication.setFont(font)
-
     logger.info("Ghost Downloader v{} launched", VERSION)
 
 
@@ -66,18 +59,19 @@ def startApp(application: Application, primaryInstance: PrimaryInstance, isSilen
     from app.view.dialogs.name_conflict import NameConflictPrompt
     from app.view.shell.clipboard_listener import ClipboardListener
     from app.signal_bus import signalBus
+    from app.services.market_service import MarketService
     from app.services.port_listener import ListenStatus
     from app.services.update_service import UpdateService
     from app.startup import loadResources, setupThemeColor, createEngine, deleteBackupDir, loadPacks, checkUpdateAtStartup
 
     def exceptionHook(exceptionType, value, tb):
-        _exceptionHook(exceptionType, value, tb)
+        logUnhandledException(exceptionType, value, tb)
         message = "".join(traceback.format_exception(exceptionType, value, tb)).rstrip()
         signalBus.exceptionCaught.emit(message)
 
     sys.excepthook = exceptionHook
 
-    from PySide6.QtCore import QLocale
+    from PySide6.QtCore import QLocale, Qt
     from app.platform.desktop import buildFontFamilies
     localeName = cfg.language.value
     locale = QLocale() if localeName == "Auto" else QLocale(localeName)
@@ -100,6 +94,7 @@ def startApp(application: Application, primaryInstance: PrimaryInstance, isSilen
     setupThemeColor(application)
 
     updateService = UpdateService(coroutineRunner)
+    marketService = MarketService(coroutineRunner)
 
     from app.services.plan import Plan
     plan = Plan(allCompleted=lambda: taskService.runningCount() == 0)
@@ -135,7 +130,7 @@ def startApp(application: Application, primaryInstance: PrimaryInstance, isSilen
     def createWindow() -> MainWindow:
         nonlocal window
         from app.view.windows.main_window import MainWindow
-        window = MainWindow(taskService, featureService, browserService, engine.browserListener, engine.aria2RpcListener, engine.categoryService, speedMeter, coroutineRunner, plan, updateService)
+        window = MainWindow(taskService, featureService, browserService, engine.aria2RpcService, engine.categoryService, speedMeter, coroutineRunner, plan, updateService, marketService)
         window.destroyed.connect(onWindowDestroyed)
         return window
 
@@ -173,7 +168,7 @@ def startApp(application: Application, primaryInstance: PrimaryInstance, isSilen
         engine.start()
         deleteBackupDir()
 
-        oobe = OobeWindow(browserService, engine.browserListener, coroutineRunner, featureService, engine.runtimeStatusService)
+        oobe = OobeWindow(browserService, coroutineRunner, featureService, engine.runtimeStatusService)
         def onOobePairRequestChanged(request):
             if request is not None:
                 oobe.onPairRequested(request)
@@ -222,10 +217,13 @@ def startApp(application: Application, primaryInstance: PrimaryInstance, isSilen
 
     if sys.platform != "darwin":
         signalBus.activationRequested.connect(show)
-    signalBus.exceptionCaught.connect(lambda msg: show().onExceptionCaught(msg))
-    engine.browserListener.stateChanged.connect(
+    signalBus.exceptionCaught.connect(
+        lambda msg: show().onExceptionCaught(msg),
+        Qt.ConnectionType.QueuedConnection,
+    )
+    browserService.listenStateChanged.connect(
         lambda state: state.status == ListenStatus.FAILED and show().onBrowserListenFailed(state.error))
-    engine.aria2RpcListener.stateChanged.connect(
+    engine.aria2RpcService.listenStateChanged.connect(
         lambda state: state.status == ListenStatus.FAILED and show().onAria2ListenFailed(state.error))
 
     if sys.platform == "darwin":
@@ -239,7 +237,8 @@ def startApp(application: Application, primaryInstance: PrimaryInstance, isSilen
     else:
         from app.view.shell.tray import SystemTrayIcon
         tray = SystemTrayIcon(taskService, speedMeter, show, QIcon(":/image/logo.png"), parent=application)
-        tray.show()
+        tray.setVisible(cfg.shouldShowTrayIcon.value)
+        cfg.shouldShowTrayIcon.valueChanged.connect(tray.setVisible)
     if sys.platform == "linux":
         from app.platform.taskbar import setLauncherProgress
         speedMeter.speedChanged.connect(lambda _: setLauncherProgress(taskService.overallProgress()))
@@ -288,14 +287,17 @@ def startApp(application: Application, primaryInstance: PrimaryInstance, isSilen
                 window.showPackUpdateReady(info.label)
     updateService.changed.connect(onUpdateChanged)
     checkUpdateAtStartup(updateService)
+    marketService.refresh()
 
     def onTerminated() -> None:
-        with suppress(RuntimeError):
-            application.aboutToQuit.disconnect(updateService.apply)
+        for apply in (updateService.apply, marketService.apply):
+            with suppress(RuntimeError):
+                application.aboutToQuit.disconnect(apply)
 
     application.aboutToQuit.connect(notifier.close)
     application.aboutToQuit.connect(engine.stop)
     application.aboutToQuit.connect(updateService.apply)
+    application.aboutToQuit.connect(marketService.apply)
     application.aboutToQuit.connect(coroutineRunner.stop)
     application.terminated.connect(onTerminated)
     if sys.platform == "win32":

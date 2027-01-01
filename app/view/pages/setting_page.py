@@ -112,16 +112,27 @@ class LoadingPage(QWidget):
 
 class SettingPage(QWidget):
 
-    def __init__(self, featureService, browserService, browserListener, aria2RpcListener, coroutineRunner, categoryService, taskService, updateService, parent=None):
+    def __init__(
+        self,
+        featureService,
+        browserService,
+        aria2RpcService,
+        coroutineRunner,
+        categoryService,
+        taskService,
+        updateService,
+        onOpenPacks: Callable[[str], None] | None = None,
+        parent=None,
+    ):
         super().__init__(parent)
         self._featureService = featureService
         self._browserService = browserService
-        self._browserListener = browserListener
-        self._aria2RpcListener = aria2RpcListener
+        self._aria2RpcService = aria2RpcService
         self._coroutineRunner = coroutineRunner
         self._categoryService = categoryService
         self._taskService = taskService
         self._updateService = updateService
+        self._onOpenPacks = onOpenPacks
 
         self.scrollArea = FastScrollArea(self)
         self.container = QWidget(self.scrollArea)
@@ -383,6 +394,18 @@ class SettingPage(QWidget):
                                   self.tr("下载时在菜单栏图标旁显示当前速度"),
                                   cfg.shouldShowMenuBarSpeed),
             ])
+        else:
+            personalCards.append(
+                SwitchSettingCard(FluentIcon.APPLICATION, self.tr("显示系统托盘图标"),
+                                  self.tr("关闭后可重新启动程序再次打开主窗口"),
+                                  cfg.shouldShowTrayIcon),
+            )
+        self.showMarketInNavCard = SwitchSettingCard(
+            FluentIcon.APPLICATION, self.tr("在侧边栏显示功能市场"),
+            self.tr("关闭后仍可在 关于 -> 功能包 中打开"),
+            cfg.showMarketInNav,
+        )
+        personalCards.append(self.showMarketInNavCard)
         personalCards.append(
             ComboBoxSettingCard(cfg.language, FluentIcon.LANGUAGE, self.tr("语言"),
                                 self.tr("设置界面的首选语言"),
@@ -473,8 +496,8 @@ class SettingPage(QWidget):
         addCardWidget(self.feedbackCard, self.openLogButton, spacing=8)
 
         self.packInfoCard = PrimaryPushSettingCard(
-            self.tr("查看详情"), FluentIcon.IOT, self.tr("功能包"),
-            self.tr("管理已安装的功能包"),
+            self.tr("管理功能包"), FluentIcon.IOT, self.tr("功能包"),
+            self.tr("查看、启用或卸载已安装的功能包"),
         )
         self.aboutCard = PrimaryPushSettingCard(
             self.tr("检查更新"), FluentIcon.INFO, self.tr("关于"),
@@ -515,8 +538,8 @@ class SettingPage(QWidget):
         cfg.browserExtensionPairToken.valueChanged.connect(self._refreshPairTokenCard)
         cfg.shouldAutoSelectBrowserPort.valueChanged.connect(self._onAutoSelectPortChanged)
         self._browserService.connectionChanged.connect(self._refreshBrowserStatus, owner=self)
-        self._browserListener.stateChanged.connect(self._refreshBrowserStatus, owner=self)
-        self._aria2RpcListener.stateChanged.connect(self._refreshAria2Status, owner=self)
+        self._browserService.listenStateChanged.connect(self._refreshBrowserStatus, owner=self)
+        self._aria2RpcService.listenStateChanged.connect(self._refreshAria2Status, owner=self)
         if sys.platform == "darwin":
             cfg.shouldShowDockIcon.valueChanged.connect(self.showDockSpeedCard.setEnabled)
         cfg.noticeStyle.valueChanged.connect(self._onNoticeStyleChanged)
@@ -534,7 +557,8 @@ class SettingPage(QWidget):
             self.urlSchemeCard.checkedChanged.connect(self._onUrlSchemeChanged)
         self.autoRunCard.checkedChanged.connect(self._onRunAtLoginChanged)
         self.commandLineToolCard.clicked.connect(self._onCommandLineToolClicked)
-        self.packInfoCard.clicked.connect(self._onPackInfoClicked)
+        if self._onOpenPacks is not None:
+            self.packInfoCard.clicked.connect(lambda: self._onOpenPacks("installed"))
         self.aboutCard.clicked.connect(self._onAboutCardClicked)
         self.feedbackCard.clicked.connect(lambda: QDesktopServices.openUrl(QUrl(FEEDBACK_URL)))
         self.openLogButton.clicked.connect(self._onOpenLogClicked)
@@ -584,22 +608,26 @@ class SettingPage(QWidget):
                       duration=3000, position=InfoBarPosition.BOTTOM_RIGHT, parent=self.window())
 
     def _refreshBrowserStatus(self, *_) -> None:
-        state = self._browserListener.state
-        installType, version = self._browserService.connectionSummary
+        state = self._browserService.listenState
+        sessions = self._browserService.sessions
         if state.status == ListenStatus.OFF:
             text = self.tr("接收来自浏览器的下载信息，请安装浏览器扩展后使用")
         elif state.status == ListenStatus.FAILED:
             text = toLocalizedError(state.error)
-        elif not installType:
+        elif not sessions:
             text = self.tr("未连接")
-        elif installType == "development":
-            text = self.tr("已连接 v{} (桌面端自管理)").format(version)
         else:
-            text = self.tr("已连接 v{} (商店安装)").format(version)
+            session = sessions[0]
+            if session.installType == "development":
+                text = self.tr("已连接 v{} (桌面端自管理)").format(session.version) if session.version else self.tr("已连接 (桌面端自管理)")
+            elif session.installType:
+                text = self.tr("已连接 v{} (商店安装)").format(session.version) if session.version else self.tr("已连接 (商店安装)")
+            else:
+                text = self.tr("已连接 v{}").format(session.version) if session.version else self.tr("已连接")
         self.browserEnableCard.setContent(text)
 
     def _refreshAria2Status(self, *_) -> None:
-        state = self._aria2RpcListener.state
+        state = self._aria2RpcService.listenState
         if state.status == ListenStatus.OFF:
             text = self.tr("兼容 Aria2 JSON-RPC 协议，可接收外部工具发送的下载链接")
         elif state.status == ListenStatus.FAILED:
@@ -681,12 +709,6 @@ class SettingPage(QWidget):
         QApplication.instance().aboutToQuit.connect(lambda: migrate(target))
         QApplication.instance().quit()
 
-    def _onPackInfoClicked(self) -> None:
-        from app.view.dialogs.pack_info import PackInfoDialog
-        dialog = PackInfoDialog(self._featureService.packs, self._updateService, self.window())
-        dialog.exec()
-        dialog.deleteLater()
-
     def _onAboutCardClicked(self) -> None:
         from app.services.update_service import UpdateState
 
@@ -748,11 +770,13 @@ class SettingPage(QWidget):
 
 
 def createSettingPage(
-    featureService, browserService, browserListener, aria2RpcListener,
-    coroutineRunner, categoryService, taskService, updateService, parent=None,
+    featureService, browserService, aria2RpcService,
+    coroutineRunner, categoryService, taskService, updateService,
+    onOpenPacks: Callable[[str], None] | None = None, parent=None,
 ) -> QWidget:
     page = SettingPage(
-        featureService, browserService, browserListener, aria2RpcListener,
+        featureService, browserService, aria2RpcService,
         coroutineRunner, categoryService, taskService, updateService,
+        onOpenPacks=onOpenPacks,
     )
     return LoadingPage(page, page.buildSteps(), parent=parent)

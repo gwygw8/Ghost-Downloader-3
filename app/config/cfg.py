@@ -7,7 +7,6 @@ from enum import Enum
 from pathlib import Path
 from re import compile
 from urllib.parse import urlsplit
-from urllib.request import getproxies
 
 from app.config.serializers import PathSerializer
 from app.config.paths import APP_DATA_DIR, DOWNLOAD_DIR
@@ -27,6 +26,7 @@ from qfluentwidgets import (
 )
 
 from app.platform.android import IS_ANDROID
+from app.platform.proxy import loadSystemProxies
 
 BASE_HEADERS = {
     "accept-encoding": "deflate, br, gzip",
@@ -130,9 +130,7 @@ class StringListValidator(ConfigValidator):
         return isinstance(value, list) and all(isinstance(i, str) for i in value)
 
     def correct(self, value) -> list:
-        if not isinstance(value, list):
-            return []
-        return [i for i in value if isinstance(i, str)]
+        return [i for i in value if isinstance(i, str)] if isinstance(value, list) else []
 
 
 class CategoryListValidator(ConfigValidator):
@@ -190,9 +188,7 @@ class IdentityPresetListValidator(ConfigValidator):
         return isinstance(value, list) and all(self._isValidPreset(item) for item in value)
 
     def correct(self, value) -> list:
-        if not isinstance(value, list):
-            return []
-        return [item for item in value if self._isValidPreset(item)]
+        return [item for item in value if self._isValidPreset(item)] if isinstance(value, list) else []
 
 
 class HeadersValidator(ConfigValidator):
@@ -220,6 +216,23 @@ class HeadersPresetListValidator(ConfigValidator):
     def correct(self, value) -> list:
         presets = [i for i in value if self._isValid(i)] if isinstance(value, list) else []
         return presets or [{"name": N("Presets", "默认"), "headers": dict(BASE_HEADERS)}]
+
+
+class MarketRegistryListValidator(ConfigValidator):
+    def _isValid(self, item) -> bool:
+        return (
+            isinstance(item, dict)
+            and isinstance(item.get("id"), str) and bool(item["id"])
+            and isinstance(item.get("isEnabled", True), bool)
+            and isinstance(item.get("name", ""), str)
+            and isinstance(item.get("url", ""), str)
+        )
+
+    def validate(self, value) -> bool:
+        return isinstance(value, list) and all(self._isValid(item) for item in value)
+
+    def correct(self, value) -> list:
+        return [item for item in value if self._isValid(item)] if isinstance(value, list) else []
 
 
 class Config(QConfig):
@@ -276,7 +289,7 @@ class Config(QConfig):
     shouldAutoSelectBrowserPort = ConfigItem("Browser", "AutoSelectPort", True, BoolValidator())
     browserExtensionPort = RangeConfigItem("Browser", "Port", 14370, RangeValidator(1024, 65535))
     shouldDraftTakenDownload = OptionsConfigItem(
-        "Browser", "EnableRaiseWindowWhenReceiveMsg", False, OptionsValidator([False, True])
+        "Browser", "EnableRaiseWindowWhenReceiveMsg", True, OptionsValidator([False, True])
     )
     isUrlSchemeRegistered = ConfigItem("Browser", "UrlSchemeRegistered", True, BoolValidator())
 
@@ -305,6 +318,8 @@ class Config(QConfig):
         shouldShowDockIcon = ConfigItem("Personalization", "ShowDockIcon", True, BoolValidator())
         shouldShowDockSpeed = ConfigItem("Personalization", "ShowDockSpeed", True, BoolValidator())
         shouldShowMenuBarSpeed = ConfigItem("Personalization", "ShowMenuBarSpeed", True, BoolValidator())
+    else:
+        shouldShowTrayIcon = ConfigItem("Personalization", "ShowTrayIcon", True, BoolValidator())
     language = LanguageConfigItem("Personalization", "Language", "Auto", restart=True)
 
     # 软件
@@ -337,6 +352,7 @@ class Config(QConfig):
     # UI 状态
     expandedSettingGroups = ConfigItem("UI", "ExpandedSettingGroups", [], StringListValidator())
     settingGroupOrder = ConfigItem("UI", "SettingGroupOrder", [], StringListValidator())
+    isDraftPinned = ConfigItem("UI", "DraftPinned", False, BoolValidator())
 
     # 网络
     clientProfile = ConfigItem("Network", "ClientProfile", "auto", ClientProfileValidator())
@@ -354,6 +370,16 @@ class Config(QConfig):
           "userAgent": "pan.baidu.com", "hosts": ["*.pcs.baidu.com"],
           "isEnabled": True}],
         IdentityPresetListValidator(), JsonConfigSerializer(list, list),
+    )
+
+    # 功能包与市场
+    disabledPacks = ConfigItem("FeaturePack", "DisabledPacks", [], StringListValidator())
+    showMarketInNav = ConfigItem("Market", "ShowInNav", True, BoolValidator())
+    autoUpdateMarketPacks = ConfigItem("Market", "AutoUpdate", False, BoolValidator())
+    useMarketGitHubMirror = ConfigItem("Market", "UseGitHubMirror", True, BoolValidator())
+    marketRegistries = ConfigItem(
+        "Market", "Registries", [],
+        MarketRegistryListValidator(), JsonConfigSerializer(list, list),
     )
 
     def set(self, item, value, save=True, copy=True):
@@ -384,23 +410,11 @@ def currentHeaders() -> dict:
     return dict(cfg.headersPresets.value[currentHeadersPresetIndex()]["headers"])
 
 
-def toProxyUrl(url: str) -> str:
-    if "://" not in url:
-        return "http://" + url
-    if url.startswith("socks://"):
-        return "socks5://" + url[len("socks://"):]
-    return url
-
-
 def proxy(schemes: frozenset[str] | None = None) -> str | None:
-    if cfg.proxyServer.value == "Off":
+    value = cfg.proxyServer.value
+    if value == "Off":
         return None
-    if cfg.proxyServer.value == "Auto":
-        system = getproxies()
-        url = next((toProxyUrl(system[key]) for key in ("http", "https", "socks") if system.get(key)), None)
-    else:
-        server = str(cfg.proxyServer.value).strip()
-        url = toProxyUrl(server) if server else None
-    if url and schemes is not None and urlsplit(url).scheme not in schemes:
-        return None
-    return url
+    candidates = loadSystemProxies() if value == "Auto" else ((value,) if value else ())
+    if schemes is None:
+        return candidates[0] if candidates else None
+    return next((url for url in candidates if urlsplit(url).scheme in schemes), None)

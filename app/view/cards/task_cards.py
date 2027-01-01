@@ -424,8 +424,7 @@ class TaskCard(CardWidget):
         self.refresh()
 
     def _openDrawer(self) -> None:
-        from app.view.dialogs.task_drawer import TaskDrawer
-        TaskDrawer(self._task, self._taskService, self._featureService, self._categoryService, self.window()).show()
+        self._featureService.createTaskDrawer(self._task, self.window()).show()
 
     def setSelectionMode(self, enter: bool) -> None:
         self._isSelectionMode = enter
@@ -455,11 +454,11 @@ class TaskCard(CardWidget):
         menu.addSeparator()
 
         copyUrl = Action(FluentIcon.COPY, self.tr("复制下载链接"), self)
-        copyUrl.triggered.connect(lambda: QApplication.instance().clipboardListener.setUrls([self._task.url]))
+        copyUrl.triggered.connect(lambda: QApplication.instance().clipboardListener.setText(self._task.url))
         menu.addAction(copyUrl)
 
         if self._task.canEdit and self._task.status != TaskStatus.COMPLETED:
-            edit = Action(FluentIcon.EDIT, self.tr("编辑任务参数..."), self)
+            edit = Action(FluentIcon.SETTING, self.tr("编辑任务参数..."), self)
             edit.triggered.connect(self._onEditClicked)
             menu.addAction(edit)
 

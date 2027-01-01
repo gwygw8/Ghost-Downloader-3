@@ -11,6 +11,15 @@
   <tbody>
     <tr>
       <td align="center" valign="middle" width="346">
+        <a href="https://timidata.com/?utm_source=xiaoyouchr&amp;utm_medium=referral&amp;utm_campaign=xiaoyouchr"><img width="320" alt="TimiData AD" src=".github/assets/ad/TimiData.webp" /></a>
+      </td>
+      <td valign="middle">
+        <a href="https://timidata.com/?utm_source=xiaoyouchr&amp;utm_medium=referral&amp;utm_campaign=xiaoyouchr">TimiData</a> – Reliable Global Residential Proxies<br />
+        Access global residential IPs for cross-region downloads, web scraping, and automation. Enjoy non-expiring traffic, flexible rotating and sticky sessions, precise location targeting, and HTTP/SOCKS5 support. Residential proxies start at just $0.2/GB, with flexible plans to suit different workloads. Start your free trial today!
+      </td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle" width="346">
         <a href="https://www.swiftproxy.net/?ref=GhostDownloader"><img width="320" alt="Swiftproxy AD" src=".github/assets/ad/Swiftproxy.webp" /></a>
       </td>
       <td valign="middle">
@@ -23,7 +32,20 @@
         <a href="https://ipstar.io/?referrer=ghost"><img width="320" alt="IPStar AD" src=".github/assets/ad/IPStar.webp" /></a>
       </td>
       <td valign="middle">
-        <a href="https://ipstar.io/?referrer=ghost">IPStar</a> is a professional provider of global residential IP proxy solutions. We own legally sourced, clean residential IP resources across more than 190 countries and regions worldwide, with a total pool of over 90 million IPs that is continuously updated. Our proxy IPs are 100% genuine residential IPs, delivering stable and reliable service with a request success rate above 99.9%, and supporting ultra-high concurrency. We are compatible with standard SOCKS5 and HTTP(S) protocols. With affordable pricing and traffic that never expires after purchase, IPStar is the ideal choice for big data scraping, large-scale cross-region downloading, e-commerce operations, and other automation tasks. Recharge now to enjoy an extra bonus of up to 8%.
+        <a href="https://ipstar.io/?referrer=ghost">IPStar</a> – Global residential proxies for seamless downloads, web scraping, and automation. Access 90M+ genuine residential IPs across 190+ countries with 99.9%+ success rates and HTTP(S)/SOCKS5 support.<br />
+        ✅ Rotating Residential Proxies from $0.33/GB<br />
+        ✅ Static Residential Proxies from $0.60/IP<br />
+        ✅ Non-expiring traffic &amp; free trial<br />
+        🎁 Up to 8% recharge bonus + extra 5% on wallet top-ups<br />
+        <a href="https://ipstar.io/?referrer=ghost">Get Started with IPStar →</a>
+      </td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle" width="346">
+        <a href="https://flewip.com/?utm_source=ghost-downloader-3&amp;utm_medium=referral&amp;utm_campaign=ghost-downloader-3"><img width="320" alt="FlewIP AD" src=".github/assets/ad/FlewIP.webp" /></a>
+      </td>
+      <td valign="middle">
+        <a href="https://flewip.com/?utm_source=ghost-downloader-3&amp;utm_medium=referral&amp;utm_campaign=ghost-downloader-3">FlewIP</a> offers a vast pool of proxy IPs across 190+ countries and regions, with residential proxies starting at just $0.18/GB and static ISP proxies at only $5/IP/month. With automatic IP rotation and sticky sessions, FlewIP helps ensure stable, high-speed downloads at lower costs for Ghost Downloader 3 users. <a href="https://flewip.com/?utm_source=ghost-downloader-3&amp;utm_medium=referral&amp;utm_campaign=ghost-downloader-3">Try it for free!</a>
       </td>
     </tr>
   </tbody>
@@ -178,7 +200,7 @@ Thanks to all contributors who have participated in this project!
           <br />
           <sub><b>XiaoYouChR</b></sub></a>
         <br />
-        <sub><b>325283 words</b></sub>
+        <sub><b>327765 words</b></sub>
       </td>
       <td align="center" valign="top">
         <a href="https://crowdin.com/profile/hzzmonet"><img alt="logo" style="width: 64px" src="https://crowdin-static.cf-downloads.crowdin.com/avatar/17541058/medium/6d2519b5176d5dc224526a18f945002e.jpeg" />
@@ -199,6 +221,15 @@ Thanks to all contributors who have participated in this project!
         <sub><b>7621 words</b></sub>
       </td>
       <td align="center" valign="top">
+        <a href="https://crowdin.com/profile/Havokdan"><img alt="logo" style="width: 64px" src="https://crowdin-static.cf-downloads.crowdin.com/avatar/12607851/medium/a1ec7e6a771c303892d82c92015a3641_default.png" />
+          <br />
+          <sub><b>Daniel Neves</b></sub>
+          <br />
+          <sub><b>(Havokdan)</b></sub></a>
+        <br />
+        <sub><b>7620 words</b></sub>
+      </td>
+      <td align="center" valign="top">
         <a href="https://crowdin.com/profile/oocr"><img alt="logo" style="width: 64px" src="https://crowdin-static.cf-downloads.crowdin.com/avatar/18002969/medium/8dc2d6ceade5dc57fd4fccc62d874db0.jpeg" />
           <br />
           <sub><b>CHEONG-KYUN</b></sub>
@@ -208,27 +239,13 @@ Thanks to all contributors who have participated in this project!
         <sub><b>6913 words</b></sub>
       </td>
       <td align="center" valign="top">
-        <a href="https://crowdin.com/profile/Havokdan"><img alt="logo" style="width: 64px" src="https://crowdin-static.cf-downloads.crowdin.com/avatar/12607851/medium/a1ec7e6a771c303892d82c92015a3641_default.png" />
+        <a href="https://crowdin.com/profile/bovirus"><img alt="logo" style="width: 64px" src="https://crowdin-static.cf-downloads.crowdin.com/avatar/11607/medium/51d26f62d2e3824f7bbc08277fd1a885_default.png" />
           <br />
-          <sub><b>Daniel Neves</b></sub>
+          <sub><b>ROBERTO BORIOTTI</b></sub>
           <br />
-          <sub><b>(Havokdan)</b></sub></a>
+          <sub><b>(bovirus)</b></sub></a>
         <br />
-        <sub><b>5634 words</b></sub>
-      </td>
-      <td align="center" valign="top">
-        <a href="https://crowdin.com/profile/i0ntempest"><img alt="logo" style="width: 64px" src="https://crowdin-static.cf-downloads.crowdin.com/avatar/17636930/medium/f6bf4e67c7b87221f2e7e04345f8c6b2.jpeg" />
-          <br />
-          <sub><b>i0ntempest</b></sub></a>
-        <br />
-        <sub><b>2351 words</b></sub>
-      </td>
-      <td align="center" valign="top">
-        <a href="https://crowdin.com/profile/ReM2812"><img alt="logo" style="width: 64px" src="https://crowdin-static.cf-downloads.crowdin.com/avatar/17626502/medium/8d12a395a224c0f9d5546a8e5621186c.jpg" />
-          <br />
-          <sub><b>ReM2812</b></sub></a>
-        <br />
-        <sub><b>1010 words</b></sub>
+        <sub><b>3286 words</b></sub>
       </td>
       <td align="center" valign="top">
         <a href="https://crowdin.com/profile/hoanghuy309"><img alt="logo" style="width: 64px" src="https://crowdin-static.cf-downloads.crowdin.com/avatar/16083826/medium/409c731780c82e349d5e2570c5c7191f.png" />
@@ -237,10 +254,24 @@ Thanks to all contributors who have participated in this project!
           <br />
           <sub><b>(hoanghuy309)</b></sub></a>
         <br />
-        <sub><b>995 words</b></sub>
+        <sub><b>3121 words</b></sub>
+      </td>
+      <td align="center" valign="top">
+        <a href="https://crowdin.com/profile/i0ntempest"><img alt="logo" style="width: 64px" src="https://crowdin-static.cf-downloads.crowdin.com/avatar/17636930/medium/f6bf4e67c7b87221f2e7e04345f8c6b2.jpeg" />
+          <br />
+          <sub><b>i0ntempest</b></sub></a>
+        <br />
+        <sub><b>2476 words</b></sub>
       </td>
     </tr>
     <tr>
+      <td align="center" valign="top">
+        <a href="https://crowdin.com/profile/ReM2812"><img alt="logo" style="width: 64px" src="https://crowdin-static.cf-downloads.crowdin.com/avatar/17626502/medium/8d12a395a224c0f9d5546a8e5621186c.jpg" />
+          <br />
+          <sub><b>ReM2812</b></sub></a>
+        <br />
+        <sub><b>1010 words</b></sub>
+      </td>
       <td align="center" valign="top">
         <a href="https://crowdin.com/profile/ryuuDre"><img alt="logo" style="width: 64px" src="https://crowdin-static.cf-downloads.crowdin.com/avatar/18000817/medium/27dc57e2949e8cebf51ef86794abc1f3.png" />
           <br />
@@ -299,7 +330,6 @@ Copyright © 2023-2026 XiaoYouChR.
 ## References
 
 * [aioftp](https://github.com/aio-libs/aioftp) Ftp client/server for asyncio
-* [cat-catch](https://github.com/xifangczy/cat-catch) Browser Resource Sniffing Extension
 * [desktop-notifier](https://github.com/samschott/desktop-notifier) Python library for cross-platform desktop notifications
 * [FFmpeg](https://ffmpeg.org/) A complete, cross-platform solution to record, convert and stream audio and video
 * [Kelpie](https://github.com/XiaoYouChR/Kelpie) The eD2k download engine behind Ghost Downloader's eD2k support
@@ -309,11 +339,11 @@ Copyright © 2023-2026 XiaoYouChR.
 * [Nuitka](https://github.com/Nuitka/Nuitka) The Python compiler
 * [PyQt-Fluent-Widgets](https://github.com/zhiyiYo/PyQt-Fluent-Widgets) Powerful, extensible, and elegant Fluent Design-style widget library
 * [PySide6](https://github.com/PySide/pyside-setup) The official Python module
-* [QuickJS-NG](https://github.com/quickjs-ng/quickjs) A small and embeddable JavaScript engine
+* [QuickJS-NG](https://github.com/quickjs-ng/quickjs) Embedded JavaScript runtime used for YouTube video extraction
 * [uvloop](https://github.com/MagicStack/uvloop) Ultra fast asyncio event loop
 * [winloop](https://github.com/Vizonex/Winloop) An alternative to uvloop for Windows
 * [wreq](https://github.com/0x676e67/wreq-python) An ergonomic Python HTTP client with TLS fingerprint emulation
-* [yt-dlp](https://github.com/yt-dlp/yt-dlp) A feature-rich command-line audio/video downloader
+* [yt-dlp](https://github.com/yt-dlp/yt-dlp) Used exclusively for YouTube video extraction in Ghost Downloader
 
 ## Acknowledgments
 

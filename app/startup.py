@@ -66,7 +66,6 @@ def createEngine(application: Application) -> Engine:
     from PySide6.QtCore import QFileSystemWatcher, QTimer
     from shiboken6 import isValid
     from app.engine import Engine
-    from app.config.paths import APP_DATA_DIR
     from app.platform.desktop import deleteRecoverably, loadCrx
     from app.services.coroutine_runner import CoroutineRunner
 
@@ -80,8 +79,7 @@ def createEngine(application: Application) -> Engine:
         loop=new_event_loop(),
     )
     coroutineRunner.start()
-    return Engine(coroutineRunner, QFileSystemWatcher(), loadCrx, APP_DATA_DIR / "browser_extension",
-                  deleteRecoverably)
+    return Engine(coroutineRunner, QFileSystemWatcher(), loadCrx, deleteRecoverably)
 
 
 def deleteBackupDir() -> None:
@@ -96,19 +94,20 @@ def deleteBackupDir() -> None:
 
 
 def loadPacks(featureService: FeatureService, coroutineRunner: CoroutineRunner, speedMeter: SpeedMeter) -> None:
+    from app.config.cfg import cfg
+    from app.config.paths import FEATURES_DIR, MARKET_FEATURES_DIR, SEED_FEATURES_DIR
+    from app.loader import installPendingPacks, seedPacks
     from app.models.pack import PackServices
-    from app.services.update_service import installPendingPacks
-    from app.config.paths import FEATURES_DIR, SEED_FEATURES_DIR
-    from app.loader import seedPacks
 
     installPendingPacks(FEATURES_DIR)
     seedPacks(SEED_FEATURES_DIR, FEATURES_DIR)
+    installPendingPacks(MARKET_FEATURES_DIR)
 
-    services = PackServices(
-        coroutineRunner=coroutineRunner,
-        speedMeter=speedMeter,
+    featureService.load(
+        PackServices(coroutineRunner=coroutineRunner, speedMeter=speedMeter),
+        featuresDirs=(FEATURES_DIR, MARKET_FEATURES_DIR),
+        disabled=cfg.disabledPacks.value,
     )
-    featureService.load(services)
 
 
 def checkUpdateAtStartup(updateService: UpdateService) -> None:

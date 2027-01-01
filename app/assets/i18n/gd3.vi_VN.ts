@@ -4,82 +4,82 @@
   <context>
     <name>AdvancedOptionsPage</name>
     <message>
-      <location filename="../../view/windows/oobe_window.py" line="654"/>
+      <location filename="../../view/windows/oobe_window.py" line="653"/>
       <source>更多选项</source>
       <translation>Tùy Chọn Khác</translation>
     </message>
     <message>
-      <location filename="../../view/windows/oobe_window.py" line="655"/>
+      <location filename="../../view/windows/oobe_window.py" line="654"/>
       <source>按需开启以下功能，也可以稍后在设置中修改</source>
       <translation>Bật các tùy chọn dưới đây khi cần, bạn có thể thay đổi sau trong cài đặt</translation>
     </message>
     <message>
-      <location filename="../../view/windows/oobe_window.py" line="664"/>
+      <location filename="../../view/windows/oobe_window.py" line="663"/>
       <source>复制下载链接时由本程序接管</source>
       <translation>Tự động bắt liên kết tải khi bạn sao chép</translation>
     </message>
     <message>
-      <location filename="../../view/windows/oobe_window.py" line="668"/>
+      <location filename="../../view/windows/oobe_window.py" line="667"/>
       <source>自动分类保存</source>
       <translation>Tự động phân loại khi lưu</translation>
     </message>
     <message>
-      <location filename="../../view/windows/oobe_window.py" line="669"/>
+      <location filename="../../view/windows/oobe_window.py" line="668"/>
       <source>按文件类型自动保存到 视频、音频、文档 等子文件夹</source>
       <translation>Tự động lưu tệp vào các thư mục con (Video, Âm thanh, Tài liệu, v.v.) theo loại tệp</translation>
     </message>
     <message>
-      <location filename="../../view/windows/oobe_window.py" line="674"/>
+      <location filename="../../view/windows/oobe_window.py" line="673"/>
       <source>关联文件类型</source>
       <translation>Liên kết loại tệp</translation>
     </message>
     <message>
-      <location filename="../../view/windows/oobe_window.py" line="675"/>
+      <location filename="../../view/windows/oobe_window.py" line="674"/>
       <source>双击 .torrent 等文件时用 Ghost Downloader 打开</source>
       <translation>Mở tệp .torrent và các định dạng hỗ trợ bằng Ghost Downloader</translation>
     </message>
     <message>
-      <location filename="../../view/windows/oobe_window.py" line="679"/>
+      <location filename="../../view/windows/oobe_window.py" line="678"/>
       <source>处理协议链接</source>
       <translation>Liên kết giao thức đặc biệt</translation>
     </message>
     <message>
-      <location filename="../../view/windows/oobe_window.py" line="680"/>
+      <location filename="../../view/windows/oobe_window.py" line="679"/>
       <source>点击 Magnet/eD2k/FTP 链接时唤起 Ghost Downloader</source>
       <translation>Mở Ghost Downloader khi nhấp vào liên kết Magnet/eD2k/FTP</translation>
     </message>
     <message>
-      <location filename="../../view/windows/oobe_window.py" line="684"/>
+      <location filename="../../view/windows/oobe_window.py" line="683"/>
       <source>允许浏览器扩展唤醒</source>
       <translation>Cho phép mở từ tiện ích trình duyệt</translation>
     </message>
     <message>
-      <location filename="../../view/windows/oobe_window.py" line="685"/>
+      <location filename="../../view/windows/oobe_window.py" line="684"/>
       <source>浏览器扩展可通过 ghostdownloader:// 协议启动桌面端</source>
       <translation>Tiện ích trình duyệt có thể khởi chạy ứng dụng qua giao thức ghostdownloader://</translation>
     </message>
     <message>
-      <location filename="../../view/windows/oobe_window.py" line="693"/>
+      <location filename="../../view/windows/oobe_window.py" line="692"/>
       <source>Aria2 RPC 兼容</source>
       <translation>Hỗ trợ Aria2 RPC</translation>
     </message>
     <message>
-      <location filename="../../view/windows/oobe_window.py" line="694"/>
+      <location filename="../../view/windows/oobe_window.py" line="693"/>
       <source>让支持 Aria2 的工具和网站把下载任务发给 Ghost Downloader</source>
       <translation>Cho phép các công cụ và trang web hỗ trợ Aria2 gửi tác vụ tải xuống tới Ghost Downloader</translation>
     </message>
     <message>
-      <location filename="../../view/windows/oobe_window.py" line="658"/>
+      <location filename="../../view/windows/oobe_window.py" line="657"/>
       <source>开机自启</source>
       <translation>Khởi động cùng hệ thống</translation>
     </message>
     <message>
-      <location filename="../../view/windows/oobe_window.py" line="659"/>
+      <location filename="../../view/windows/oobe_window.py" line="658"/>
       <source>登录系统时自动在后台启动，随时接管下载</source>
       <translation>Tự động chạy khi mở máy để sẵn sàng bắt liên kết tải</translation>
     </message>
     <message>
-      <location filename="../../view/windows/oobe_window.py" line="663"/>
+      <location filename="../../view/windows/oobe_window.py" line="662"/>
       <source>剪贴板监听</source>
       <translation>Theo dõi bảng nhớ tạm</translation>
     </message>
@@ -125,6 +125,7 @@
   <context>
     <name>ArxivDraftCard</name>
     <message>
+      <location filename="../../../features/arxiv_pack/android.py" line="19"/>
       <location filename="../../../features/arxiv_pack/cards.py" line="24"/>
       <source>TeX 源码</source>
       <translation>Mã nguồn TeX</translation>
@@ -141,27 +142,27 @@
   <context>
     <name>AssociationCard</name>
     <message>
-      <location filename="../../view/components/setting_cards.py" line="404"/>
+      <location filename="../../view/components/setting_cards.py" line="402"/>
       <source>、</source>
       <translation>, </translation>
     </message>
     <message>
-      <location filename="../../view/components/setting_cards.py" line="385"/>
+      <location filename="../../view/components/setting_cards.py" line="383"/>
       <source>文件与协议关联</source>
       <translation>Liên kết tệp &amp; giao thức</translation>
     </message>
     <message>
-      <location filename="../../view/components/setting_cards.py" line="386"/>
+      <location filename="../../view/components/setting_cards.py" line="384"/>
       <source>选择交给 Ghost Downloader 打开的本地文件类型与链接协议</source>
       <translation>Chọn loại tệp cục bộ và giao thức liên kết để mở bằng Ghost Downloader</translation>
     </message>
     <message>
-      <location filename="../../view/components/setting_cards.py" line="406"/>
+      <location filename="../../view/components/setting_cards.py" line="404"/>
       <source>关联 {0}（{1}）</source>
       <translation>Liên kết tệp {0} ({1})</translation>
     </message>
     <message>
-      <location filename="../../view/components/setting_cards.py" line="413"/>
+      <location filename="../../view/components/setting_cards.py" line="411"/>
       <source>关联 {0} 链接（{1}）</source>
       <translation>Liên kết đường dẫn {0} ({1})</translation>
     </message>
@@ -215,6 +216,7 @@
       <translation>Đang chờ kiểm tra</translation>
     </message>
     <message>
+      <location filename="../../../features/bittorrent_pack/android.py" line="37"/>
       <location filename="../../../features/bittorrent_pack/cards.py" line="55"/>
       <source>已暂停下载</source>
       <translation>Đã tạm dừng tải</translation>
@@ -423,7 +425,7 @@ http://example.com/{mp4,mkv}/video</translation>
       <translation>Âm thanh tốt nhất</translation>
     </message>
     <message>
-      <location filename="../../../features/bili_pack/android.py" line="142"/>
+      <location filename="../../../features/bili_pack/android.py" line="148"/>
       <location filename="../../../features/bili_pack/cards.py" line="468"/>
       <source>弹幕</source>
       <translation>Danmaku</translation>
@@ -434,17 +436,19 @@ http://example.com/{mp4,mkv}/video</translation>
       <translation>Cắt đoạn</translation>
     </message>
     <message>
+      <location filename="../../../features/bili_pack/android.py" line="66"/>
       <location filename="../../../features/bili_pack/cards.py" line="491"/>
       <source>选择分P</source>
       <translation>Chọn phần</translation>
     </message>
     <message>
+      <location filename="../../../features/bili_pack/android.py" line="66"/>
       <location filename="../../../features/bili_pack/cards.py" line="491"/>
       <source>选择视频</source>
       <translation>Chọn video</translation>
     </message>
     <message>
-      <location filename="../../../features/bili_pack/android.py" line="151"/>
+      <location filename="../../../features/bili_pack/android.py" line="160"/>
       <location filename="../../../features/bili_pack/cards.py" line="463"/>
       <source>（自动生成）</source>
       <translation>(Tự động tạo)</translation>
@@ -785,7 +789,7 @@ http://example.com/{mp4,mkv}/video</translation>
       <translation>Liên kết Magnet</translation>
     </message>
     <message>
-      <location filename="../../../features/bittorrent_pack/pack.py" line="170"/>
+      <location filename="../../../features/bittorrent_pack/pack.py" line="174"/>
       <source>BitTorrent 种子文件</source>
       <translation>Tệp Torrent BitTorrent</translation>
     </message>
@@ -1001,87 +1005,87 @@ http://example.com/{mp4,mkv}/video</translation>
   <context>
     <name>BrowserExtensionPage</name>
     <message>
-      <location filename="../../view/windows/oobe_window.py" line="412"/>
+      <location filename="../../view/windows/oobe_window.py" line="411"/>
       <source>安装浏览器扩展</source>
       <translation>Cài đặt tiện ích trình duyệt</translation>
     </message>
     <message>
-      <location filename="../../view/windows/oobe_window.py" line="413"/>
+      <location filename="../../view/windows/oobe_window.py" line="412"/>
       <source>让浏览器中的下载自动接管到 Ghost Downloader</source>
       <translation>Tự động chuyển các lượt tải từ trình duyệt sang Ghost Downloader</translation>
     </message>
     <message>
-      <location filename="../../view/windows/oobe_window.py" line="425"/>
+      <location filename="../../view/windows/oobe_window.py" line="424"/>
       <source>安装教程动图</source>
       <translation>Ảnh GIF hướng dẫn cài đặt</translation>
     </message>
     <message>
-      <location filename="../../view/windows/oobe_window.py" line="435"/>
+      <location filename="../../view/windows/oobe_window.py" line="434"/>
       <source>手动安装</source>
       <translation>Cài đặt thủ công</translation>
     </message>
     <message>
-      <location filename="../../view/windows/oobe_window.py" line="436"/>
+      <location filename="../../view/windows/oobe_window.py" line="435"/>
       <source>随桌面端自动更新，适用于所有 Chromium 浏览器</source>
       <translation>Tự động cập nhật cùng ứng dụng máy tính, hỗ trợ mọi trình duyệt nhân Chromium</translation>
     </message>
     <message>
-      <location filename="../../view/windows/oobe_window.py" line="441"/>
+      <location filename="../../view/windows/oobe_window.py" line="440"/>
       <source>Chrome 商店</source>
       <translation>Cửa hàng Chrome</translation>
     </message>
     <message>
-      <location filename="../../view/windows/oobe_window.py" line="442"/>
+      <location filename="../../view/windows/oobe_window.py" line="441"/>
       <source>Edge 商店</source>
       <translation>Cửa hàng Edge</translation>
     </message>
     <message>
-      <location filename="../../view/windows/oobe_window.py" line="443"/>
+      <location filename="../../view/windows/oobe_window.py" line="442"/>
       <source>Firefox 商店</source>
       <translation>Cửa hàng Firefox</translation>
     </message>
     <message>
-      <location filename="../../view/windows/oobe_window.py" line="447"/>
+      <location filename="../../view/windows/oobe_window.py" line="446"/>
       <source>商店版更新需等待审核，可能滞后于桌面端</source>
       <translation>Phiên bản trên cửa hàng cần chờ duyệt nên có thể chậm hơn bản máy tính</translation>
     </message>
     <message>
-      <location filename="../../view/windows/oobe_window.py" line="518"/>
+      <location filename="../../view/windows/oobe_window.py" line="517"/>
       <source>正在端口 {} 上等待扩展连接</source>
       <translation>Đang chờ tiện ích kết nối trên cổng {}</translation>
     </message>
     <message>
-      <location filename="../../view/windows/oobe_window.py" line="511"/>
+      <location filename="../../view/windows/oobe_window.py" line="510"/>
       <source>浏览器扩展未启用，可稍后在设置中开启</source>
       <translation>Tiện ích trình duyệt chưa bật; bạn có thể bật lại sau trong Cài đặt</translation>
     </message>
     <message>
-      <location filename="../../view/windows/oobe_window.py" line="523"/>
+      <location filename="../../view/windows/oobe_window.py" line="522"/>
       <source>已连接扩展 v{}，最新版本为 v{}</source>
       <translation>Đã kết nối tiện ích v{}, phiên bản mới nhất là v{}</translation>
     </message>
     <message>
-      <location filename="../../view/windows/oobe_window.py" line="527"/>
+      <location filename="../../view/windows/oobe_window.py" line="526"/>
       <source>已连接扩展，最新版本为 v{}</source>
       <translation>Đã kết nối tiện ích, phiên bản mới nhất là v{}</translation>
     </message>
     <message>
-      <location filename="../../view/windows/oobe_window.py" line="552"/>
+      <location filename="../../view/windows/oobe_window.py" line="551"/>
       <source>请手动打开浏览器</source>
       <translation>Vui lòng tự mở trình duyệt</translation>
     </message>
     <message>
-      <location filename="../../view/windows/oobe_window.py" line="553"/>
+      <location filename="../../view/windows/oobe_window.py" line="552"/>
       <source>chrome://extensions 已复制到剪贴板</source>
       <translation>Đã sao chép chrome://extensions vào Clipboard</translation>
     </message>
     <message>
-      <location filename="../../view/windows/oobe_window.py" line="559"/>
+      <location filename="../../view/windows/oobe_window.py" line="558"/>
       <source>解包失败</source>
       <translation>Giải nén thất bại</translation>
     </message>
     <message>
-      <location filename="../../view/windows/oobe_window.py" line="575"/>
+      <location filename="../../view/windows/oobe_window.py" line="574"/>
       <source>协议版本不匹配，商店版可能滞后，请尝试手动安装</source>
       <translation>Phiên bản giao thức không khớp; bản trên cửa hàng có thể đã cũ, vui lòng thử cài đặt thủ công</translation>
     </message>
@@ -1313,32 +1317,32 @@ http://example.com/{mp4,mkv}/video</translation>
   <context>
     <name>ChecksumCard</name>
     <message>
-      <location filename="../../view/dialogs/task_drawer.py" line="249"/>
+      <location filename="../../view/dialogs/task_drawer.py" line="267"/>
       <source>校验值</source>
       <translation>Mã kiểm tra</translation>
     </message>
     <message>
-      <location filename="../../view/dialogs/task_drawer.py" line="252"/>
+      <location filename="../../view/dialogs/task_drawer.py" line="271"/>
       <source>比对</source>
       <translation>Đối chiếu</translation>
     </message>
     <message>
-      <location filename="../../view/dialogs/task_drawer.py" line="261"/>
+      <location filename="../../view/dialogs/task_drawer.py" line="280"/>
       <source>粘贴期望值</source>
       <translation>Dán giá trị mong đợi</translation>
     </message>
     <message>
-      <location filename="../../view/dialogs/task_drawer.py" line="265"/>
+      <location filename="../../view/dialogs/task_drawer.py" line="284"/>
       <source>粘贴</source>
       <translation>Dán</translation>
     </message>
     <message>
-      <location filename="../../view/dialogs/task_drawer.py" line="300"/>
+      <location filename="../../view/dialogs/task_drawer.py" line="322"/>
       <source>与 {0} 一致</source>
       <translation>Khớp với {0}</translation>
     </message>
     <message>
-      <location filename="../../view/dialogs/task_drawer.py" line="303"/>
+      <location filename="../../view/dialogs/task_drawer.py" line="325"/>
       <source>与已计算的校验值都不一致</source>
       <translation>Không khớp với bất kỳ mã kiểm tra đã tính nào</translation>
     </message>
@@ -1369,12 +1373,12 @@ http://example.com/{mp4,mkv}/video</translation>
   <context>
     <name>ClipboardSettingCard</name>
     <message>
-      <location filename="../../view/components/setting_cards.py" line="331"/>
+      <location filename="../../view/components/setting_cards.py" line="329"/>
       <source>剪贴板监听</source>
       <translation>Theo dõi Clipboard</translation>
     </message>
     <message>
-      <location filename="../../view/components/setting_cards.py" line="332"/>
+      <location filename="../../view/components/setting_cards.py" line="330"/>
       <source>自动检测剪贴板中的下载链接</source>
       <translation>Tự động phát hiện liên kết tải xuống trong Clipboard</translation>
     </message>
@@ -1382,19 +1386,19 @@ http://example.com/{mp4,mkv}/video</translation>
   <context>
     <name>CompletePage</name>
     <message>
-      <location filename="../../view/windows/oobe_window.py" line="754"/>
+      <location filename="../../view/windows/oobe_window.py" line="753"/>
       <source>一切就绪</source>
       <translation>Mọi thứ đã sẵn sàng</translation>
     </message>
     <message>
-      <location filename="../../view/windows/oobe_window.py" line="758"/>
+      <location filename="../../view/windows/oobe_window.py" line="757"/>
       <source>Ghost Downloader 已准备好为你工作。
 你可以随时在设置中调整所有选项。</source>
       <translation>Ghost Downloader đã sẵn sàng hoạt động.
 Bạn có thể điều chỉnh mọi tùy chọn trong Cài đặt bất cứ lúc nào.</translation>
     </message>
     <message>
-      <location filename="../../view/windows/oobe_window.py" line="764"/>
+      <location filename="../../view/windows/oobe_window.py" line="763"/>
       <source>开始使用</source>
       <translation>Bắt đầu sử dụng</translation>
     </message>
@@ -1431,18 +1435,18 @@ Bạn có thể điều chỉnh mọi tùy chọn trong Cài đặt bất cứ l
   <context>
     <name>DraftCard</name>
     <message>
-      <location filename="../../view/cards/draft_cards.py" line="70"/>
+      <location filename="../../view/cards/draft_cards.py" line="71"/>
       <source>编辑任务参数</source>
       <translation>Chỉnh sửa tùy chọn tác vụ</translation>
     </message>
     <message>
-      <location filename="../../view/cards/draft_cards.py" line="74"/>
+      <location filename="../../view/cards/draft_cards.py" line="75"/>
       <source>下载目录中已有同名文件，下载时按设置处理</source>
       <translation>Trong thư mục tải xuống đã có tệp trùng tên, sẽ xử lý theo cài đặt khi tải</translation>
     </message>
     <message>
-      <location filename="../../view/cards/draft_cards.py" line="133"/>
-      <location filename="../../view/cards/draft_cards.py" line="138"/>
+      <location filename="../../view/cards/draft_cards.py" line="146"/>
+      <location filename="../../view/cards/draft_cards.py" line="151"/>
       <source>未分类</source>
       <translation>Chưa phân loại</translation>
     </message>
@@ -1468,7 +1472,7 @@ Bạn có thể điều chỉnh mọi tùy chọn trong Cài đặt bất cứ l
   <context>
     <name>DropOverlay</name>
     <message>
-      <location filename="../../view/windows/main_window.py" line="65"/>
+      <location filename="../../view/windows/main_window.py" line="66"/>
       <source>松开以添加任务</source>
       <translation>Thả để thêm tác vụ</translation>
     </message>
@@ -1476,62 +1480,62 @@ Bạn có thể điều chỉnh mọi tùy chọn trong Cài đặt bất cứ l
   <context>
     <name>ED2kCard</name>
     <message>
-      <location filename="../../../features/ed2k_pack/detail_cards.py" line="67"/>
+      <location filename="../../../features/ed2k_pack/detail_cards.py" line="68"/>
       <source>eD2k</source>
       <translation>eD2k</translation>
     </message>
     <message>
-      <location filename="../../../features/ed2k_pack/detail_cards.py" line="69"/>
+      <location filename="../../../features/ed2k_pack/detail_cards.py" line="70"/>
       <source>文件哈希</source>
       <translation>Mã băm tệp</translation>
     </message>
     <message>
-      <location filename="../../../features/ed2k_pack/detail_cards.py" line="70"/>
+      <location filename="../../../features/ed2k_pack/detail_cards.py" line="71"/>
       <source>AICH 根哈希</source>
       <translation>Mã băm gốc AICH</translation>
     </message>
     <message>
-      <location filename="../../../features/ed2k_pack/detail_cards.py" line="71"/>
+      <location filename="../../../features/ed2k_pack/detail_cards.py" line="72"/>
       <source>分块</source>
       <translation>Khối</translation>
     </message>
     <message>
-      <location filename="../../../features/ed2k_pack/detail_cards.py" line="72"/>
+      <location filename="../../../features/ed2k_pack/detail_cards.py" line="73"/>
       <source>速度</source>
       <translation>Tốc độ</translation>
     </message>
     <message>
-      <location filename="../../../features/ed2k_pack/detail_cards.py" line="73"/>
+      <location filename="../../../features/ed2k_pack/detail_cards.py" line="74"/>
       <source>来源</source>
       <translation>Nguồn</translation>
     </message>
     <message>
-      <location filename="../../../features/ed2k_pack/detail_cards.py" line="74"/>
+      <location filename="../../../features/ed2k_pack/detail_cards.py" line="75"/>
       <source>暂缓</source>
       <translation>Tạm hoãn</translation>
     </message>
     <message>
-      <location filename="../../../features/ed2k_pack/detail_cards.py" line="75"/>
+      <location filename="../../../features/ed2k_pack/detail_cards.py" line="76"/>
       <source>已上传</source>
       <translation>Đã tải lên</translation>
     </message>
     <message>
-      <location filename="../../../features/ed2k_pack/detail_cards.py" line="76"/>
+      <location filename="../../../features/ed2k_pack/detail_cards.py" line="77"/>
       <source>分享率</source>
       <translation>Tỷ lệ chia sẻ</translation>
     </message>
     <message>
-      <location filename="../../../features/ed2k_pack/detail_cards.py" line="99"/>
+      <location filename="../../../features/ed2k_pack/detail_cards.py" line="100"/>
       <source>下载 {0}，上传 {1}</source>
       <translation>Đã tải xuống {0}, đã tải lên {1}</translation>
     </message>
     <message>
-      <location filename="../../../features/ed2k_pack/detail_cards.py" line="101"/>
+      <location filename="../../../features/ed2k_pack/detail_cards.py" line="102"/>
       <source>传输中 {0}，共 {1}</source>
       <translation>Đang truyền {0}, tổng {1}</translation>
     </message>
     <message>
-      <location filename="../../../features/ed2k_pack/detail_cards.py" line="107"/>
+      <location filename="../../../features/ed2k_pack/detail_cards.py" line="108"/>
       <source>{0}，已做种 {1}</source>
       <translation>{0}, đã seed {1}</translation>
     </message>
@@ -1665,82 +1669,82 @@ Bạn có thể điều chỉnh mọi tùy chọn trong Cài đặt bất cứ l
   <context>
     <name>ED2kSourceCard</name>
     <message>
-      <location filename="../../../features/ed2k_pack/detail_cards.py" line="36"/>
+      <location filename="../../../features/ed2k_pack/detail_cards.py" line="37"/>
       <source>传输中</source>
       <translation>Đang truyền</translation>
     </message>
     <message>
-      <location filename="../../../features/ed2k_pack/detail_cards.py" line="38"/>
+      <location filename="../../../features/ed2k_pack/detail_cards.py" line="39"/>
       <source>排队 #{0}</source>
       <translation>Đang xếp hàng #{0}</translation>
     </message>
     <message>
-      <location filename="../../../features/ed2k_pack/detail_cards.py" line="40"/>
+      <location filename="../../../features/ed2k_pack/detail_cards.py" line="41"/>
       <source>排队</source>
       <translation>Đang xếp hàng</translation>
     </message>
     <message>
-      <location filename="../../../features/ed2k_pack/detail_cards.py" line="42"/>
+      <location filename="../../../features/ed2k_pack/detail_cards.py" line="43"/>
       <source>连接中</source>
       <translation>Đang kết nối</translation>
     </message>
     <message>
-      <location filename="../../../features/ed2k_pack/detail_cards.py" line="44"/>
+      <location filename="../../../features/ed2k_pack/detail_cards.py" line="45"/>
       <source>暂缓</source>
       <translation>Tạm hoãn</translation>
     </message>
     <message>
-      <location filename="../../../features/ed2k_pack/detail_cards.py" line="52"/>
+      <location filename="../../../features/ed2k_pack/detail_cards.py" line="53"/>
       <source>链接</source>
       <translation>Liên kết</translation>
     </message>
     <message>
-      <location filename="../../../features/ed2k_pack/detail_cards.py" line="54"/>
+      <location filename="../../../features/ed2k_pack/detail_cards.py" line="55"/>
       <source>服务器</source>
       <translation>Máy chủ</translation>
     </message>
     <message>
-      <location filename="../../../features/ed2k_pack/detail_cards.py" line="58"/>
+      <location filename="../../../features/ed2k_pack/detail_cards.py" line="59"/>
       <source>来源交换</source>
       <translation>Trao đổi nguồn</translation>
     </message>
     <message>
-      <location filename="../../../features/ed2k_pack/detail_cards.py" line="60"/>
+      <location filename="../../../features/ed2k_pack/detail_cards.py" line="61"/>
       <source>对方连入</source>
       <translation>Kết nối đến</translation>
     </message>
     <message>
-      <location filename="../../../features/ed2k_pack/detail_cards.py" line="113"/>
+      <location filename="../../../features/ed2k_pack/detail_cards.py" line="116"/>
       <source>来源</source>
       <translation>Nguồn</translation>
     </message>
     <message>
-      <location filename="../../../features/ed2k_pack/detail_cards.py" line="116"/>
+      <location filename="../../../features/ed2k_pack/detail_cards.py" line="118"/>
       <source>地址</source>
       <translation>Địa chỉ</translation>
     </message>
     <message>
-      <location filename="../../../features/ed2k_pack/detail_cards.py" line="116"/>
+      <location filename="../../../features/ed2k_pack/detail_cards.py" line="119"/>
       <source>客户端</source>
       <translation>Ứng dụng</translation>
     </message>
     <message>
-      <location filename="../../../features/ed2k_pack/detail_cards.py" line="116"/>
+      <location filename="../../../features/ed2k_pack/detail_cards.py" line="120"/>
       <source>状态</source>
       <translation>Trạng thái</translation>
     </message>
     <message>
-      <location filename="../../../features/ed2k_pack/detail_cards.py" line="116"/>
+      <location filename="../../../features/ed2k_pack/detail_cards.py" line="122"/>
       <source>下载</source>
       <translation>Tải xuống</translation>
     </message>
     <message>
-      <location filename="../../../features/ed2k_pack/detail_cards.py" line="116"/>
+      <location filename="../../../features/ed2k_pack/detail_cards.py" line="127"/>
       <source>渠道</source>
       <translation>Kênh</translation>
     </message>
     <message>
-      <location filename="../../../features/ed2k_pack/detail_cards.py" line="118"/>
+      <location filename="../../../features/ed2k_pack/detail_cards.py" line="130"/>
       <source>任务运行时显示</source>
       <translation>Hiển thị khi tác vụ đang chạy</translation>
     </message>
@@ -1843,12 +1847,12 @@ Bạn có thể điều chỉnh mọi tùy chọn trong Cài đặt bất cứ l
   <context>
     <name>ErrorBar</name>
     <message>
-      <location filename="../../view/dialogs/task_drawer.py" line="327"/>
+      <location filename="../../view/dialogs/task_drawer.py" line="349"/>
       <source>下载失败</source>
       <translation>Tải xuống thất bại</translation>
     </message>
     <message>
-      <location filename="../../view/dialogs/task_drawer.py" line="333"/>
+      <location filename="../../view/dialogs/task_drawer.py" line="355"/>
       <source>复制</source>
       <translation>Sao chép</translation>
     </message>
@@ -1955,7 +1959,7 @@ Bạn có thể điều chỉnh mọi tùy chọn trong Cài đặt bất cứ l
   <context>
     <name>FailedDraftCard</name>
     <message>
-      <location filename="../../view/cards/draft_cards.py" line="233"/>
+      <location filename="../../view/cards/draft_cards.py" line="246"/>
       <source>重试</source>
       <translation>Thử lại</translation>
     </message>
@@ -1963,28 +1967,28 @@ Bạn có thể điều chỉnh mọi tùy chọn trong Cài đặt bất cứ l
   <context>
     <name>FileListCard</name>
     <message>
-      <location filename="../../view/dialogs/task_drawer.py" line="383"/>
-      <location filename="../../view/dialogs/task_drawer.py" line="385"/>
+      <location filename="../../view/dialogs/task_drawer.py" line="439"/>
+      <location filename="../../view/dialogs/task_drawer.py" line="441"/>
       <source>文件</source>
       <translation>Tệp</translation>
     </message>
     <message>
-      <location filename="../../view/dialogs/task_drawer.py" line="385"/>
+      <location filename="../../view/dialogs/task_drawer.py" line="442"/>
       <source>大小</source>
       <translation>Kích thước</translation>
     </message>
     <message>
-      <location filename="../../view/dialogs/task_drawer.py" line="385"/>
+      <location filename="../../view/dialogs/task_drawer.py" line="443"/>
       <source>状态</source>
       <translation>Trạng thái</translation>
     </message>
     <message>
-      <location filename="../../view/dialogs/task_drawer.py" line="397"/>
+      <location filename="../../view/dialogs/task_drawer.py" line="460"/>
       <source>未选择</source>
       <translation>Chưa chọn</translation>
     </message>
     <message>
-      <location filename="../../view/dialogs/task_drawer.py" line="399"/>
+      <location filename="../../view/dialogs/task_drawer.py" line="462"/>
       <source>已完成</source>
       <translation>Đã hoàn thành</translation>
     </message>
@@ -2103,7 +2107,7 @@ Bạn có thể điều chỉnh mọi tùy chọn trong Cài đặt bất cứ l
   <context>
     <name>FtpPack</name>
     <message>
-      <location filename="../../../features/ftp_pack/pack.py" line="133"/>
+      <location filename="../../../features/ftp_pack/pack.py" line="188"/>
       <source>FTP / FTPS 链接</source>
       <translation>Liên kết FTP / FTPS</translation>
     </message>
@@ -2176,47 +2180,47 @@ Bạn có thể điều chỉnh mọi tùy chọn trong Cài đặt bất cứ l
   <context>
     <name>HeaderCard</name>
     <message>
-      <location filename="../../view/dialogs/task_drawer.py" line="193"/>
+      <location filename="../../view/dialogs/task_drawer.py" line="211"/>
       <source>速度 {0}/s，已下载 {1} / {2}，剩余 {3}</source>
       <translation>Tốc độ {0}/s, đã tải xuống {1} / {2}, còn lại {3}</translation>
     </message>
     <message>
-      <location filename="../../view/dialogs/task_drawer.py" line="196"/>
+      <location filename="../../view/dialogs/task_drawer.py" line="214"/>
       <source>正在计算速度，已下载 {0} / {1}</source>
       <translation>Đang tính tốc độ, đã tải xuống {0} / {1}</translation>
     </message>
     <message>
-      <location filename="../../view/dialogs/task_drawer.py" line="199"/>
+      <location filename="../../view/dialogs/task_drawer.py" line="217"/>
       <source>速度 {0}/s，已下载 {1}</source>
       <translation>Tốc độ {0}/s, đã tải xuống {1}</translation>
     </message>
     <message>
-      <location filename="../../view/dialogs/task_drawer.py" line="200"/>
+      <location filename="../../view/dialogs/task_drawer.py" line="218"/>
       <source>正在计算速度，已下载 {0}</source>
       <translation>Đang tính tốc độ, đã tải xuống {0}</translation>
     </message>
     <message>
-      <location filename="../../view/dialogs/task_drawer.py" line="202"/>
+      <location filename="../../view/dialogs/task_drawer.py" line="220"/>
       <source>做种中</source>
       <translation>Đang seed</translation>
     </message>
     <message>
-      <location filename="../../view/dialogs/task_drawer.py" line="202"/>
+      <location filename="../../view/dialogs/task_drawer.py" line="220"/>
       <source>已完成</source>
       <translation>Đã hoàn thành</translation>
     </message>
     <message>
-      <location filename="../../view/dialogs/task_drawer.py" line="204"/>
+      <location filename="../../view/dialogs/task_drawer.py" line="222"/>
       <source>失败</source>
       <translation>Thất bại</translation>
     </message>
     <message>
-      <location filename="../../view/dialogs/task_drawer.py" line="206"/>
+      <location filename="../../view/dialogs/task_drawer.py" line="224"/>
       <source>已暂停</source>
       <translation>Đã tạm dừng</translation>
     </message>
     <message>
-      <location filename="../../view/dialogs/task_drawer.py" line="207"/>
+      <location filename="../../view/dialogs/task_drawer.py" line="225"/>
       <source>等待中</source>
       <translation>Đang chờ</translation>
     </message>
@@ -2224,12 +2228,12 @@ Bạn có thể điều chỉnh mọi tùy chọn trong Cài đặt bất cứ l
   <context>
     <name>HeaderRow</name>
     <message>
-      <location filename="../../view/components/headers_editor.py" line="162"/>
+      <location filename="../../view/components/headers_editor.py" line="94"/>
       <source>名称</source>
       <translation>Tên</translation>
     </message>
     <message>
-      <location filename="../../view/components/headers_editor.py" line="165"/>
+      <location filename="../../view/components/headers_editor.py" line="97"/>
       <source>值</source>
       <translation>Giá trị</translation>
     </message>
@@ -2245,34 +2249,34 @@ Bạn có thể điều chỉnh mọi tùy chọn trong Cài đặt bất cứ l
   <context>
     <name>HeadersEditor</name>
     <message>
-      <location filename="../../view/components/headers_editor.py" line="238"/>
+      <location filename="../../view/components/headers_editor.py" line="170"/>
       <source>每行一个 名称: 值，或直接粘贴 cURL 命令</source>
       <translation>Mỗi dòng một cặp Tên: Giá trị, hoặc dán trực tiếp lệnh cURL</translation>
     </message>
     <message>
-      <location filename="../../view/components/headers_editor.py" line="239"/>
-      <location filename="../../view/components/headers_editor.py" line="331"/>
+      <location filename="../../view/components/headers_editor.py" line="171"/>
+      <location filename="../../view/components/headers_editor.py" line="263"/>
       <source>使用帮助</source>
       <translation>Trợ giúp</translation>
     </message>
     <message>
-      <location filename="../../view/components/headers_editor.py" line="240"/>
-      <location filename="../../view/components/headers_editor.py" line="323"/>
+      <location filename="../../view/components/headers_editor.py" line="172"/>
+      <location filename="../../view/components/headers_editor.py" line="255"/>
       <source>切换到文本视图</source>
       <translation>Chuyển sang dạng văn bản</translation>
     </message>
     <message>
-      <location filename="../../view/components/headers_editor.py" line="241"/>
+      <location filename="../../view/components/headers_editor.py" line="173"/>
       <source>恢复默认请求标头</source>
       <translation>Khôi phục Header yêu cầu mặc định</translation>
     </message>
     <message>
-      <location filename="../../view/components/headers_editor.py" line="323"/>
+      <location filename="../../view/components/headers_editor.py" line="255"/>
       <source>切换到表格视图</source>
       <translation>Chuyển sang dạng bảng</translation>
     </message>
     <message>
-      <location filename="../../view/components/headers_editor.py" line="333"/>
+      <location filename="../../view/components/headers_editor.py" line="265"/>
       <source>粘贴即可识别 cURL 或 名称: 值（每行一个）
 多条 cURL 只取第一条
 
@@ -2321,17 +2325,17 @@ chọn "Không mô phỏng" để gửi nguyên bản</translation>
   <context>
     <name>HeadersPresetRow</name>
     <message>
-      <location filename="../../view/components/setting_cards.py" line="745"/>
+      <location filename="../../view/components/setting_cards.py" line="743"/>
       <source>{0} 条标头</source>
       <translation>{0} Header</translation>
     </message>
     <message>
-      <location filename="../../view/components/setting_cards.py" line="755"/>
+      <location filename="../../view/components/setting_cards.py" line="753"/>
       <source>编辑</source>
       <translation>Chỉnh sửa</translation>
     </message>
     <message>
-      <location filename="../../view/components/setting_cards.py" line="757"/>
+      <location filename="../../view/components/setting_cards.py" line="755"/>
       <source>删除</source>
       <translation>Xóa</translation>
     </message>
@@ -2339,32 +2343,32 @@ chọn "Không mô phỏng" để gửi nguyên bản</translation>
   <context>
     <name>HeadersPresetSettingCard</name>
     <message>
-      <location filename="../../view/components/setting_cards.py" line="780"/>
+      <location filename="../../view/components/setting_cards.py" line="778"/>
       <source>请求标头预设</source>
       <translation>Mẫu Header yêu cầu</translation>
     </message>
     <message>
-      <location filename="../../view/components/setting_cards.py" line="781"/>
+      <location filename="../../view/components/setting_cards.py" line="779"/>
       <source>新建任务的标头起点</source>
       <translation>Header mặc định ban đầu cho tác vụ mới</translation>
     </message>
     <message>
-      <location filename="../../view/components/setting_cards.py" line="788"/>
+      <location filename="../../view/components/setting_cards.py" line="786"/>
       <source>添加预设</source>
       <translation>Thêm mẫu</translation>
     </message>
     <message>
-      <location filename="../../view/components/setting_cards.py" line="858"/>
+      <location filename="../../view/components/setting_cards.py" line="856"/>
       <source>未命名预设</source>
       <translation>Mẫu chưa đặt tên</translation>
     </message>
     <message>
-      <location filename="../../view/components/setting_cards.py" line="860"/>
+      <location filename="../../view/components/setting_cards.py" line="858"/>
       <source>删除预设</source>
       <translation>Xóa mẫu</translation>
     </message>
     <message>
-      <location filename="../../view/components/setting_cards.py" line="861"/>
+      <location filename="../../view/components/setting_cards.py" line="859"/>
       <source>确定要删除 {0} 吗？</source>
       <translation>Bạn có chắc muốn xóa {0} không?</translation>
     </message>
@@ -2372,7 +2376,7 @@ chọn "Không mô phỏng" để gửi nguyên bản</translation>
   <context>
     <name>HttpPack</name>
     <message>
-      <location filename="../../../features/http_pack/pack.py" line="270"/>
+      <location filename="../../../features/http_pack/pack.py" line="262"/>
       <source>文件直链（视频、音频、压缩包、安装包、镜像、文档）</source>
       <translation>Liên kết tệp trực tiếp (video, âm thanh, tệp nén, bộ cài đặt, ảnh đĩa, tài liệu)</translation>
     </message>
@@ -2456,42 +2460,42 @@ chọn "Không mô phỏng" để gửi nguyên bản</translation>
   <context>
     <name>IdentitySettingCard</name>
     <message>
-      <location filename="../../view/components/setting_cards.py" line="581"/>
+      <location filename="../../view/components/setting_cards.py" line="579"/>
       <source>模拟身份</source>
       <translation>Mô phỏng danh tính</translation>
     </message>
     <message>
-      <location filename="../../view/components/setting_cards.py" line="582"/>
+      <location filename="../../view/components/setting_cards.py" line="580"/>
       <source>TLS 指纹与 User-Agent 预设</source>
       <translation>Mẫu dấu vân tay TLS và User-Agent</translation>
     </message>
     <message>
-      <location filename="../../view/components/setting_cards.py" line="596"/>
+      <location filename="../../view/components/setting_cards.py" line="594"/>
       <source>全局默认</source>
       <translation>Mặc định toàn cục</translation>
     </message>
     <message>
-      <location filename="../../view/components/setting_cards.py" line="597"/>
+      <location filename="../../view/components/setting_cards.py" line="595"/>
       <source>未被预设匹配时使用</source>
       <translation>Sử dụng khi không khớp mẫu nào</translation>
     </message>
     <message>
-      <location filename="../../view/components/setting_cards.py" line="602"/>
+      <location filename="../../view/components/setting_cards.py" line="600"/>
       <source>添加预设</source>
       <translation>Thêm mẫu</translation>
     </message>
     <message>
-      <location filename="../../view/components/setting_cards.py" line="711"/>
+      <location filename="../../view/components/setting_cards.py" line="709"/>
       <source>未命名预设</source>
       <translation>Mẫu chưa đặt tên</translation>
     </message>
     <message>
-      <location filename="../../view/components/setting_cards.py" line="713"/>
+      <location filename="../../view/components/setting_cards.py" line="711"/>
       <source>删除预设</source>
       <translation>Xóa mẫu</translation>
     </message>
     <message>
-      <location filename="../../view/components/setting_cards.py" line="714"/>
+      <location filename="../../view/components/setting_cards.py" line="712"/>
       <source>确定要删除 {0} 吗？</source>
       <translation>Bạn có chắc muốn xóa {0} không?</translation>
     </message>
@@ -2499,47 +2503,47 @@ chọn "Không mô phỏng" để gửi nguyên bản</translation>
   <context>
     <name>InfoCard</name>
     <message>
-      <location filename="../../view/dialogs/task_drawer.py" line="212"/>
+      <location filename="../../view/dialogs/task_drawer.py" line="230"/>
       <source>信息</source>
       <translation>Thông tin</translation>
     </message>
     <message>
-      <location filename="../../view/dialogs/task_drawer.py" line="215"/>
+      <location filename="../../view/dialogs/task_drawer.py" line="233"/>
       <source>下载链接</source>
       <translation>Liên kết tải xuống</translation>
     </message>
     <message>
-      <location filename="../../view/dialogs/task_drawer.py" line="216"/>
+      <location filename="../../view/dialogs/task_drawer.py" line="234"/>
       <source>保存位置</source>
       <translation>Vị trí lưu</translation>
     </message>
     <message>
-      <location filename="../../view/dialogs/task_drawer.py" line="217"/>
+      <location filename="../../view/dialogs/task_drawer.py" line="235"/>
       <source>大小</source>
       <translation>Kích thước</translation>
     </message>
     <message>
-      <location filename="../../view/dialogs/task_drawer.py" line="218"/>
+      <location filename="../../view/dialogs/task_drawer.py" line="236"/>
       <source>分类</source>
       <translation>Danh mục</translation>
     </message>
     <message>
-      <location filename="../../view/dialogs/task_drawer.py" line="219"/>
+      <location filename="../../view/dialogs/task_drawer.py" line="237"/>
       <source>创建时间</source>
       <translation>Thời gian tạo</translation>
     </message>
     <message>
-      <location filename="../../view/dialogs/task_drawer.py" line="220"/>
+      <location filename="../../view/dialogs/task_drawer.py" line="238"/>
       <source>完成时间</source>
       <translation>Thời gian hoàn thành</translation>
     </message>
     <message>
-      <location filename="../../view/dialogs/task_drawer.py" line="228"/>
+      <location filename="../../view/dialogs/task_drawer.py" line="246"/>
       <source>在文件夹中显示</source>
       <translation>Hiển thị trong thư mục</translation>
     </message>
     <message>
-      <location filename="../../view/dialogs/task_drawer.py" line="233"/>
+      <location filename="../../view/dialogs/task_drawer.py" line="251"/>
       <source>未分类</source>
       <translation>Chưa phân loại</translation>
     </message>
@@ -2547,7 +2551,7 @@ chọn "Không mô phỏng" để gửi nguyên bản</translation>
   <context>
     <name>InfoRow</name>
     <message>
-      <location filename="../../view/dialogs/task_drawer.py" line="124"/>
+      <location filename="../../view/dialogs/task_drawer.py" line="142"/>
       <source>复制</source>
       <translation>Sao chép</translation>
     </message>
@@ -2599,22 +2603,22 @@ chọn "Không mô phỏng" để gửi nguyên bản</translation>
     <message>
       <location filename="../../../features/m3u8_pack/config.py" line="89"/>
       <source>默认音轨</source>
-      <translation>Bản Nhạc Âm Thanh Mặc Định</translation>
+      <translation>Luồng Âm Thanh Mặc Định</translation>
     </message>
     <message>
       <location filename="../../../features/m3u8_pack/config.py" line="90"/>
       <source>存在独立音轨时的默认选择策略</source>
-      <translation>Chiến lược lựa chọn mặc định khi có các bản nhạc âm thanh riêng biệt</translation>
+      <translation>Chiến lược lựa chọn mặc định khi có các luồng âm thanh riêng biệt</translation>
     </message>
     <message>
       <location filename="../../../features/m3u8_pack/config.py" line="90"/>
       <source>全部音轨</source>
-      <translation>Tất Cả Các Bản Nhạc</translation>
+      <translation>Tất Cả Các Luồng Âm Thanh</translation>
     </message>
     <message>
       <location filename="../../../features/m3u8_pack/config.py" line="90"/>
       <source>最佳音轨</source>
-      <translation>Bản Nhạc Tốt Nhất</translation>
+      <translation>Luồng Âm Thanh Tốt Nhất</translation>
     </message>
     <message>
       <location filename="../../../features/m3u8_pack/config.py" line="91"/>
@@ -2795,25 +2799,25 @@ chọn "Không mô phỏng" để gửi nguyên bản</translation>
   <context>
     <name>M3U8DraftCard</name>
     <message>
-      <location filename="../../../features/m3u8_pack/android.py" line="43"/>
+      <location filename="../../../features/m3u8_pack/android.py" line="27"/>
       <location filename="../../../features/m3u8_pack/cards.py" line="57"/>
       <source>最佳画质</source>
       <translation>Chất Lượng Tốt Nhất</translation>
     </message>
     <message>
-      <location filename="../../../features/m3u8_pack/android.py" line="54"/>
+      <location filename="../../../features/m3u8_pack/android.py" line="37"/>
       <location filename="../../../features/m3u8_pack/cards.py" line="59"/>
       <source>全部音轨</source>
-      <translation>Tất Cả Các Bản Nhạc</translation>
+      <translation>Tất Cả Các Luồng Âm Thanh</translation>
     </message>
     <message>
-      <location filename="../../../features/m3u8_pack/android.py" line="55"/>
+      <location filename="../../../features/m3u8_pack/android.py" line="38"/>
       <location filename="../../../features/m3u8_pack/cards.py" line="60"/>
       <source>最佳音轨</source>
-      <translation>Bản Nhạc Tốt Nhất</translation>
+      <translation>Luồng Âm Thanh Tốt Nhất</translation>
     </message>
     <message>
-      <location filename="../../../features/m3u8_pack/android.py" line="69"/>
+      <location filename="../../../features/m3u8_pack/android.py" line="130"/>
       <location filename="../../../features/m3u8_pack/cards.py" line="207"/>
       <source>直播</source>
       <translation>Trực Tiếp</translation>
@@ -2847,6 +2851,7 @@ chọn "Không mô phỏng" để gửi nguyên bản</translation>
       <translation>Đang ghi</translation>
     </message>
     <message>
+      <location filename="../../../features/m3u8_pack/android.py" line="166"/>
       <location filename="../../../features/m3u8_pack/cards.py" line="333"/>
       <source>录制已结束</source>
       <translation>Đã kết thúc ghi</translation>
@@ -2855,53 +2860,55 @@ chọn "Không mô phỏng" để gửi nguyên bản</translation>
   <context>
     <name>M3U8Pack</name>
     <message>
-      <location filename="../../../features/m3u8_pack/pack.py" line="214"/>
+      <location filename="../../../features/m3u8_pack/pack.py" line="248"/>
       <source>M3U8 / DASH 流媒体</source>
       <translation>Luồng M3U8 / DASH</translation>
     </message>
     <message>
-      <location filename="../../../features/m3u8_pack/pack.py" line="249"/>
+      <location filename="../../../features/m3u8_pack/pack.py" line="283"/>
       <source>最佳画质</source>
       <translation>Chất Lượng Tốt Nhất</translation>
     </message>
     <message>
-      <location filename="../../../features/m3u8_pack/pack.py" line="253"/>
-      <location filename="../../../features/m3u8_pack/pack.py" line="266"/>
+      <location filename="../../../features/m3u8_pack/android.py" line="31"/>
+      <location filename="../../../features/m3u8_pack/android.py" line="42"/>
+      <location filename="../../../features/m3u8_pack/pack.py" line="287"/>
+      <location filename="../../../features/m3u8_pack/pack.py" line="300"/>
       <source>不下载</source>
       <translation>Bỏ qua</translation>
     </message>
     <message>
-      <location filename="../../../features/m3u8_pack/pack.py" line="256"/>
+      <location filename="../../../features/m3u8_pack/pack.py" line="290"/>
       <source>视频轨</source>
       <translation>Luồng Video</translation>
     </message>
     <message>
-      <location filename="../../../features/m3u8_pack/pack.py" line="263"/>
+      <location filename="../../../features/m3u8_pack/pack.py" line="297"/>
       <source>全部音轨</source>
-      <translation>Tất Cả Các Bản Nhạc</translation>
+      <translation>Tất Cả Các Luồng Âm Thanh</translation>
     </message>
     <message>
-      <location filename="../../../features/m3u8_pack/pack.py" line="264"/>
+      <location filename="../../../features/m3u8_pack/pack.py" line="298"/>
       <source>最佳音轨</source>
-      <translation>Bản Nhạc Tốt Nhất</translation>
+      <translation>Luồng Âm Thanh Tốt Nhất</translation>
     </message>
     <message>
-      <location filename="../../../features/m3u8_pack/pack.py" line="270"/>
+      <location filename="../../../features/m3u8_pack/pack.py" line="304"/>
       <source>音轨</source>
-      <translation>Bản Nhạc Âm Thanh</translation>
+      <translation>Luồng Âm Thanh</translation>
     </message>
     <message>
-      <location filename="../../../features/m3u8_pack/pack.py" line="295"/>
+      <location filename="../../../features/m3u8_pack/pack.py" line="329"/>
       <source>M3U8 播放列表</source>
       <translation>Danh sách phát M3U8</translation>
     </message>
     <message>
-      <location filename="../../../features/m3u8_pack/pack.py" line="301"/>
+      <location filename="../../../features/m3u8_pack/pack.py" line="335"/>
       <source>DASH 清单</source>
       <translation>Danh sách DASH</translation>
     </message>
     <message>
-      <location filename="../../../features/m3u8_pack/pack.py" line="307"/>
+      <location filename="../../../features/m3u8_pack/pack.py" line="341"/>
       <source>Smooth Streaming 清单</source>
       <translation>Danh sách Smooth Streaming</translation>
     </message>
@@ -2909,99 +2916,92 @@ chọn "Không mô phỏng" để gửi nguyên bản</translation>
   <context>
     <name>MainWindow</name>
     <message>
-      <location filename="../../view/windows/main_window.py" line="372"/>
+      <location filename="../../view/windows/main_window.py" line="488"/>
       <source>功能包更新</source>
       <translation>Cập Nhật Gói Tính Năng</translation>
     </message>
     <message>
-      <location filename="../../view/windows/main_window.py" line="373"/>
+      <location filename="../../view/windows/main_window.py" line="489"/>
       <source>{0} 将在下次启动时生效</source>
       <translation>{0} sẽ có hiệu lực vào lần khởi động ứng dụng tiếp theo</translation>
     </message>
     <message>
-      <location filename="../../view/windows/main_window.py" line="439"/>
+      <location filename="../../view/windows/main_window.py" line="557"/>
       <source>程序发生异常</source>
       <translation>Ứng dụng gặp lỗi ngoại lệ</translation>
     </message>
     <message>
-      <location filename="../../view/windows/main_window.py" line="147"/>
+      <location filename="../../view/windows/main_window.py" line="178"/>
       <source>下载任务</source>
       <translation>Tác vụ</translation>
     </message>
     <message>
-      <location filename="../../view/windows/main_window.py" line="151"/>
+      <location filename="../../view/windows/main_window.py" line="182"/>
       <source>新建任务</source>
       <translation>Tác vụ mới</translation>
     </message>
     <message>
-      <location filename="../../view/windows/main_window.py" line="155"/>
+      <location filename="../../view/windows/main_window.py" line="187"/>
       <source>设置</source>
       <translation>Cài đặt</translation>
     </message>
     <message>
-      <location filename="../../view/windows/main_window.py" line="306"/>
+      <location filename="../../view/windows/main_window.py" line="419"/>
+      <source>浏览器扩展正在请求连接到 Ghost Downloader。
+
+来源: {0}
+扩展版本: {1}
+
+仅在你刚刚点击扩展里的&quot;自动配对&quot;时允许。</source>
+      <translation>Tiện ích mở rộng trình duyệt đang yêu cầu kết nối với Ghost Downloader.
+
+Nguồn: {0}
+Phiên bản tiện ích mở rộng: {1}
+
+Chỉ cho phép nếu bạn vừa bấm vào &quot;Tự động ghép nối&quot; trong tiện ích mở rộng.</translation>
+    </message>
+    <message>
+      <location filename="../../view/windows/main_window.py" line="422"/>
       <source>未知</source>
       <translation>Không rõ</translation>
     </message>
     <message>
-      <location filename="../../view/windows/main_window.py" line="305"/>
-      <source>浏览器扩展</source>
-      <translation>Tiện ích trình duyệt</translation>
-    </message>
-    <message>
-      <location filename="../../view/windows/main_window.py" line="302"/>
-      <source>浏览器扩展正在请求连接到 Ghost Downloader。
-
-来源: {0}
-客户端: {1}
-扩展版本: {2}
-
-仅在你刚刚点击扩展里的&quot;自动配对&quot;时允许。</source>
-      <translation>Một tiện ích trình duyệt đang yêu cầu ghép nối với Ghost Downloader.
-
-Nguồn: {0}
-Ứng dụng: {1}
-Phiên bản tiện ích: {2}
-
-Chỉ cho phép yêu cầu này nếu bạn vừa bấm &quot;Tự động ghép nối&quot; trong tiện ích.</translation>
-    </message>
-    <message>
-      <location filename="../../view/windows/main_window.py" line="308"/>
+      <location filename="../../view/windows/main_window.py" line="424"/>
       <source>浏览器扩展配对请求</source>
       <translation>Yêu cầu ghép nối tiện ích trình duyệt</translation>
     </message>
     <message>
-      <location filename="../../view/windows/main_window.py" line="309"/>
+      <location filename="../../view/windows/main_window.py" line="425"/>
       <source>允许配对</source>
       <translation>Cho phép</translation>
     </message>
     <message>
-      <location filename="../../view/windows/main_window.py" line="310"/>
+      <location filename="../../view/windows/main_window.py" line="426"/>
       <source>拒绝</source>
       <translation>Từ chối</translation>
     </message>
     <message>
-      <location filename="../../view/windows/main_window.py" line="320"/>
+      <location filename="../../view/windows/main_window.py" line="436"/>
       <source>浏览器扩展服务无法启动</source>
       <translation>Không thể khởi động dịch vụ tiện ích trình duyệt</translation>
     </message>
     <message>
-      <location filename="../../view/windows/main_window.py" line="323"/>
+      <location filename="../../view/windows/main_window.py" line="439"/>
       <source>Aria2 RPC 兼容服务无法启动</source>
       <translation>Không thể khởi động dịch vụ tương thích Aria2 RPC</translation>
     </message>
     <message>
-      <location filename="../../view/windows/main_window.py" line="336"/>
+      <location filename="../../view/windows/main_window.py" line="452"/>
       <source>前往设置</source>
       <translation>Mở Cài đặt</translation>
     </message>
     <message>
-      <location filename="../../view/windows/main_window.py" line="362"/>
+      <location filename="../../view/windows/main_window.py" line="478"/>
       <source>查看详情</source>
       <translation>Xem chi tiết</translation>
     </message>
     <message>
-      <location filename="../../view/windows/main_window.py" line="440"/>
+      <location filename="../../view/windows/main_window.py" line="558"/>
       <source>点击&quot;确定&quot;后将复制错误信息并打开反馈页面。
 
 {0}</source>
@@ -3010,57 +3010,62 @@ Chỉ cho phép yêu cầu này nếu bạn vừa bấm &quot;Tự động ghép
 {0}</translation>
     </message>
     <message>
-      <location filename="../../view/windows/main_window.py" line="444"/>
+      <location filename="../../view/windows/main_window.py" line="565"/>
       <source>查看日志</source>
       <translation>Xem nhật ký</translation>
     </message>
     <message>
-      <location filename="../../view/windows/main_window.py" line="529"/>
+      <location filename="../../view/windows/main_window.py" line="652"/>
       <source>是否完全退出程序？</source>
       <translation>Thoát hoàn toàn ứng dụng?</translation>
     </message>
     <message>
-      <location filename="../../view/windows/main_window.py" line="530"/>
+      <location filename="../../view/windows/main_window.py" line="653"/>
       <source>后台运行时可通过系统托盘图标重新打开。</source>
       <translation>Khi chạy nền, bạn có thể mở lại ứng dụng từ biểu tượng khay hệ thống.</translation>
     </message>
     <message>
-      <location filename="../../view/windows/main_window.py" line="533"/>
+      <location filename="../../view/windows/main_window.py" line="656"/>
       <source>退出程序</source>
       <translation>Thoát ứng dụng</translation>
     </message>
     <message>
-      <location filename="../../view/windows/main_window.py" line="534"/>
+      <location filename="../../view/windows/main_window.py" line="657"/>
       <source>继续在后台运行</source>
       <translation>Tiếp tục chạy nền</translation>
     </message>
     <message>
-      <location filename="../../view/windows/main_window.py" line="535"/>
+      <location filename="../../view/windows/main_window.py" line="658"/>
       <source>记住我的选择</source>
       <translation>Ghi nhớ lựa chọn của tôi</translation>
     </message>
     <message>
-      <location filename="../../view/windows/main_window.py" line="348"/>
+      <location filename="../../view/windows/main_window.py" line="464"/>
       <source>检测到新版本</source>
       <translation>Có phiên bản mới</translation>
     </message>
     <message>
-      <location filename="../../view/windows/main_window.py" line="349"/>
+      <location filename="../../view/windows/main_window.py" line="237"/>
+      <source>功能市场</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="../../view/windows/main_window.py" line="465"/>
       <source>最新版本: {0}</source>
       <translation>Phiên bản mới nhất: {0}</translation>
     </message>
     <message>
-      <location filename="../../view/windows/main_window.py" line="356"/>
+      <location filename="../../view/windows/main_window.py" line="472"/>
       <source>立即下载</source>
       <translation>Tải ngay</translation>
     </message>
     <message>
-      <location filename="../../view/windows/main_window.py" line="365"/>
+      <location filename="../../view/windows/main_window.py" line="481"/>
       <source>请作者喝咖啡</source>
       <translation>Ủng hộ tác giả ly cà phê</translation>
     </message>
     <message>
-      <location filename="../../../Ghost-Downloader-3.py" line="158"/>
+      <location filename="../../../Ghost-Downloader-3.py" line="153"/>
       <source>浏览器扩展已更新</source>
       <translation>Tiện Ích Mở Rộng Trình Duyệt Đã Được Cập Nhật</translation>
     </message>
@@ -3068,29 +3073,39 @@ Chỉ cho phép yêu cầu này nếu bạn vừa bấm &quot;Tự động ghép
   <context>
     <name>MarkdownViewer</name>
     <message>
-      <location filename="../../view/components/markdown_viewer.py" line="98"/>
+      <location filename="../../view/components/markdown_viewer.py" line="455"/>
       <source>Note</source>
       <translation>Lưu ý</translation>
     </message>
     <message>
-      <location filename="../../view/components/markdown_viewer.py" line="99"/>
+      <location filename="../../view/components/markdown_viewer.py" line="456"/>
       <source>Tip</source>
       <translation>Mẹo</translation>
     </message>
     <message>
-      <location filename="../../view/components/markdown_viewer.py" line="100"/>
+      <location filename="../../view/components/markdown_viewer.py" line="457"/>
       <source>Important</source>
       <translation>Quan trọng</translation>
     </message>
     <message>
-      <location filename="../../view/components/markdown_viewer.py" line="101"/>
+      <location filename="../../view/components/markdown_viewer.py" line="458"/>
       <source>Warning</source>
       <translation>Cảnh báo</translation>
     </message>
     <message>
-      <location filename="../../view/components/markdown_viewer.py" line="102"/>
+      <location filename="../../view/components/markdown_viewer.py" line="459"/>
       <source>Caution</source>
       <translation>Thận trọng</translation>
+    </message>
+    <message>
+      <location filename="../../view/components/markdown_viewer.py" line="461"/>
+      <source>在浏览器中播放视频</source>
+      <translation>Phát Video trong Trình Duyệt</translation>
+    </message>
+    <message>
+      <location filename="../../view/components/markdown_viewer.py" line="462"/>
+      <source>详情</source>
+      <translation>Chi tiết</translation>
     </message>
   </context>
   <context>
@@ -3104,12 +3119,12 @@ Chỉ cho phép yêu cầu này nếu bạn vừa bấm &quot;Tự động ghép
   <context>
     <name>MultiFileDraftCard</name>
     <message>
-      <location filename="../../view/cards/draft_cards.py" line="174"/>
+      <location filename="../../view/cards/draft_cards.py" line="187"/>
       <source>选择文件</source>
       <translation>Chọn tệp</translation>
     </message>
     <message>
-      <location filename="../../view/cards/draft_cards.py" line="203"/>
+      <location filename="../../view/cards/draft_cards.py" line="216"/>
       <source>{0}/{1} 个文件 · {2}</source>
       <translation>{0}/{1} tệp · {2}</translation>
     </message>
@@ -3117,12 +3132,12 @@ Chỉ cho phép yêu cầu này nếu bạn vừa bấm &quot;Tự động ghép
   <context>
     <name>MultiFileTaskCard</name>
     <message>
-      <location filename="../../view/cards/task_cards.py" line="574"/>
+      <location filename="../../view/cards/task_cards.py" line="573"/>
       <source>选择文件</source>
       <translation>Chọn Tệp</translation>
     </message>
     <message>
-      <location filename="../../view/cards/task_cards.py" line="597"/>
+      <location filename="../../view/cards/task_cards.py" line="596"/>
       <source>{0}/{1} 个文件</source>
       <translation>{0}/{1} tệp</translation>
     </message>
@@ -3253,42 +3268,37 @@ Còn trống {0}, cần {1}</translation>
       <translation>Bỏ qua</translation>
     </message>
     <message>
-      <location filename="../../platform/desktop_notification.py" line="159"/>
-      <source>浏览器扩展</source>
-      <translation>Tiện ích trình duyệt</translation>
+      <location filename="../../platform/desktop_notification.py" line="163"/>
+      <source>浏览器扩展 {0} 请求连接</source>
+      <translation>Tiện Ích Mở Rộng Trình Duyệt {0} Yêu Cầu Kết Nối</translation>
     </message>
     <message>
-      <location filename="../../platform/desktop_notification.py" line="160"/>
+      <location filename="../../platform/desktop_notification.py" line="159"/>
       <source>未知</source>
       <translation>Không rõ</translation>
     </message>
     <message>
-      <location filename="../../platform/desktop_notification.py" line="162"/>
+      <location filename="../../platform/desktop_notification.py" line="161"/>
       <source>浏览器扩展配对请求</source>
       <translation>Yêu cầu ghép nối tiện ích trình duyệt</translation>
     </message>
     <message>
       <location filename="../../platform/desktop_notification.py" line="164"/>
-      <source>{0} {1} 请求连接</source>
-      <translation>{0} {1} yêu cầu kết nối</translation>
-    </message>
-    <message>
-      <location filename="../../platform/desktop_notification.py" line="165"/>
       <source>来源: {0}</source>
       <translation>Nguồn: {0}</translation>
     </message>
     <message>
-      <location filename="../../platform/desktop_notification.py" line="166"/>
+      <location filename="../../platform/desktop_notification.py" line="165"/>
       <source>仅在你刚刚点击扩展里的&quot;自动配对&quot;时允许</source>
       <translation>Chỉ cho phép yêu cầu này nếu bạn vừa bấm &quot;Tự động ghép nối&quot; trong tiện ích</translation>
     </message>
     <message>
-      <location filename="../../platform/desktop_notification.py" line="169"/>
+      <location filename="../../platform/desktop_notification.py" line="168"/>
       <source>允许配对</source>
       <translation>Cho phép</translation>
     </message>
     <message>
-      <location filename="../../platform/desktop_notification.py" line="170"/>
+      <location filename="../../platform/desktop_notification.py" line="169"/>
       <source>拒绝</source>
       <translation>Từ chối</translation>
     </message>
@@ -3296,17 +3306,17 @@ Còn trống {0}, cần {1}</translation>
   <context>
     <name>OobeWindow</name>
     <message>
-      <location filename="../../view/windows/oobe_window.py" line="837"/>
+      <location filename="../../view/windows/oobe_window.py" line="835"/>
       <source>上一步</source>
       <translation>Quay lại</translation>
     </message>
     <message>
-      <location filename="../../view/windows/oobe_window.py" line="838"/>
+      <location filename="../../view/windows/oobe_window.py" line="836"/>
       <source>跳过全部</source>
       <translation>Bỏ qua tất cả</translation>
     </message>
     <message>
-      <location filename="../../view/windows/oobe_window.py" line="839"/>
+      <location filename="../../view/windows/oobe_window.py" line="837"/>
       <source>下一步</source>
       <translation>Tiếp theo</translation>
     </message>
@@ -3333,73 +3343,502 @@ Còn trống {0}, cần {1}</translation>
     </message>
   </context>
   <context>
-    <name>PackInfoDialog</name>
-    <message>
-      <location filename="../../view/dialogs/pack_info.py" line="100"/>
-      <source>功能包</source>
-      <translation>Gói tính năng</translation>
-    </message>
-    <message>
-      <location filename="../../view/dialogs/pack_info.py" line="101"/>
-      <source>功能包已更新</source>
-      <translation>Đã cập nhật gói tính năng</translation>
-    </message>
-    <message>
-      <location filename="../../view/dialogs/pack_info.py" line="101"/>
-      <source>重启软件后生效</source>
-      <translation>Khởi động lại ứng dụng để áp dụng</translation>
-    </message>
-    <message>
-      <location filename="../../view/dialogs/pack_info.py" line="120"/>
-      <source>辅助组件</source>
-      <translation>Thành phần hỗ trợ</translation>
-    </message>
-    <message>
-      <location filename="../../view/dialogs/pack_info.py" line="97"/>
-      <source>关闭</source>
-      <translation>Đóng</translation>
-    </message>
-  </context>
-  <context>
     <name>PackPage</name>
     <message>
       <location filename="../../../features/jack_yao/pack.py" line="52"/>
       <source>资源下载</source>
       <translation>Tài nguyên</translation>
     </message>
-  </context>
-  <context>
-    <name>PackRow</name>
     <message>
-      <location filename="../../view/dialogs/pack_info.py" line="64"/>
+      <location filename="../../view/dialogs/pack_dialogs.py" line="351"/>
+      <location filename="../../view/pages/pack_page.py" line="1898"/>
+      <source>Ghost Downloader 社区市场</source>
+      <translation>Chợ Cộng Đồng Ghost Downloader</translation>
+    </message>
+    <message>
+      <location filename="../../view/pages/pack_page.py" line="223"/>
+      <location filename="../../view/pages/pack_page.py" line="809"/>
+      <source>待重启生效</source>
+      <translation>Yêu Cầu Khởi Động Lại</translation>
+    </message>
+    <message>
+      <location filename="../../view/pages/pack_page.py" line="227"/>
+      <location filename="../../view/pages/pack_page.py" line="811"/>
+      <source>待重启卸载</source>
+      <translation>Gỡ Cài Đặt sau khi Khởi Động Lại</translation>
+    </message>
+    <message>
+      <location filename="../../view/pages/pack_page.py" line="233"/>
+      <location filename="../../view/pages/pack_page.py" line="235"/>
+      <location filename="../../view/pages/pack_page.py" line="2226"/>
+      <source>安装失败</source>
+      <translation>Cài Đặt Thất Bại</translation>
+    </message>
+    <message>
+      <location filename="../../view/pages/pack_page.py" line="238"/>
+      <location filename="../../view/pages/pack_page.py" line="966"/>
+      <source>重试</source>
+      <translation>Thử lại</translation>
+    </message>
+    <message>
+      <location filename="../../view/pages/pack_page.py" line="240"/>
+      <location filename="../../view/pages/pack_page.py" line="520"/>
+      <location filename="../../view/pages/pack_page.py" line="700"/>
+      <location filename="../../view/pages/pack_page.py" line="1105"/>
+      <source>更新</source>
+      <translation>Cập nhật</translation>
+    </message>
+    <message>
+      <location filename="../../view/pages/pack_page.py" line="243"/>
+      <location filename="../../view/pages/pack_page.py" line="1745"/>
+      <source>已安装</source>
+      <translation>Đã cài đặt</translation>
+    </message>
+    <message>
+      <location filename="../../view/pages/pack_page.py" line="248"/>
+      <source>不兼容</source>
+      <translation>Không tương thích</translation>
+    </message>
+    <message>
+      <location filename="../../view/pages/pack_page.py" line="251"/>
+      <location filename="../../view/pages/pack_page.py" line="521"/>
+      <location filename="../../view/pages/pack_page.py" line="933"/>
+      <location filename="../../view/pages/pack_page.py" line="1106"/>
+      <source>安装</source>
+      <translation>Cài đặt</translation>
+    </message>
+    <message>
+      <location filename="../../view/pages/pack_page.py" line="499"/>
+      <location filename="../../view/pages/pack_page.py" line="918"/>
+      <source>甄选</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="../../view/pages/pack_page.py" line="510"/>
+      <location filename="../../view/pages/pack_page.py" line="1140"/>
+      <source>需 GD &gt;= {0}</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="../../view/pages/pack_page.py" line="704"/>
+      <location filename="../../view/pages/pack_page.py" line="937"/>
+      <location filename="../../view/pages/pack_page.py" line="1327"/>
+      <source>打开目录</source>
+      <translation>Mở Thư Mục</translation>
+    </message>
+    <message>
+      <location filename="../../view/pages/pack_page.py" line="707"/>
+      <location filename="../../view/pages/pack_page.py" line="940"/>
+      <location filename="../../view/pages/pack_page.py" line="2310"/>
+      <source>卸载</source>
+      <translation>Gỡ cài đặt</translation>
+    </message>
+    <message>
+      <location filename="../../view/pages/pack_page.py" line="783"/>
       <source>更新中…</source>
       <translation>Đang cập nhật…</translation>
     </message>
     <message>
-      <location filename="../../view/dialogs/pack_info.py" line="65"/>
+      <location filename="../../view/pages/pack_page.py" line="786"/>
       <source>重启后生效</source>
-      <translation>Áp dụng sau khi khởi động lại</translation>
+      <translation>Áp Dụng Sau Khi Khởi Động Lại</translation>
     </message>
     <message>
-      <location filename="../../view/dialogs/pack_info.py" line="66"/>
+      <location filename="../../view/pages/pack_page.py" line="790"/>
       <source>更新失败</source>
-      <translation>Cập nhật thất bại</translation>
+      <translation>Cập Nhật Thất Bại</translation>
+    </message>
+    <message>
+      <location filename="../../view/pages/pack_page.py" line="802"/>
+      <source>更新中 {0}%</source>
+      <translation>Đang cập nhật {0}%</translation>
+    </message>
+    <message>
+      <location filename="../../view/pages/pack_page.py" line="814"/>
+      <source>操作失败</source>
+      <translation>Thao Tác Thất Bại</translation>
+    </message>
+    <message>
+      <location filename="../../view/pages/pack_page.py" line="816"/>
+      <source>重试更新</source>
+      <translation>Thử Cập Nhật Lại</translation>
+    </message>
+    <message>
+      <location filename="../../view/pages/pack_page.py" line="820"/>
+      <source>已禁用</source>
+      <translation>Đã tắt</translation>
+    </message>
+    <message>
+      <location filename="../../view/pages/pack_page.py" line="823"/>
+      <source>更新至 v{0}</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="../../view/pages/pack_page.py" line="910"/>
+      <source>返回</source>
+      <translation>Quay lại</translation>
+    </message>
+    <message>
+      <location filename="../../view/pages/pack_page.py" line="943"/>
+      <source>在浏览器中打开仓库</source>
+      <translation>Mở Kho Lưu Trữ trong Trình Duyệt</translation>
+    </message>
+    <message>
+      <location filename="../../view/pages/pack_page.py" line="957"/>
+      <source>正在加载介绍…</source>
+      <translation>Đang tải mô tả...</translation>
+    </message>
+    <message>
+      <location filename="../../view/pages/pack_page.py" line="963"/>
+      <location filename="../../view/pages/pack_page.py" line="1283"/>
+      <source>暂无介绍</source>
+      <translation>Không có mô tả</translation>
+    </message>
+    <message>
+      <location filename="../../view/pages/pack_page.py" line="971"/>
+      <source>暂无更新日志</source>
+      <translation>Không có nhật ký cập nhật</translation>
+    </message>
+    <message>
+      <location filename="../../view/pages/pack_page.py" line="977"/>
+      <source>介绍</source>
+      <translation>Mô tả</translation>
+    </message>
+    <message>
+      <location filename="../../view/pages/pack_page.py" line="978"/>
+      <source>更新日志</source>
+      <translation>Nhật ký cập nhật</translation>
+    </message>
+    <message>
+      <location filename="../../view/pages/pack_page.py" line="979"/>
+      <source>信息与依赖</source>
+      <translation>Thông tin &amp; Các phụ thuộc</translation>
+    </message>
+    <message>
+      <location filename="../../view/pages/pack_page.py" line="1126"/>
+      <source>功能包</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="../../view/pages/pack_page.py" line="1260"/>
+      <source>无法加载介绍页面</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="../../view/pages/pack_page.py" line="1290"/>
+      <source>已复制到剪贴板</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="../../view/pages/pack_page.py" line="1315"/>
+      <source>基本信息</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="../../view/pages/pack_page.py" line="1317"/>
+      <source>复制</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="../../view/pages/pack_page.py" line="1319"/>
+      <source>功能包 ID</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="../../view/pages/pack_page.py" line="1320"/>
+      <source>版本</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="../../view/pages/pack_page.py" line="1320"/>
+      <location filename="../../view/pages/pack_page.py" line="1324"/>
+      <source>未知</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="../../view/pages/pack_page.py" line="1323"/>
+      <source>兼容版本</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="../../view/pages/pack_page.py" line="1324"/>
+      <source>来源</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="../../view/pages/pack_page.py" line="1327"/>
+      <source>安装目录</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="../../view/pages/pack_page.py" line="1367"/>
+      <source>此功能包依赖</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="../../view/pages/pack_page.py" line="1368"/>
+      <source>依赖此功能包</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="../../view/pages/pack_page.py" line="1375"/>
+      <source>依赖关系</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="../../view/pages/pack_page.py" line="1568"/>
+      <source>功能包变更将在重启后生效</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="../../view/pages/pack_page.py" line="1604"/>
+      <source>向社区市场提交 Pull Request，或在市场设置中接入第三方源</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="../../view/pages/pack_page.py" line="1619"/>
+      <source>开发并贡献你的功能包</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="../../view/pages/pack_page.py" line="1622"/>
+      <source>社区市场</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="../../view/pages/pack_page.py" line="1627"/>
+      <source>前往仓库</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="../../view/pages/pack_page.py" line="1745"/>
+      <source>市场</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="../../view/pages/pack_page.py" line="1750"/>
+      <source>全部更新</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="../../view/pages/pack_page.py" line="1753"/>
+      <source>刷新市场目录</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="../../view/pages/pack_page.py" line="1755"/>
+      <source>市场设置</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="../../view/pages/pack_page.py" line="1756"/>
+      <location filename="../../view/pages/pack_page.py" line="1896"/>
+      <source>本地安装</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="../../view/pages/pack_page.py" line="1766"/>
+      <location filename="../../view/pages/pack_page.py" line="1963"/>
+      <location filename="../../view/pages/pack_page.py" line="2065"/>
+      <source>未找到匹配的功能包</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="../../view/pages/pack_page.py" line="1772"/>
+      <location filename="../../view/pages/pack_page.py" line="1963"/>
+      <source>暂未连接到市场源</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="../../view/pages/pack_page.py" line="1847"/>
+      <source>搜索功能包</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="../../view/pages/pack_page.py" line="1887"/>
+      <source>全部更新 ({0})</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="../../view/pages/pack_page.py" line="2000"/>
+      <source>第三方功能包</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="../../view/pages/pack_page.py" line="2001"/>
+      <source>官方功能包</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="../../view/pages/pack_page.py" line="2065"/>
+      <source>暂无已安装的功能包</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="../../view/pages/pack_page.py" line="2141"/>
+      <source>官方</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="../../view/pages/pack_page.py" line="2197"/>
+      <source>选择功能包压缩包</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="../../view/pages/pack_page.py" line="2197"/>
+      <source>功能包压缩包 (*.zip)</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="../../view/pages/pack_page.py" line="2205"/>
+      <source>无法安装功能包</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="../../view/pages/pack_page.py" line="2212"/>
+      <source>本地文件</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="../../view/pages/pack_page.py" line="2230"/>
+      <source>功能包已就绪</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="../../view/pages/pack_page.py" line="2231"/>
+      <source>{0} 将在重启后生效</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="../../view/pages/pack_page.py" line="2282"/>
+      <source>以下依赖此功能包的组件也将一并禁用：{0}</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="../../view/pages/pack_page.py" line="2285"/>
+      <source>当前有 {0} 个未完成任务属于这些功能包，禁用期间会保留任务记录并在重新启用后恢复。</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="../../view/pages/pack_page.py" line="2287"/>
+      <source>禁用功能包</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="../../view/pages/pack_page.py" line="2287"/>
+      <source>确定继续吗？</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="../../view/pages/pack_page.py" line="2294"/>
+      <source>启用该功能包需要同时启用其依赖：{0}。
+
+确定继续吗？</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="../../view/pages/pack_page.py" line="2295"/>
+      <source>启用功能包</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="../../view/pages/pack_page.py" line="2305"/>
+      <source>确定要卸载功能包 &quot;{0}&quot; 吗？变更将在重启后生效。</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="../../view/pages/pack_page.py" line="2309"/>
+      <source>注意：以下功能包依赖此组件：{0}</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="../../view/pages/pack_page.py" line="2310"/>
+      <source>卸载功能包</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="../../view/pages/pack_page.py" line="2315"/>
+      <source>卸载失败</source>
+      <translation type="unfinished"/>
+    </message>
+  </context>
+  <context>
+    <name>PackRiskDialog</name>
+    <message>
+      <location filename="../../view/dialogs/pack_dialogs.py" line="208"/>
+      <source>信任并安装</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="../../view/dialogs/pack_dialogs.py" line="209"/>
+      <source>取消</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="../../view/dialogs/pack_dialogs.py" line="211"/>
+      <source>安装第三方功能包</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="../../view/dialogs/pack_dialogs.py" line="214"/>
+      <source>安全提示</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="../../view/dialogs/pack_dialogs.py" line="214"/>
+      <source>高风险来源提示</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="../../view/dialogs/pack_dialogs.py" line="216"/>
+      <source>第三方功能包不在沙盒中运行，拥有与 Ghost Downloader 相同的系统权限，请仅安装你信任的功能包。</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="../../view/dialogs/pack_dialogs.py" line="218"/>
+      <source>该功能包来自自定义市场源或本地文件，未经社区市场审核，拥有与 Ghost Downloader 相同的系统权限。</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="../../view/dialogs/pack_dialogs.py" line="233"/>
+      <source>功能包 ID</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="../../view/dialogs/pack_dialogs.py" line="234"/>
+      <source>作者</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="../../view/dialogs/pack_dialogs.py" line="234"/>
+      <source>未知</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="../../view/dialogs/pack_dialogs.py" line="235"/>
+      <source>来源</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="../../view/dialogs/pack_dialogs.py" line="241"/>
+      <source>仓库地址</source>
+      <translation type="unfinished"/>
     </message>
   </context>
   <context>
     <name>PeerCard</name>
     <message>
-      <location filename="../../../features/bittorrent_pack/detail_cards.py" line="140"/>
+      <location filename="../../../features/bittorrent_pack/detail_cards.py" line="139"/>
       <source>Peer</source>
       <translation>Peer</translation>
     </message>
     <message>
-      <location filename="../../../features/bittorrent_pack/detail_cards.py" line="144"/>
+      <location filename="../../../features/bittorrent_pack/detail_cards.py" line="141"/>
       <source>地址</source>
       <translation>Địa chỉ</translation>
     </message>
     <message>
-      <location filename="../../../features/bittorrent_pack/detail_cards.py" line="144"/>
+      <location filename="../../../features/bittorrent_pack/detail_cards.py" line="142"/>
       <source>客户端</source>
       <translation>Ứng dụng khách</translation>
     </message>
@@ -3409,17 +3848,17 @@ Còn trống {0}, cần {1}</translation>
       <translation>Tải xuống</translation>
     </message>
     <message>
-      <location filename="../../../features/bittorrent_pack/detail_cards.py" line="144"/>
+      <location filename="../../../features/bittorrent_pack/detail_cards.py" line="148"/>
       <source>上传</source>
       <translation>Tải lên</translation>
     </message>
     <message>
-      <location filename="../../../features/bittorrent_pack/detail_cards.py" line="146"/>
+      <location filename="../../../features/bittorrent_pack/detail_cards.py" line="156"/>
       <source>任务运行时显示</source>
       <translation>Hiển thị khi tác vụ đang chạy</translation>
     </message>
     <message>
-      <location filename="../../../features/bittorrent_pack/detail_cards.py" line="164"/>
+      <location filename="../../../features/bittorrent_pack/detail_cards.py" line="171"/>
       <source>{0}
 {1}
 标志 {2}  进度 {3}</source>
@@ -3579,12 +4018,12 @@ Ký tự đại diện: *.pcs.baidu.com (khớp tất cả tên miền phụ)</t
   <context>
     <name>PresetRowWidget</name>
     <message>
-      <location filename="../../view/components/setting_cards.py" line="512"/>
+      <location filename="../../view/components/setting_cards.py" line="510"/>
       <source>编辑</source>
       <translation>Chỉnh sửa</translation>
     </message>
     <message>
-      <location filename="../../view/components/setting_cards.py" line="514"/>
+      <location filename="../../view/components/setting_cards.py" line="512"/>
       <source>删除</source>
       <translation>Xóa</translation>
     </message>
@@ -3592,12 +4031,12 @@ Ký tự đại diện: *.pcs.baidu.com (khớp tất cả tên miền phụ)</t
   <context>
     <name>Presets</name>
     <message>
-      <location filename="../../config/cfg.py" line="222"/>
+      <location filename="../../config/cfg.py" line="218"/>
       <source>默认</source>
       <translation>Mặc định</translation>
     </message>
     <message>
-      <location filename="../../config/cfg.py" line="353"/>
+      <location filename="../../config/cfg.py" line="369"/>
       <source>百度网盘客户端</source>
       <translation>Ứng dụng Baidu Netdisk</translation>
     </message>
@@ -3633,120 +4072,173 @@ Ký tự đại diện: *.pcs.baidu.com (khớp tất cả tên miền phụ)</t
   <context>
     <name>ProxySettingCard</name>
     <message>
-      <location filename="../../view/components/setting_cards.py" line="145"/>
+      <location filename="../../view/components/setting_cards.py" line="146"/>
       <source>代理</source>
       <translation>Proxy</translation>
     </message>
     <message>
-      <location filename="../../view/components/setting_cards.py" line="146"/>
+      <location filename="../../view/components/setting_cards.py" line="147"/>
       <source>设置下载时希望使用的代理</source>
       <translation>Thiết lập proxy sử dụng khi tải xuống</translation>
     </message>
     <message>
-      <location filename="../../view/components/setting_cards.py" line="155"/>
+      <location filename="../../view/components/setting_cards.py" line="156"/>
       <source>不使用代理</source>
       <translation>Không dùng proxy</translation>
     </message>
     <message>
-      <location filename="../../view/components/setting_cards.py" line="156"/>
+      <location filename="../../view/components/setting_cards.py" line="157"/>
       <source>自动检测系统代理</source>
       <translation>Tự động phát hiện proxy hệ thống</translation>
     </message>
     <message>
-      <location filename="../../view/components/setting_cards.py" line="157"/>
+      <location filename="../../view/components/setting_cards.py" line="158"/>
       <source>使用自定义代理</source>
       <translation>Dùng proxy tùy chỉnh</translation>
     </message>
     <message>
-      <location filename="../../view/components/setting_cards.py" line="209"/>
+      <location filename="../../view/components/setting_cards.py" line="210"/>
       <source>编辑代理服务器: </source>
       <translation>Máy chủ proxy: </translation>
     </message>
     <message>
-      <location filename="../../view/components/setting_cards.py" line="266"/>
+      <location filename="../../view/components/setting_cards.py" line="276"/>
       <source>请填写代理地址</source>
       <translation>Vui lòng nhập địa chỉ proxy</translation>
     </message>
     <message>
-      <location filename="../../view/components/setting_cards.py" line="300"/>
+      <location filename="../../view/components/setting_cards.py" line="290"/>
       <source>、</source>
       <translation>, </translation>
     </message>
     <message>
-      <location filename="../../view/components/setting_cards.py" line="302"/>
+      <location filename="../../view/components/setting_cards.py" line="292"/>
       <source>{0} 不支持当前代理协议，将直连；使用 SOCKS5 可兼容全部下载方式</source>
       <translation>{0} không hỗ trợ giao thức proxy hiện tại nên sẽ kết nối trực tiếp; hãy dùng SOCKS5 để tương thích mọi phương thức tải</translation>
     </message>
     <message>
-      <location filename="../../view/components/setting_cards.py" line="164"/>
+      <location filename="../../view/components/setting_cards.py" line="165"/>
       <source>代理 IP 地址</source>
       <translation>Địa chỉ IP proxy</translation>
     </message>
     <message>
-      <location filename="../../view/components/setting_cards.py" line="166"/>
+      <location filename="../../view/components/setting_cards.py" line="167"/>
       <source>端口</source>
       <translation>Cổng</translation>
     </message>
     <message>
-      <location filename="../../view/components/setting_cards.py" line="218"/>
+      <location filename="../../view/components/setting_cards.py" line="219"/>
       <source>认证信息: </source>
       <translation>Thông tin xác thực: </translation>
     </message>
     <message>
-      <location filename="../../view/components/setting_cards.py" line="171"/>
+      <location filename="../../view/components/setting_cards.py" line="172"/>
       <source>用户名（可选）</source>
       <translation>Tên người dùng (tùy chọn)</translation>
     </message>
     <message>
-      <location filename="../../view/components/setting_cards.py" line="173"/>
+      <location filename="../../view/components/setting_cards.py" line="174"/>
       <source>密码（可选）</source>
       <translation>Mật khẩu (tùy chọn)</translation>
     </message>
+  </context>
+  <context>
+    <name>RegistryDialog</name>
     <message>
-      <location filename="../../view/components/setting_cards.py" line="261"/>
-      <source>未检测到代理</source>
-      <translation>Không phát hiện proxy</translation>
+      <location filename="../../view/dialogs/pack_dialogs.py" line="356"/>
+      <source>内置中心市场源</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="../../view/dialogs/pack_dialogs.py" line="365"/>
+      <source>移除市场源</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="../../view/dialogs/pack_dialogs.py" line="419"/>
+      <source>关闭</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="../../view/dialogs/pack_dialogs.py" line="421"/>
+      <source>市场设置</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="../../view/dialogs/pack_dialogs.py" line="424"/>
+      <source>自动下载第三方功能包更新</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="../../view/dialogs/pack_dialogs.py" line="426"/>
+      <source>检测到新版本时在后台下载并暂存，重启后生效</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="../../view/dialogs/pack_dialogs.py" line="433"/>
+      <source>使用 GitHub 加速</source>
+      <translation>Dùng Tăng Tốc GitHub</translation>
+    </message>
+    <message>
+      <location filename="../../view/dialogs/pack_dialogs.py" line="435"/>
+      <source>拉取功能包、介绍与图片时与镜像站竞速</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="../../view/dialogs/pack_dialogs.py" line="442"/>
+      <source>市场源</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="../../view/dialogs/pack_dialogs.py" line="445"/>
+      <source>输入自定义市场源 index.json 地址</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="../../view/dialogs/pack_dialogs.py" line="450"/>
+      <source>添加市场源</source>
+      <translation type="unfinished"/>
     </message>
   </context>
   <context>
     <name>ReleaseInfoDialog</name>
     <message>
-      <location filename="../../view/dialogs/release_info.py" line="31"/>
+      <location filename="../../view/dialogs/release_info.py" line="48"/>
       <source>⚠️ 预发布版本</source>
       <translation>⚠️ Bản thử nghiệm</translation>
     </message>
     <message>
-      <location filename="../../view/dialogs/release_info.py" line="45"/>
+      <location filename="../../view/dialogs/release_info.py" line="43"/>
       <source>下载</source>
       <translation>Tải xuống</translation>
     </message>
     <message>
-      <location filename="../../view/dialogs/release_info.py" line="48"/>
+      <location filename="../../view/dialogs/release_info.py" line="51"/>
       <source>打开发布页</source>
       <translation>Mở trang phát hành</translation>
     </message>
     <message>
-      <location filename="../../view/dialogs/release_info.py" line="50"/>
+      <location filename="../../view/dialogs/release_info.py" line="54"/>
       <source>赞助作者</source>
       <translation>Ủng hộ tác giả</translation>
     </message>
     <message>
-      <location filename="../../view/dialogs/release_info.py" line="53"/>
+      <location filename="../../view/dialogs/release_info.py" line="63"/>
       <source>暂无更新说明</source>
       <translation>Chưa có ghi chú phát hành</translation>
     </message>
     <message>
-      <location filename="../../view/dialogs/release_info.py" line="62"/>
+      <location filename="../../view/dialogs/release_info.py" line="74"/>
       <source>文件名</source>
       <translation>Tên tệp</translation>
     </message>
     <message>
-      <location filename="../../view/dialogs/release_info.py" line="62"/>
+      <location filename="../../view/dialogs/release_info.py" line="74"/>
       <source>大小</source>
       <translation>Kích thước</translation>
     </message>
     <message>
-      <location filename="../../view/dialogs/release_info.py" line="62"/>
+      <location filename="../../view/dialogs/release_info.py" line="74"/>
       <source>下载次数</source>
       <translation>Lượt tải</translation>
     </message>
@@ -3754,89 +4246,89 @@ Ký tự đại diện: *.pcs.baidu.com (khớp tất cả tên miền phụ)</t
   <context>
     <name>RuntimeCard</name>
     <message>
-      <location filename="../../view/components/setting_cards.py" line="928"/>
-      <location filename="../../view/components/setting_cards.py" line="998"/>
+      <location filename="../../view/components/setting_cards.py" line="926"/>
+      <location filename="../../view/components/setting_cards.py" line="996"/>
       <source>正在检测运行时...</source>
       <translation>Đang kiểm tra Runtime...</translation>
     </message>
     <message>
-      <location filename="../../view/components/setting_cards.py" line="942"/>
-      <location filename="../../view/components/setting_cards.py" line="1026"/>
+      <location filename="../../view/components/setting_cards.py" line="940"/>
+      <location filename="../../view/components/setting_cards.py" line="1024"/>
       <source>一键安装</source>
       <translation>Cài đặt nhanh</translation>
     </message>
     <message>
-      <location filename="../../view/components/setting_cards.py" line="983"/>
+      <location filename="../../view/components/setting_cards.py" line="981"/>
       <source>正在准备...</source>
       <translation>Đang chuẩn bị...</translation>
     </message>
     <message>
-      <location filename="../../view/components/setting_cards.py" line="985"/>
+      <location filename="../../view/components/setting_cards.py" line="983"/>
       <source>正在下载... {0}%</source>
       <translation>Đang tải xuống... {0}%</translation>
     </message>
     <message>
-      <location filename="../../view/components/setting_cards.py" line="989"/>
+      <location filename="../../view/components/setting_cards.py" line="987"/>
       <source>取消安装</source>
       <translation>Hủy cài đặt</translation>
     </message>
     <message>
-      <location filename="../../view/components/setting_cards.py" line="945"/>
+      <location filename="../../view/components/setting_cards.py" line="943"/>
       <source>卸载</source>
       <translation>Gỡ cài đặt</translation>
     </message>
     <message>
-      <location filename="../../view/components/setting_cards.py" line="947"/>
+      <location filename="../../view/components/setting_cards.py" line="945"/>
       <source>刷新</source>
       <translation>Làm mới</translation>
     </message>
     <message>
-      <location filename="../../view/components/setting_cards.py" line="987"/>
+      <location filename="../../view/components/setting_cards.py" line="985"/>
       <source>正在安装...</source>
       <translation>Đang cài đặt...</translation>
     </message>
     <message>
-      <location filename="../../view/components/setting_cards.py" line="1010"/>
+      <location filename="../../view/components/setting_cards.py" line="1008"/>
       <source>版本: {0}（最新: {1}）</source>
       <translation>Phiên bản: {0} (Mới nhất: {1})</translation>
     </message>
     <message>
-      <location filename="../../view/components/setting_cards.py" line="1012"/>
+      <location filename="../../view/components/setting_cards.py" line="1010"/>
       <source>版本: {0}</source>
       <translation>Phiên bản: {0}</translation>
     </message>
     <message>
-      <location filename="../../view/components/setting_cards.py" line="1014"/>
+      <location filename="../../view/components/setting_cards.py" line="1012"/>
       <source>最新版本: {0}</source>
       <translation>Phiên bản mới nhất: {0}</translation>
     </message>
     <message>
-      <location filename="../../view/components/setting_cards.py" line="1053"/>
+      <location filename="../../view/components/setting_cards.py" line="1051"/>
       <source>确认卸载</source>
       <translation>Xác nhận gỡ cài đặt</translation>
     </message>
     <message>
-      <location filename="../../view/components/setting_cards.py" line="1054"/>
+      <location filename="../../view/components/setting_cards.py" line="1052"/>
       <source>确定要卸载 {0} 吗？</source>
       <translation>Bạn có chắc muốn gỡ cài đặt {0} không?</translation>
     </message>
     <message>
-      <location filename="../../view/components/setting_cards.py" line="1065"/>
+      <location filename="../../view/components/setting_cards.py" line="1063"/>
       <source>卸载失败</source>
       <translation>Gỡ cài đặt thất bại</translation>
     </message>
     <message>
-      <location filename="../../view/components/setting_cards.py" line="1017"/>
+      <location filename="../../view/components/setting_cards.py" line="1015"/>
       <source>路径: {0}</source>
       <translation>Đường dẫn: {0}</translation>
     </message>
     <message>
-      <location filename="../../view/components/setting_cards.py" line="1020"/>
+      <location filename="../../view/components/setting_cards.py" line="1018"/>
       <source>未检测到可用的 {0}</source>
       <translation>Không phát hiện {0} khả dụng</translation>
     </message>
     <message>
-      <location filename="../../view/components/setting_cards.py" line="1023"/>
+      <location filename="../../view/components/setting_cards.py" line="1021"/>
       <source>更新到 {0}</source>
       <translation>Cập nhật lên {0}</translation>
     </message>
@@ -3844,22 +4336,22 @@ Ký tự đại diện: *.pcs.baidu.com (khớp tất cả tên miền phụ)</t
   <context>
     <name>RuntimeInstallPage</name>
     <message>
-      <location filename="../../view/windows/oobe_window.py" line="591"/>
+      <location filename="../../view/windows/oobe_window.py" line="590"/>
       <source>安装推荐组件</source>
       <translation>Cài đặt thành phần đề xuất</translation>
     </message>
     <message>
-      <location filename="../../view/windows/oobe_window.py" line="592"/>
+      <location filename="../../view/windows/oobe_window.py" line="591"/>
       <source>点击下一步将自动安装勾选的组件，稍后可在设置中管理</source>
       <translation>Bấm Tiếp theo để tự động cài đặt các thành phần đã chọn; bạn có thể quản lý chúng sau trong Cài đặt</translation>
     </message>
     <message>
-      <location filename="../../view/windows/oobe_window.py" line="594"/>
+      <location filename="../../view/windows/oobe_window.py" line="593"/>
       <source>推荐组件</source>
       <translation>Thành phần đề xuất</translation>
     </message>
     <message>
-      <location filename="../../view/windows/oobe_window.py" line="624"/>
+      <location filename="../../view/windows/oobe_window.py" line="623"/>
       <source>已安装</source>
       <translation>Đã cài đặt</translation>
     </message>
@@ -4004,13 +4496,13 @@ Ký tự đại diện: *.pcs.baidu.com (khớp tất cả tên miền phụ)</t
   <context>
     <name>SelectFileCard</name>
     <message>
-      <location filename="../../view/components/setting_cards.py" line="897"/>
-      <location filename="../../view/components/setting_cards.py" line="911"/>
+      <location filename="../../view/components/setting_cards.py" line="895"/>
+      <location filename="../../view/components/setting_cards.py" line="909"/>
       <source>选择文件</source>
       <translation>Chọn tệp</translation>
     </message>
     <message>
-      <location filename="../../view/components/setting_cards.py" line="899"/>
+      <location filename="../../view/components/setting_cards.py" line="897"/>
       <source>清除路径</source>
       <translation>Xóa đường dẫn</translation>
     </message>
@@ -4018,17 +4510,17 @@ Ký tự đại diện: *.pcs.baidu.com (khớp tất cả tên miền phụ)</t
   <context>
     <name>SelectFolderSettingCard</name>
     <message>
-      <location filename="../../view/components/setting_cards.py" line="460"/>
+      <location filename="../../view/components/setting_cards.py" line="458"/>
       <source>浏览文件夹</source>
       <translation>Duyệt thư mục</translation>
     </message>
     <message>
-      <location filename="../../view/components/setting_cards.py" line="462"/>
+      <location filename="../../view/components/setting_cards.py" line="460"/>
       <source>恢复默认路径</source>
       <translation>Khôi phục đường dẫn mặc định</translation>
     </message>
     <message>
-      <location filename="../../view/components/setting_cards.py" line="474"/>
+      <location filename="../../view/components/setting_cards.py" line="472"/>
       <source>选择文件夹</source>
       <translation>Chọn thư mục</translation>
     </message>
@@ -4036,670 +4528,710 @@ Ký tự đại diện: *.pcs.baidu.com (khớp tất cả tên miền phụ)</t
   <context>
     <name>SettingPage</name>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="233"/>
+      <location filename="../../view/pages/setting_page.py" line="244"/>
       <source>浏览器扩展</source>
       <translation>Tiện ích trình duyệt</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="340"/>
+      <location filename="../../view/pages/setting_page.py" line="351"/>
       <source>个性化</source>
       <translation>Cá nhân hóa</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="395"/>
+      <location filename="../../view/pages/setting_page.py" line="418"/>
       <source>应用</source>
       <translation>Ứng dụng</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="466"/>
-      <location filename="../../view/pages/setting_page.py" line="480"/>
+      <location filename="../../view/pages/setting_page.py" line="489"/>
+      <location filename="../../view/pages/setting_page.py" line="503"/>
       <source>关于</source>
       <translation>Giới thiệu</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="188"/>
+      <location filename="../../view/pages/setting_page.py" line="199"/>
       <source>最大任务数</source>
       <translation>Số tác vụ tối đa</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="189"/>
+      <location filename="../../view/pages/setting_page.py" line="200"/>
       <source>最多能同时进行的任务数量</source>
       <translation>Số tác vụ tối đa có thể chạy đồng thời</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="190"/>
+      <location filename="../../view/pages/setting_page.py" line="201"/>
       <source>预分配线程数</source>
       <translation>Số luồng tải cấp trước</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="191"/>
+      <location filename="../../view/pages/setting_page.py" line="202"/>
       <source>线程越多，下载越快。线程数大于 64 时，有触发反爬导致文件损坏的风险</source>
       <translation>Càng nhiều luồng, tải càng nhanh
 Vượt quá 64 luồng có nguy cơ bị chặn tải và làm hỏng tệp</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="192"/>
+      <location filename="../../view/pages/setting_page.py" line="203"/>
       <source>自动提速</source>
       <translation>Tự động tăng tốc</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="193"/>
+      <location filename="../../view/pages/setting_page.py" line="204"/>
       <source>AI 实时检测各线程效率并自动增加线程数以提高下载速度</source>
       <translation>Theo dõi hiệu suất từng luồng tải theo thời gian thực và tự tăng số luồng để tải nhanh hơn</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="196"/>
+      <location filename="../../view/pages/setting_page.py" line="207"/>
       <source>每线程剩余量大于此值时, 有线程完成或自动提速条件满足会触发重新分配</source>
       <translation>Khi dung lượng còn lại mỗi luồng lớn hơn mức này, hệ thống sẽ phân bổ lại
 khi có luồng hoàn tất hoặc đạt điều kiện Tự động tăng tốc</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="181"/>
+      <location filename="../../view/pages/setting_page.py" line="192"/>
       <source>下载限速</source>
       <translation>Giới hạn tốc độ tải</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="182"/>
+      <location filename="../../view/pages/setting_page.py" line="193"/>
       <source>当下载任务界面限速开关开启时，所有任务将根据此值进行限速</source>
       <translation>Khi bật giới hạn tốc độ ở trang Tác vụ, tổng tốc độ của mọi tác vụ sẽ bị giới hạn theo mức này</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="224"/>
+      <location filename="../../view/pages/setting_page.py" line="235"/>
       <source>下载时验证 SSL 证书</source>
       <translation>Xác minh chứng chỉ SSL khi tải</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="225"/>
+      <location filename="../../view/pages/setting_page.py" line="236"/>
       <source>文件无法下载时，可尝试关闭该选项</source>
       <translation>Nếu không thể tải tệp, hãy thử tắt tùy chọn này</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="235"/>
+      <location filename="../../view/pages/setting_page.py" line="246"/>
       <source>启用浏览器扩展</source>
       <translation>Bật tiện ích trình duyệt</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="236"/>
-      <location filename="../../view/pages/setting_page.py" line="590"/>
+      <location filename="../../view/pages/setting_page.py" line="247"/>
+      <location filename="../../view/pages/setting_page.py" line="614"/>
       <source>接收来自浏览器的下载信息，请安装浏览器扩展后使用</source>
       <translation>Nhận liên kết tải từ trình duyệt; vui lòng cài đặt tiện ích trình duyệt trước khi dùng</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="268"/>
+      <location filename="../../view/pages/setting_page.py" line="279"/>
       <source>复制令牌</source>
       <translation>Sao chép token</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="268"/>
+      <location filename="../../view/pages/setting_page.py" line="279"/>
       <source>配对令牌</source>
       <translation>Token ghép nối</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="272"/>
+      <location filename="../../view/pages/setting_page.py" line="283"/>
       <source>重新生成令牌</source>
       <translation>Tạo lại token</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="348"/>
+      <location filename="../../view/pages/setting_page.py" line="359"/>
       <source>应用主题</source>
       <translation>Giao diện ứng dụng</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="349"/>
+      <location filename="../../view/pages/setting_page.py" line="360"/>
       <source>更改应用程序的外观</source>
       <translation>Thay đổi diện mạo của ứng dụng</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="350"/>
+      <location filename="../../view/pages/setting_page.py" line="361"/>
       <source>浅色</source>
       <translation>Sáng</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="350"/>
+      <location filename="../../view/pages/setting_page.py" line="361"/>
       <source>深色</source>
       <translation>Tối</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="350"/>
+      <location filename="../../view/pages/setting_page.py" line="361"/>
       <source>跟随系统设置</source>
       <translation>Theo cài đặt hệ thống</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="355"/>
-      <location filename="../../view/pages/setting_page.py" line="362"/>
+      <location filename="../../view/pages/setting_page.py" line="366"/>
+      <location filename="../../view/pages/setting_page.py" line="373"/>
       <source>窗口背景透明材质</source>
       <translation>Hiệu ứng nền trong suốt cửa sổ</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="356"/>
-      <location filename="../../view/pages/setting_page.py" line="363"/>
+      <location filename="../../view/pages/setting_page.py" line="367"/>
+      <location filename="../../view/pages/setting_page.py" line="374"/>
       <source>设置窗口背景透明效果和透明材质</source>
       <translation>Điều chỉnh hiệu ứng và chất liệu nền trong suốt cho cửa sổ</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="342"/>
+      <location filename="../../view/pages/setting_page.py" line="353"/>
       <source>界面缩放</source>
       <translation>Tỉ lệ giao diện</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="313"/>
+      <location filename="../../view/pages/setting_page.py" line="324"/>
       <source>Aria2 RPC 兼容</source>
       <translation>Tương thích Aria2 RPC</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="171"/>
+      <location filename="../../view/pages/setting_page.py" line="182"/>
       <source>下载路径</source>
       <translation>Đường dẫn tải xuống</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="171"/>
+      <location filename="../../view/pages/setting_page.py" line="182"/>
       <source>文件默认保存位置</source>
       <translation>Vị trí lưu tệp mặc định</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="199"/>
+      <location filename="../../view/pages/setting_page.py" line="210"/>
       <source>保留文件修改时间</source>
       <translation>Giữ nguyên thời gian sửa đổi tệp</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="200"/>
+      <location filename="../../view/pages/setting_page.py" line="211"/>
       <source>下载完成后将文件的修改时间设为服务器提供的 Last-Modified 值</source>
       <translation>Sau khi tải xong, đặt thời gian sửa đổi của tệp theo giá trị Last-Modified từ máy chủ</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="258"/>
+      <location filename="../../view/pages/setting_page.py" line="269"/>
       <source>Edge 商店</source>
       <translation>Cửa hàng Edge</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="254"/>
+      <location filename="../../view/pages/setting_page.py" line="265"/>
       <source>从商店安装扩展</source>
       <translation>Cài tiện ích từ cửa hàng</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="255"/>
+      <location filename="../../view/pages/setting_page.py" line="266"/>
       <source>商店版扩展需等待审核后才能获得更新</source>
       <translation>Phiên bản trên cửa hàng cần chờ xét duyệt trước khi nhận bản cập nhật</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="263"/>
+      <location filename="../../view/pages/setting_page.py" line="274"/>
       <source>Chrome 商店</source>
       <translation>Cửa hàng Chrome</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="253"/>
+      <location filename="../../view/pages/setting_page.py" line="264"/>
       <source>Firefox 商店</source>
       <translation>Cửa hàng Firefox</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="134"/>
+      <location filename="../../view/pages/setting_page.py" line="145"/>
       <source>未找到匹配的设置项</source>
       <translation>Không tìm thấy mục cài đặt phù hợp</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="221"/>
+      <location filename="../../view/pages/setting_page.py" line="232"/>
       <source>使用系统 DNS</source>
       <translation>Dùng DNS hệ thống</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="222"/>
+      <location filename="../../view/pages/setting_page.py" line="233"/>
       <source>使用操作系统的 DNS 解析，兼容 TUN、VPN 和代理等网络环境</source>
       <translation>Dùng trình phân giải DNS của hệ điều hành để tương thích tốt hơn với TUN, VPN và proxy</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="241"/>
+      <location filename="../../view/pages/setting_page.py" line="252"/>
       <source>一键安装</source>
       <translation>Cài đặt nhanh</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="242"/>
+      <location filename="../../view/pages/setting_page.py" line="253"/>
       <source>安装到 Chromium 浏览器</source>
       <translation>Cài vào trình duyệt Chromium</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="243"/>
+      <location filename="../../view/pages/setting_page.py" line="254"/>
       <source>自动解包扩展并引导加载（Chrome / Brave 等），扩展随桌面端更新自动升级</source>
       <translation>Tự động giải nén tiện ích và hướng dẫn nạp (Chrome / Brave, v.v.); tiện ích tự cập nhật cùng ứng dụng máy tính</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="246"/>
+      <location filename="../../view/pages/setting_page.py" line="257"/>
       <source>导出 CRX</source>
       <translation>Xuất tệp CRX</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="283"/>
+      <location filename="../../view/pages/setting_page.py" line="294"/>
       <source>服务端口</source>
       <translation>Cổng dịch vụ</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="284"/>
+      <location filename="../../view/pages/setting_page.py" line="295"/>
       <source>浏览器扩展连接使用的端口</source>
       <translation>Cổng dùng để kết nối với tiện ích trình duyệt</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="292"/>
+      <location filename="../../view/pages/setting_page.py" line="303"/>
       <source>允许浏览器扩展唤醒</source>
       <translation>Cho phép tiện ích trình duyệt khởi chạy ứng dụng</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="293"/>
+      <location filename="../../view/pages/setting_page.py" line="304"/>
       <source>浏览器扩展可通过 ghostdownloader:// 协议启动桌面端</source>
       <translation>Tiện ích trình duyệt có thể mở ứng dụng qua giao thức ghostdownloader://</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="315"/>
+      <location filename="../../view/pages/setting_page.py" line="326"/>
       <source>启用 Aria2 RPC 兼容</source>
       <translation>Bật tương thích Aria2 RPC</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="315"/>
-      <location filename="../../view/pages/setting_page.py" line="604"/>
+      <location filename="../../view/pages/setting_page.py" line="326"/>
+      <location filename="../../view/pages/setting_page.py" line="632"/>
       <source>兼容 Aria2 JSON-RPC 协议，可接收外部工具发送的下载链接</source>
       <translation>Hỗ trợ giao thức Aria2 JSON-RPC để nhận liên kết tải từ công cụ bên ngoài</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="320"/>
+      <location filename="../../view/pages/setting_page.py" line="331"/>
       <source>监听端口</source>
       <translation>Cổng lắng nghe</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="173"/>
+      <location filename="../../view/pages/setting_page.py" line="184"/>
       <source>系统默认</source>
       <translation>Mặc định hệ thống</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="170"/>
+      <location filename="../../view/pages/setting_page.py" line="181"/>
       <source>下载设置</source>
       <translation>Tải xuống</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="217"/>
+      <location filename="../../view/pages/setting_page.py" line="228"/>
       <source>网络设置</source>
       <translation>Mạng</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="203"/>
+      <location filename="../../view/pages/setting_page.py" line="214"/>
       <source>记住上次使用的下载路径</source>
       <translation>Nhớ vị trí tải xuống gần nhất</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="204"/>
+      <location filename="../../view/pages/setting_page.py" line="215"/>
       <source>新建任务默认使用上次下载的文件夹，无记录时使用默认下载路径</source>
       <translation>Tác vụ mới sẽ dùng thư mục tải xuống gần nhất lầm mặc định; sử dụng đươngf dẫn mặc định nếu không có bản ghi</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="207"/>
+      <location filename="../../view/pages/setting_page.py" line="218"/>
       <source>同名文件</source>
       <translation>Tệp trùng tên</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="208"/>
+      <location filename="../../view/pages/setting_page.py" line="219"/>
       <source>下载目录中已有同名文件时的处理方式</source>
       <translation>Cách xử lý khi thư mục lưu đã có tệp trùng tên</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="209"/>
+      <location filename="../../view/pages/setting_page.py" line="220"/>
       <source>保留两者</source>
       <translation>Giữ cả hai</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="209"/>
+      <location filename="../../view/pages/setting_page.py" line="220"/>
       <source>覆盖</source>
       <translation>Ghi đè</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="209"/>
+      <location filename="../../view/pages/setting_page.py" line="220"/>
       <source>询问</source>
       <translation>Hỏi</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="210"/>
+      <location filename="../../view/pages/setting_page.py" line="221"/>
       <source>自动移除缺失的任务</source>
       <translation>Tự động gỡ tác vụ bị thiếu tệp</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="211"/>
+      <location filename="../../view/pages/setting_page.py" line="222"/>
       <source>文件被删除、移走或所在磁盘未连接时，自动从列表中移除已完成的任务</source>
       <translation>Tự động gỡ khỏi danh sách các tác vụ đã hoàn tất khi tệp bị xóa,
 di chuyển hoặc ổ đĩa chứa tệp chưa được kết nối</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="277"/>
+      <location filename="../../view/pages/setting_page.py" line="288"/>
       <source>自动选择端口</source>
       <translation>Tự động chọn cổng</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="278"/>
+      <location filename="../../view/pages/setting_page.py" line="289"/>
       <source>端口冲突时自动切换至可用候选端口</source>
       <translation>Tự động chuyển sang cổng khả dụng khác khi xảy ra xung đột cổng</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="299"/>
+      <location filename="../../view/pages/setting_page.py" line="310"/>
       <source>收到外部任务时</source>
       <translation>Khi Nhận Tác Vụ Từ Bên Ngoài</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="300"/>
+      <location filename="../../view/pages/setting_page.py" line="311"/>
       <source>浏览器扩展或 Aria2 RPC 发来任务时，按默认设置直接开始，或先弹窗修改保存位置、文件名等选项</source>
       <translation>Khi các tác vụ được gửi bởi tiện ích mở rộng trình duyệt hoặc Aria2 RPC, hãy bắt đầu ngay lập tức với cài đặt mặc định hoặc hiển thị cửa sổ bật lên trước để thay đổi vị trí lưu, tên tệp và các tùy chọn khác</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="301"/>
+      <location filename="../../view/pages/setting_page.py" line="312"/>
       <source>直接开始下载</source>
       <translation>Bắt Đầu Tải Xuống Trực Tiếp</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="301"/>
+      <location filename="../../view/pages/setting_page.py" line="312"/>
       <source>弹窗确认后再下载</source>
       <translation>Xác Nhận trong Cửa Sổ Bật Lên Trước Khi Tải Xuống</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="321"/>
+      <location filename="../../view/pages/setting_page.py" line="332"/>
       <source>Aria2 RPC 默认端口为 16800</source>
       <translation>Cổng Aria2 RPC mặc định là 16800</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="325"/>
+      <location filename="../../view/pages/setting_page.py" line="336"/>
       <source>令牌</source>
       <translation>Token xác thực</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="326"/>
+      <location filename="../../view/pages/setting_page.py" line="337"/>
       <source>若设置，客户端需传入 token 才可创建任务</source>
       <translation>Nếu thiết lập, ứng dụng gửi yêu cầu phải kèm theo token này mới tạo được tác vụ</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="328"/>
+      <location filename="../../view/pages/setting_page.py" line="339"/>
       <source>可选</source>
       <translation>Không bắt buộc</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="332"/>
+      <location filename="../../view/pages/setting_page.py" line="343"/>
       <source>模拟浏览器指纹</source>
       <translation>Giả lập dấu vân tay trình duyệt</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="333"/>
+      <location filename="../../view/pages/setting_page.py" line="344"/>
       <source>为通过 Aria2 RPC 接收的任务附加浏览器 TLS 指纹与请求头</source>
       <translation>Gắn dấu vân tay TLS và header yêu cầu của trình duyệt cho các tác vụ nhận qua Aria2 RPC</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="343"/>
+      <location filename="../../view/pages/setting_page.py" line="354"/>
       <source>改变应用程序界面的缩放比例, 0% 为自动</source>
       <translation>Điều chỉnh tỉ lệ phóng to giao diện ứng dụng (0% là tự động)</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="369"/>
+      <location filename="../../view/pages/setting_page.py" line="380"/>
       <source>在 Dock 栏中显示程序</source>
       <translation>Hiển thị biểu tượng trên Dock</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="370"/>
+      <location filename="../../view/pages/setting_page.py" line="381"/>
       <source>关闭后可通过菜单栏图标继续使用程序</source>
       <translation>Khi tắt, bạn vẫn có thể mở ứng dụng qua biểu tượng trên thanh menu</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="374"/>
+      <location filename="../../view/pages/setting_page.py" line="385"/>
       <source>在 Dock 图标上显示实时速度</source>
       <translation>Hiển thị tốc độ thực trên biểu tượng Dock</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="375"/>
+      <location filename="../../view/pages/setting_page.py" line="386"/>
       <source>下载时在程序坞图标上叠加当前速度</source>
       <translation>Hiển thị tốc độ tải hiện tại trực tiếp lên biểu tượng Dock</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="382"/>
+      <location filename="../../view/pages/setting_page.py" line="393"/>
       <source>在菜单栏显示实时速度</source>
       <translation>Hiển thị tốc độ thực trên thanh menu</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="383"/>
+      <location filename="../../view/pages/setting_page.py" line="394"/>
       <source>下载时在菜单栏图标旁显示当前速度</source>
       <translation>Hiển thị tốc độ tải hiện tại cạnh biểu tượng trên thanh menu</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="387"/>
+      <location filename="../../view/pages/setting_page.py" line="399"/>
+      <source>显示系统托盘图标</source>
+      <translation>Hiển Thị Biểu Tượng Khay Hệ Thống</translation>
+    </message>
+    <message>
+      <location filename="../../view/pages/setting_page.py" line="400"/>
+      <source>关闭后可重新启动程序再次打开主窗口</source>
+      <translation>Nếu tắt, hãy khởi động lại ứng dụng để mở lại cửa sổ chính</translation>
+    </message>
+    <message>
+      <location filename="../../view/pages/setting_page.py" line="405"/>
+      <source>关闭后仍可在 关于 -&gt; 功能包 中打开</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="../../view/pages/setting_page.py" line="410"/>
       <source>语言</source>
       <translation>Ngôn ngữ</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="388"/>
+      <location filename="../../view/pages/setting_page.py" line="411"/>
       <source>设置界面的首选语言</source>
       <translation>Chọn ngôn ngữ ưu tiên cho giao diện</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="389"/>
+      <location filename="../../view/pages/setting_page.py" line="412"/>
       <source>使用系统设置</source>
       <translation>Theo cài đặt hệ thống</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="404"/>
+      <location filename="../../view/pages/setting_page.py" line="427"/>
       <source>切换到用户模式</source>
       <translation>Chuyển sang chế độ người dùng</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="405"/>
-      <location filename="../../view/pages/setting_page.py" line="411"/>
+      <location filename="../../view/pages/setting_page.py" line="428"/>
+      <location filename="../../view/pages/setting_page.py" line="434"/>
       <source>数据存储模式</source>
       <translation>Chế độ lưu trữ dữ liệu</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="406"/>
+      <location filename="../../view/pages/setting_page.py" line="429"/>
       <source>当前为 Portable 模式，数据保存在程序旁: {0}</source>
       <translation>Đang chạy ở chế độ Portable, dữ liệu lưu cạnh ứng dụng:
 {0}</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="410"/>
+      <location filename="../../view/pages/setting_page.py" line="433"/>
       <source>切换到 Portable 模式</source>
       <translation>Chuyển sang chế độ Portable</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="412"/>
+      <location filename="../../view/pages/setting_page.py" line="435"/>
       <source>当前为用户模式，数据保存在: {0}</source>
       <translation>Đang chạy ở chế độ người dùng, dữ liệu lưu tại:
 {0}</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="423"/>
+      <location filename="../../view/pages/setting_page.py" line="446"/>
       <source>命令行工具</source>
       <translation>Công cụ dòng lệnh</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="424"/>
+      <location filename="../../view/pages/setting_page.py" line="447"/>
       <source>安装后可在终端中使用 ghd 命令添加和管理任务</source>
       <translation>Sau khi cài đặt, dùng lệnh ghd trong terminal để thêm và quản lý tác vụ</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="442"/>
+      <location filename="../../view/pages/setting_page.py" line="465"/>
       <source>下载完成提示音</source>
       <translation>Âm Thanh Khi Tải Xuống Hoàn Tất</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="443"/>
+      <location filename="../../view/pages/setting_page.py" line="466"/>
       <source>下载完成时播放提示音，关闭通知方式时同样生效</source>
       <translation>Phát âm thanh khi quá trình tải xuống hoàn tất; chức năng này cũng áp dụng khi Kiểu Thông Báo bị Tắt</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="485"/>
+      <location filename="../../view/pages/setting_page.py" line="499"/>
+      <source>管理功能包</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="../../view/pages/setting_page.py" line="500"/>
+      <source>查看、启用或卸载已安装的功能包</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="../../view/pages/setting_page.py" line="508"/>
       <source>在应用程序启动时检查更新</source>
       <translation>Kiểm tra cập nhật khi khởi động</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="486"/>
+      <location filename="../../view/pages/setting_page.py" line="509"/>
       <source>新版本将更稳定，并具有更多功能</source>
       <translation>Phiên bản mới ổn định hơn và có thêm nhiều tính năng</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="432"/>
+      <location filename="../../view/pages/setting_page.py" line="455"/>
       <source>关闭主窗口时</source>
       <translation>Khi đóng cửa sổ chính</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="433"/>
+      <location filename="../../view/pages/setting_page.py" line="456"/>
       <source>设置关闭主窗口后程序继续在后台运行还是退出</source>
       <translation>Chọn tiếp tục chạy nền hay thoát hẳn khi đóng cửa sổ chính</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="434"/>
+      <location filename="../../view/pages/setting_page.py" line="457"/>
       <source>关闭时询问</source>
       <translation>Hỏi khi đóng</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="434"/>
+      <location filename="../../view/pages/setting_page.py" line="457"/>
       <source>继续在后台运行</source>
       <translation>Tiếp tục chạy nền</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="434"/>
+      <location filename="../../view/pages/setting_page.py" line="457"/>
       <source>退出程序</source>
       <translation>Thoát ứng dụng</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="470"/>
+      <location filename="../../view/pages/setting_page.py" line="493"/>
       <source>通过提供反馈来帮助我们改进 Ghost Downloader，也可查看日志排查问题</source>
       <translation>Giúp cải thiện Ghost Downloader bằng cách gửi phản hồi,
 hoặc xem nhật ký để khắc phục sự cố</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="476"/>
-      <source>查看详情</source>
-      <translation>Xem chi tiết</translation>
-    </message>
-    <message>
-      <location filename="../../view/pages/setting_page.py" line="476"/>
+      <location filename="../../view/pages/setting_page.py" line="499"/>
       <source>功能包</source>
       <translation>Gói tính năng</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="477"/>
-      <source>管理已安装的功能包</source>
-      <translation>Quản lý các gói tính năng đã cài đặt</translation>
-    </message>
-    <message>
-      <location filename="../../view/pages/setting_page.py" line="608"/>
+      <location filename="../../view/pages/setting_page.py" line="636"/>
       <source>正在端口 {} 上监听</source>
       <translation>Đang lắng nghe trên cổng {}</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="439"/>
+      <location filename="../../view/pages/setting_page.py" line="462"/>
       <source>系统通知</source>
       <translation>Thông báo hệ thống</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="416"/>
+      <location filename="../../view/pages/setting_page.py" line="404"/>
+      <source>在侧边栏显示功能市场</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="../../view/pages/setting_page.py" line="439"/>
       <source>新建任务的下载进度</source>
       <translation>Tiến trình tải của tác vụ mới</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="417"/>
+      <location filename="../../view/pages/setting_page.py" line="440"/>
       <source>选择新建任务下载进度的显示方式</source>
       <translation>Chọn cách hiển thị tiến trình tải của tác vụ mới</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="418"/>
+      <location filename="../../view/pages/setting_page.py" line="441"/>
       <source>不显示</source>
       <translation>Không hiển thị</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="418"/>
+      <location filename="../../view/pages/setting_page.py" line="441"/>
       <source>通过弹窗显示</source>
       <translation>Hiển thị qua cửa sổ bật lên</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="418"/>
+      <location filename="../../view/pages/setting_page.py" line="441"/>
       <source>显示于任务栏</source>
       <translation>Hiển thị trên thanh tác vụ</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="437"/>
+      <location filename="../../view/pages/setting_page.py" line="460"/>
       <source>通知方式</source>
       <translation>Kiểu thông báo</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="438"/>
+      <location filename="../../view/pages/setting_page.py" line="461"/>
       <source>下载完成、磁盘空间不足等提示的显示方式</source>
       <translation>Cách hiển thị các thông báo như tải xong, thiếu dung lượng ổ đĩa, v.v.</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="439"/>
+      <location filename="../../view/pages/setting_page.py" line="462"/>
       <source>弹窗</source>
       <translation>Cửa sổ bật lên</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="440"/>
+      <location filename="../../view/pages/setting_page.py" line="463"/>
       <source>关闭</source>
       <translation>Tắt</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="449"/>
+      <location filename="../../view/pages/setting_page.py" line="472"/>
       <source>复制链接后先询问</source>
       <translation>Hỏi xác nhận khi sao chép liên kết</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="450"/>
+      <location filename="../../view/pages/setting_page.py" line="473"/>
       <source>主窗口关闭或最小化时，开启则先弹出窗口询问是否下载，关闭则直接打开主窗口。</source>
       <translation>Khi cửa sổ chính đang đóng hoặc thu nhỏ, bật để hỏi xác nhận trước khi tải;
 tắt để mở thẳng cửa sổ chính.</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="638"/>
+      <location filename="../../view/pages/setting_page.py" line="622"/>
+      <source>已连接 (桌面端自管理)</source>
+      <translation>Đã kết nối (Do ứng dụng máy tính quản lý)</translation>
+    </message>
+    <message>
+      <location filename="../../view/pages/setting_page.py" line="624"/>
+      <source>已连接 (商店安装)</source>
+      <translation>Đã kết nối (Cài Đặt từ Cửa Hàng)</translation>
+    </message>
+    <message>
+      <location filename="../../view/pages/setting_page.py" line="626"/>
+      <source>已连接 v{}</source>
+      <translation>Đã kết nối v{}</translation>
+    </message>
+    <message>
+      <location filename="../../view/pages/setting_page.py" line="626"/>
+      <source>已连接</source>
+      <translation>Đã kết nối</translation>
+    </message>
+    <message>
+      <location filename="../../view/pages/setting_page.py" line="666"/>
       <source>卸载</source>
       <translation>Gỡ cài đặt</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="638"/>
+      <location filename="../../view/pages/setting_page.py" line="666"/>
       <source>安装</source>
       <translation>Cài đặt</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="650"/>
+      <location filename="../../view/pages/setting_page.py" line="678"/>
       <source>已卸载命令行工具</source>
       <translation>Đã gỡ công cụ dòng lệnh</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="653"/>
+      <location filename="../../view/pages/setting_page.py" line="681"/>
       <source>新打开的终端即可使用 ghd</source>
       <translation>Có thể dùng lệnh ghd trong terminal mới mở</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="655"/>
+      <location filename="../../view/pages/setting_page.py" line="683"/>
       <source>新打开的终端即可使用 ghd；若提示找不到命令，请将 ~/.local/bin 添加到 PATH</source>
       <translation>Có thể dùng ghd trong terminal mới mở; nếu báo không tìm thấy lệnh, hãy thêm ~/.local/bin vào PATH</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="656"/>
+      <location filename="../../view/pages/setting_page.py" line="684"/>
       <source>已安装命令行工具</source>
       <translation>Đã cài công cụ dòng lệnh</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="662"/>
+      <location filename="../../view/pages/setting_page.py" line="690"/>
       <source>卸载命令行工具失败</source>
       <translation>Gỡ công cụ dòng lệnh thất bại</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="662"/>
+      <location filename="../../view/pages/setting_page.py" line="690"/>
       <source>安装命令行工具失败</source>
       <translation>Cài công cụ dòng lệnh thất bại</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="670"/>
+      <location filename="../../view/pages/setting_page.py" line="698"/>
       <source>用户模式</source>
       <translation>Chế độ người dùng</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="670"/>
+      <location filename="../../view/pages/setting_page.py" line="698"/>
       <source>Portable 模式</source>
       <translation>Chế độ Portable</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="672"/>
+      <location filename="../../view/pages/setting_page.py" line="700"/>
       <source>切换数据存储模式</source>
       <translation>Chuyển chế độ lưu trữ dữ liệu</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="673"/>
+      <location filename="../../view/pages/setting_page.py" line="701"/>
       <source>确定要切换到{0}吗？
 
 数据将被复制到新位置，程序随后退出。请手动重新打开。</source>
@@ -4708,124 +5240,124 @@ tắt để mở thẳng cửa sổ chính.</translation>
 Dữ liệu sẽ được sao chép sang vị trí mới và ứng dụng sẽ thoát. Vui lòng mở lại ứng dụng thủ công.</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="693"/>
+      <location filename="../../view/pages/setting_page.py" line="715"/>
       <source>正在检查更新...</source>
       <translation>Đang kiểm tra cập nhật...</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="705"/>
+      <location filename="../../view/pages/setting_page.py" line="727"/>
       <source>当前已是最新版本</source>
       <translation>Bạn đang dùng phiên bản mới nhất</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="702"/>
+      <location filename="../../view/pages/setting_page.py" line="724"/>
       <source>检查更新失败</source>
       <translation>Kiểm tra cập nhật thất bại</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="702"/>
+      <location filename="../../view/pages/setting_page.py" line="724"/>
       <source>无法获取最新版本信息</source>
       <translation>Không thể lấy thông tin phiên bản mới nhất</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="718"/>
+      <location filename="../../view/pages/setting_page.py" line="740"/>
       <source>搜索设置</source>
       <translation>Tìm kiếm cài đặt</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="397"/>
+      <location filename="../../view/pages/setting_page.py" line="420"/>
       <source>开机启动</source>
       <translation>Khởi động cùng hệ thống</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="398"/>
+      <location filename="../../view/pages/setting_page.py" line="421"/>
       <source>在系统启动时静默运行 Ghost Downloader</source>
       <translation>Chạy thu nhỏ Ghost Downloader khi khởi động hệ thống</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="491"/>
+      <location filename="../../view/pages/setting_page.py" line="514"/>
       <source>打开作者的个人空间</source>
       <translation>Mở trang cá nhân của tác giả</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="492"/>
+      <location filename="../../view/pages/setting_page.py" line="515"/>
       <source>了解作者</source>
       <translation>Thông tin tác giả</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="492"/>
+      <location filename="../../view/pages/setting_page.py" line="515"/>
       <source>发现更多 {} 的作品</source>
       <translation>Xem thêm dự án khác của {}</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="468"/>
-      <location filename="../../view/pages/setting_page.py" line="469"/>
+      <location filename="../../view/pages/setting_page.py" line="491"/>
+      <location filename="../../view/pages/setting_page.py" line="492"/>
       <source>提供反馈</source>
       <translation>Gửi phản hồi</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="195"/>
+      <location filename="../../view/pages/setting_page.py" line="206"/>
       <source>最小再分配大小</source>
       <translation>Kích thước phân bổ lại tối thiểu</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="472"/>
+      <location filename="../../view/pages/setting_page.py" line="495"/>
       <source>查看日志</source>
       <translation>Xem nhật ký</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="480"/>
-      <location filename="../../view/pages/setting_page.py" line="693"/>
+      <location filename="../../view/pages/setting_page.py" line="503"/>
+      <location filename="../../view/pages/setting_page.py" line="715"/>
       <source>检查更新</source>
       <translation>Kiểm tra cập nhật</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="554"/>
+      <location filename="../../view/pages/setting_page.py" line="578"/>
       <source>已配置</source>
       <translation>Đã lưu cấu hình</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="554"/>
+      <location filename="../../view/pages/setting_page.py" line="578"/>
       <source>重启软件后生效</source>
       <translation>Khởi động lại ứng dụng để áp dụng</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="562"/>
+      <location filename="../../view/pages/setting_page.py" line="586"/>
       <source>已复制配对令牌</source>
       <translation>Đã sao chép token ghép nối</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="568"/>
+      <location filename="../../view/pages/setting_page.py" line="592"/>
       <source>已重新生成配对令牌</source>
       <translation>Đã tạo lại token ghép nối</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="568"/>
+      <location filename="../../view/pages/setting_page.py" line="592"/>
       <source>新令牌已复制到剪贴板</source>
       <translation>Đã sao chép token mới vào Clipboard</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="583"/>
+      <location filename="../../view/pages/setting_page.py" line="607"/>
       <source>解包失败</source>
       <translation>Giải nén thất bại</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="594"/>
+      <location filename="../../view/pages/setting_page.py" line="618"/>
       <source>未连接</source>
       <translation>Chưa kết nối</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="596"/>
+      <location filename="../../view/pages/setting_page.py" line="622"/>
       <source>已连接 v{} (桌面端自管理)</source>
       <translation>Đã kết nối v{} (Do ứng dụng máy tính quản lý)</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="598"/>
+      <location filename="../../view/pages/setting_page.py" line="624"/>
       <source>已连接 v{} (商店安装)</source>
       <translation>Đã kết nối v{} (Cài từ cửa hàng)</translation>
     </message>
     <message>
-      <location filename="../../view/pages/setting_page.py" line="615"/>
+      <location filename="../../view/pages/setting_page.py" line="643"/>
       <source>选择导出路径</source>
       <translation>Chọn đường dẫn xuất</translation>
     </message>
@@ -4833,7 +5365,7 @@ Dữ liệu sẽ được sao chép sang vị trí mới và ứng dụng sẽ t
   <context>
     <name>Shutdown</name>
     <message>
-      <location filename="../../../Ghost-Downloader-3.py" line="304"/>
+      <location filename="../../../Ghost-Downloader-3.py" line="306"/>
       <source>正在保存任务进度</source>
       <translation>Đang lưu tiến trình tác vụ</translation>
     </message>
@@ -4849,6 +5381,21 @@ Dữ liệu sẽ được sao chép sang vị trí mới và ứng dụng sẽ t
       <location filename="../../../features/arxiv_pack/cards.py" line="64"/>
       <source>TeX 源码</source>
       <translation>Mã nguồn TeX</translation>
+    </message>
+  </context>
+  <context>
+    <name>StandaloneWrapper</name>
+    <message>
+      <location filename="../../view/dialogs/task_draft.py" line="80"/>
+      <location filename="../../view/dialogs/task_draft.py" line="95"/>
+      <source>取消置顶</source>
+      <translation>Tắt Luôn Nổi Trên Cùng</translation>
+    </message>
+    <message>
+      <location filename="../../view/dialogs/task_draft.py" line="80"/>
+      <location filename="../../view/dialogs/task_draft.py" line="95"/>
+      <source>置顶</source>
+      <translation>Bật Luôn Nổi Trên Cùng</translation>
     </message>
   </context>
   <context>
@@ -4914,13 +5461,13 @@ Dữ liệu sẽ được sao chép sang vị trí mới và ứng dụng sẽ t
     <name>SwitchSettingCard</name>
     <message>
       <location filename="../../view/components/category_settings.py" line="89"/>
-      <location filename="../../view/components/setting_cards.py" line="340"/>
+      <location filename="../../view/components/setting_cards.py" line="338"/>
       <source>On</source>
       <translation>Bật</translation>
     </message>
     <message>
       <location filename="../../view/components/category_settings.py" line="90"/>
-      <location filename="../../view/components/setting_cards.py" line="341"/>
+      <location filename="../../view/components/setting_cards.py" line="339"/>
       <source>Off</source>
       <translation>Tắt</translation>
     </message>
@@ -5052,42 +5599,42 @@ Dữ liệu sẽ được sao chép sang vị trí mới và ứng dụng sẽ t
       <translation>Thêm</translation>
     </message>
     <message>
-      <location filename="../../view/cards/task_cards.py" line="448"/>
+      <location filename="../../view/cards/task_cards.py" line="447"/>
       <source>任务详情</source>
       <translation>Chi tiết tác vụ</translation>
     </message>
     <message>
-      <location filename="../../view/cards/task_cards.py" line="452"/>
+      <location filename="../../view/cards/task_cards.py" line="451"/>
       <source>在单独弹窗中显示下载进度</source>
       <translation>Hiển thị tiến trình tải trong cửa sổ bật lên riêng</translation>
     </message>
     <message>
-      <location filename="../../view/cards/task_cards.py" line="457"/>
+      <location filename="../../view/cards/task_cards.py" line="456"/>
       <source>复制下载链接</source>
       <translation>Sao chép liên kết tải</translation>
     </message>
     <message>
-      <location filename="../../view/cards/task_cards.py" line="462"/>
+      <location filename="../../view/cards/task_cards.py" line="461"/>
       <source>编辑任务参数...</source>
       <translation>Chỉnh sửa tùy chọn tác vụ...</translation>
     </message>
     <message>
-      <location filename="../../view/cards/task_cards.py" line="466"/>
+      <location filename="../../view/cards/task_cards.py" line="465"/>
       <source>移到最前</source>
       <translation>Đưa lên đầu</translation>
     </message>
     <message>
-      <location filename="../../view/cards/task_cards.py" line="470"/>
+      <location filename="../../view/cards/task_cards.py" line="469"/>
       <source>重新下载</source>
       <translation>Tải lại</translation>
     </message>
     <message>
-      <location filename="../../view/cards/task_cards.py" line="475"/>
+      <location filename="../../view/cards/task_cards.py" line="474"/>
       <source>移动到分类</source>
       <translation>Chuyển vào danh mục</translation>
     </message>
     <message>
-      <location filename="../../view/cards/task_cards.py" line="477"/>
+      <location filename="../../view/cards/task_cards.py" line="476"/>
       <source>未分类</source>
       <translation>Chưa phân loại</translation>
     </message>
@@ -5153,58 +5700,58 @@ Dữ liệu sẽ được sao chép sang vị trí mới và ứng dụng sẽ t
   <context>
     <name>TaskDraftDialog</name>
     <message>
-      <location filename="../../view/dialogs/task_draft.py" line="87"/>
+      <location filename="../../view/dialogs/task_draft.py" line="142"/>
       <source>添加任务</source>
       <translation>Thêm tác vụ</translation>
     </message>
     <message>
-      <location filename="../../view/dialogs/task_draft.py" line="92"/>
+      <location filename="../../view/dialogs/task_draft.py" line="147"/>
       <source>批量添加</source>
       <translation>Thêm hàng loạt</translation>
     </message>
     <message>
-      <location filename="../../view/dialogs/task_draft.py" line="93"/>
-      <location filename="../../view/dialogs/task_draft.py" line="395"/>
+      <location filename="../../view/dialogs/task_draft.py" line="148"/>
+      <location filename="../../view/dialogs/task_draft.py" line="451"/>
       <source>导入文件</source>
       <translation>Nhập tệp</translation>
     </message>
     <message>
-      <location filename="../../view/dialogs/task_draft.py" line="108"/>
+      <location filename="../../view/dialogs/task_draft.py" line="163"/>
       <source>添加多个下载链接时，请确保每行只有一个下载链接</source>
       <translation>Khi thêm nhiều liên kết tải, vui lòng đảm bảo mỗi dòng chỉ có một liên kết</translation>
     </message>
     <message>
-      <location filename="../../view/dialogs/task_draft.py" line="118"/>
+      <location filename="../../view/dialogs/task_draft.py" line="173"/>
       <source>下载</source>
       <translation>Tải xuống</translation>
     </message>
     <message>
-      <location filename="../../view/dialogs/task_draft.py" line="120"/>
+      <location filename="../../view/dialogs/task_draft.py" line="175"/>
       <source>稍后下载</source>
       <translation>Tải sau</translation>
     </message>
     <message>
-      <location filename="../../view/dialogs/task_draft.py" line="126"/>
+      <location filename="../../view/dialogs/task_draft.py" line="181"/>
       <source>取消</source>
       <translation>Hủy</translation>
     </message>
     <message>
-      <location filename="../../view/dialogs/task_draft.py" line="332"/>
+      <location filename="../../view/dialogs/task_draft.py" line="389"/>
       <source>无法添加任务</source>
       <translation>Không thể thêm tác vụ</translation>
     </message>
     <message>
-      <location filename="../../view/dialogs/task_draft.py" line="341"/>
+      <location filename="../../view/dialogs/task_draft.py" line="398"/>
       <source>更改默认文件夹</source>
       <translation>Đổi thư mục mặc định</translation>
     </message>
     <message>
-      <location filename="../../view/dialogs/task_draft.py" line="347"/>
+      <location filename="../../view/dialogs/task_draft.py" line="404"/>
       <source>选择默认下载文件夹</source>
       <translation>Chọn thư mục tải xuống mặc định</translation>
     </message>
     <message>
-      <location filename="../../view/dialogs/task_draft.py" line="390"/>
+      <location filename="../../view/dialogs/task_draft.py" line="446"/>
       <source>所有可导入文件 ({0})</source>
       <translation>Tất cả định dạng hỗ trợ ({0})</translation>
     </message>
@@ -5212,9 +5759,14 @@ Dữ liệu sẽ được sao chép sang vị trí mới và ứng dụng sẽ t
   <context>
     <name>TaskDrawer</name>
     <message>
-      <location filename="../../view/dialogs/task_drawer.py" line="410"/>
+      <location filename="../../view/dialogs/task_drawer.py" line="482"/>
       <source>任务详情</source>
       <translation>Chi tiết tác vụ</translation>
+    </message>
+    <message>
+      <location filename="../../view/dialogs/task_drawer.py" line="545"/>
+      <source>概览</source>
+      <translation>Tổng quan</translation>
     </message>
   </context>
   <context>
@@ -5245,7 +5797,42 @@ Dữ liệu sẽ được sao chép sang vị trí mới và ứng dụng sẽ t
       <translation>Máy chủ trả về phản hồi phạm vi không hợp lệ</translation>
     </message>
     <message>
+      <location filename="../../../features/ftp_pack/i18n.py" line="3"/>
+      <source>FTP 连接超时</source>
+      <translation>Kết nối FTP hết thời gian chờ</translation>
+    </message>
+    <message>
       <location filename="../../../features/ftp_pack/i18n.py" line="4"/>
+      <source>FTP 登录认证失败</source>
+      <translation>Xác thực đăng nhập FTP thất bại</translation>
+    </message>
+    <message>
+      <location filename="../../../features/ftp_pack/i18n.py" line="5"/>
+      <source>FTP 路径不存在或无权访问</source>
+      <translation>Đường dẫn FTP không tồn tại hoặc truy cập bị từ chối</translation>
+    </message>
+    <message>
+      <location filename="../../../features/ftp_pack/i18n.py" line="6"/>
+      <source>FTP 服务器返回了错误（{code}）</source>
+      <translation>Máy chủ FTP trả về lỗi ({code})</translation>
+    </message>
+    <message>
+      <location filename="../../../features/ftp_pack/i18n.py" line="7"/>
+      <source>FTP 错误：{detail}</source>
+      <translation>Lỗi FTP: {detail}</translation>
+    </message>
+    <message>
+      <location filename="../../../features/ftp_pack/i18n.py" line="8"/>
+      <source>当前 FTP 路径既不是普通文件，也不是目录</source>
+      <translation>Đường dẫn FTP hiện tại không phải là một tệp thông thường cũng không phải là một thư mục</translation>
+    </message>
+    <message>
+      <location filename="../../../features/ftp_pack/i18n.py" line="9"/>
+      <source>该 FTP 目录中没有可下载的普通文件</source>
+      <translation>Hiện không có tệp tin thông thường nào để tải xuống trong thư mục FTP này</translation>
+    </message>
+    <message>
+      <location filename="../../../features/ftp_pack/i18n.py" line="10"/>
       <location filename="../../../features/http_pack/i18n.py" line="7"/>
       <source>连接已中断，已下载的内容已保留（{detail}）</source>
       <translation>Kết nối bị gián đoạn; nội dung đã tải xuống được lưu giữ ({detail})</translation>
@@ -5255,11 +5842,6 @@ Dữ liệu sẽ được sao chép sang vị trí mới và ứng dụng sẽ t
       <location filename="../../../features/http_pack/i18n.py" line="4"/>
       <source>磁盘空间不足</source>
       <translation>Không đủ dung lượng ổ đĩa</translation>
-    </message>
-    <message>
-      <location filename="../../../features/ftp_pack/i18n.py" line="3"/>
-      <source>无法建立 FTP 连接</source>
-      <translation>Không thể kết nối FTP</translation>
     </message>
     <message>
       <location filename="../../i18n.py" line="57"/>
@@ -5380,6 +5962,111 @@ Dữ liệu sẽ được sao chép sang vị trí mới và ứng dụng sẽ t
       <location filename="../../i18n.py" line="87"/>
       <source>新链接的内容与原任务不同，请重新添加任务</source>
       <translation>Nội dung của liên kết mới khác với tác vụ ban đầu, vui lòng thêm tác vụ mới</translation>
+    </message>
+    <message>
+      <location filename="../../i18n.py" line="89"/>
+      <source>压缩包不允许包含符号链接：{path}</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="../../i18n.py" line="90"/>
+      <source>压缩包为空</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="../../i18n.py" line="91"/>
+      <source>压缩包须包含根目录或单层目录内的 manifest.toml</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="../../i18n.py" line="92"/>
+      <source>压缩包缺少 manifest.toml</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="../../i18n.py" line="93"/>
+      <source>压缩包不存在：{path}</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="../../i18n.py" line="94"/>
+      <source>无效的 ZIP 压缩包：{detail}</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="../../i18n.py" line="95"/>
+      <source>manifest.toml 格式无效：{detail}</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="../../i18n.py" line="96"/>
+      <source>manifest.toml 缺少 [pack] 节</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="../../i18n.py" line="97"/>
+      <source>manifest.toml 的 entry 无效</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="../../i18n.py" line="98"/>
+      <source>功能包入口文件不存在：{entry}</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="../../i18n.py" line="99"/>
+      <source>manifest.toml 缺少有效的 class 字段</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="../../i18n.py" line="100"/>
+      <source>manifest.toml 的 dependencies 无效</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="../../i18n.py" line="101"/>
+      <source>无效的市场源地址</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="../../i18n.py" line="102"/>
+      <source>该市场源已存在</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="../../i18n.py" line="103"/>
+      <source>不能卸载官方功能包</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="../../i18n.py" line="104"/>
+      <source>无效的功能包 ID：{packId}</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="../../i18n.py" line="105"/>
+      <source>功能包 ID 与官方功能包冲突：{packId}</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="../../i18n.py" line="106"/>
+      <source>功能包需要 Ghost Downloader ≥ {version}</source>
+      <translation type="unfinished"/>
+    </message>
+    <message>
+      <location filename="../../i18n.py" line="107"/>
+      <source>缺少依赖功能包：{deps}</source>
+      <translation>Thiếu gói phụ thuộc: {deps}</translation>
+    </message>
+    <message>
+      <location filename="../../i18n.py" line="108"/>
+      <source>未提供功能包仓库地址</source>
+      <translation>Không có URL kho lưu trữ gói tính năng nào được cung cấp</translation>
+    </message>
+    <message>
+      <location filename="../../i18n.py" line="109"/>
+      <source>无法获取功能包介绍</source>
+      <translation>Không thể tải mô tả gói tính năng</translation>
     </message>
     <message>
       <location filename="../../../features/bittorrent_pack/i18n.py" line="3"/>
@@ -5877,38 +6564,38 @@ Dữ liệu sẽ được sao chép sang vị trí mới và ứng dụng sẽ t
       <translation>Không có tác vụ hoàn thành</translation>
     </message>
     <message>
-      <location filename="../../view/pages/task_page.py" line="789"/>
+      <location filename="../../view/pages/task_page.py" line="792"/>
       <source>校验失败</source>
       <translation>Xác minh mã kiểm tra thất bại</translation>
     </message>
     <message>
-      <location filename="../../view/pages/task_page.py" line="886"/>
+      <location filename="../../view/pages/task_page.py" line="889"/>
       <source>无法移到回收站</source>
       <translation>Không thể chuyển vào Thùng rác</translation>
     </message>
     <message>
-      <location filename="../../view/pages/task_page.py" line="887"/>
+      <location filename="../../view/pages/task_page.py" line="890"/>
       <source>旧文件已保留，新文件另存为 {0}</source>
       <translation>Đã giữ tệp cũ, lưu tệp mới thành {0}</translation>
     </message>
     <message>
-      <location filename="../../view/pages/task_page.py" line="895"/>
+      <location filename="../../view/pages/task_page.py" line="898"/>
       <source>无法修改任务</source>
       <translation>Không thể sửa tác vụ</translation>
     </message>
     <message>
-      <location filename="../../view/pages/task_page.py" line="906"/>
+      <location filename="../../view/pages/task_page.py" line="909"/>
       <source>文件删除受限</source>
       <translation>Thao tác tệp bị hạn chế</translation>
     </message>
     <message>
-      <location filename="../../view/pages/task_page.py" line="907"/>
+      <location filename="../../view/pages/task_page.py" line="910"/>
       <source>macOS 阻止了文件删除，请在 系统设置 &gt; 隐私与安全性 &gt; 完全磁盘访问权限 中添加 Ghost Downloader</source>
       <translation>macOS đã chặn xóa tệp, vui lòng thêm Ghost Downloader vào
 Cài đặt hệ thống &gt; Quyền riêng tư &amp; Bảo mật &gt; Quyền truy cập toàn bộ ổ đĩa</translation>
     </message>
     <message>
-      <location filename="../../view/pages/task_page.py" line="912"/>
+      <location filename="../../view/pages/task_page.py" line="915"/>
       <source>前往设置</source>
       <translation>Mở Cài đặt</translation>
     </message>
@@ -6029,18 +6716,18 @@ Cài đặt hệ thống &gt; Quyền riêng tư &amp; Bảo mật &gt; Quyền 
       <translation>Đang chờ kiểm tra</translation>
     </message>
     <message>
-      <location filename="../../../features/bittorrent_pack/android.py" line="42"/>
-      <location filename="../../../features/ed2k_pack/android.py" line="47"/>
+      <location filename="../../../features/bittorrent_pack/android.py" line="51"/>
+      <location filename="../../../features/ed2k_pack/android.py" line="63"/>
       <source>做种中</source>
       <translation>Đang seed</translation>
     </message>
     <message>
-      <location filename="../../../features/m3u8_pack/android.py" line="110"/>
+      <location filename="../../../features/m3u8_pack/android.py" line="164"/>
       <source>等待中</source>
       <translation>Đang chờ</translation>
     </message>
     <message>
-      <location filename="../../../features/m3u8_pack/android.py" line="110"/>
+      <location filename="../../../features/m3u8_pack/android.py" line="164"/>
       <source>录制中</source>
       <translation>Đang ghi hình</translation>
     </message>
@@ -6146,27 +6833,32 @@ Cài đặt hệ thống &gt; Quyền riêng tư &amp; Bảo mật &gt; Quyền 
     <name>TrackBar</name>
     <message>
       <location filename="../../view/components/track_bar.py" line="96"/>
-      <location filename="../../../features/bili_pack/android.py" line="128"/>
-      <location filename="../../../features/m3u8_pack/android.py" line="40"/>
-      <location filename="../../../features/yt_dlp_pack/android.py" line="50"/>
+      <location filename="../../../features/bili_pack/android.py" line="134"/>
+      <location filename="../../../features/m3u8_pack/android.py" line="104"/>
+      <location filename="../../../features/yt_dlp_pack/android.py" line="93"/>
       <source>视频</source>
       <translation>Tải video</translation>
     </message>
     <message>
       <location filename="../../view/components/track_bar.py" line="98"/>
-      <location filename="../../../features/bili_pack/android.py" line="135"/>
-      <location filename="../../../features/m3u8_pack/android.py" line="51"/>
-      <location filename="../../../features/yt_dlp_pack/android.py" line="57"/>
+      <location filename="../../../features/bili_pack/android.py" line="141"/>
+      <location filename="../../../features/m3u8_pack/android.py" line="112"/>
+      <location filename="../../../features/yt_dlp_pack/android.py" line="100"/>
       <source>音频</source>
       <translation>Tải âm thanh</translation>
     </message>
     <message>
       <location filename="../../view/components/track_bar.py" line="100"/>
+      <location filename="../../../features/bili_pack/android.py" line="158"/>
+      <location filename="../../../features/m3u8_pack/android.py" line="122"/>
+      <location filename="../../../features/yt_dlp_pack/android.py" line="119"/>
       <source>字幕</source>
       <translation>Tải phụ đề</translation>
     </message>
     <message>
       <location filename="../../view/components/track_bar.py" line="102"/>
+      <location filename="../../../features/bili_pack/android.py" line="167"/>
+      <location filename="../../../features/yt_dlp_pack/android.py" line="128"/>
       <source>封面</source>
       <translation>Tải ảnh bìa</translation>
     </message>
@@ -6174,12 +6866,12 @@ Cài đặt hệ thống &gt; Quyền riêng tư &amp; Bảo mật &gt; Quyền 
   <context>
     <name>TrackerCard</name>
     <message>
-      <location filename="../../../features/bittorrent_pack/detail_cards.py" line="100"/>
+      <location filename="../../../features/bittorrent_pack/detail_cards.py" line="101"/>
       <source>Tracker</source>
       <translation>Tracker</translation>
     </message>
     <message>
-      <location filename="../../../features/bittorrent_pack/detail_cards.py" line="104"/>
+      <location filename="../../../features/bittorrent_pack/detail_cards.py" line="103"/>
       <source>地址</source>
       <translation>Địa chỉ</translation>
     </message>
@@ -6189,52 +6881,52 @@ Cài đặt hệ thống &gt; Quyền riêng tư &amp; Bảo mật &gt; Quyền 
       <translation>Trạng thái</translation>
     </message>
     <message>
-      <location filename="../../../features/bittorrent_pack/detail_cards.py" line="104"/>
+      <location filename="../../../features/bittorrent_pack/detail_cards.py" line="105"/>
       <source>做种</source>
       <translation>Seed</translation>
     </message>
     <message>
-      <location filename="../../../features/bittorrent_pack/detail_cards.py" line="104"/>
+      <location filename="../../../features/bittorrent_pack/detail_cards.py" line="106"/>
       <source>下载</source>
       <translation>Tải xuống</translation>
     </message>
     <message>
-      <location filename="../../../features/bittorrent_pack/detail_cards.py" line="104"/>
+      <location filename="../../../features/bittorrent_pack/detail_cards.py" line="107"/>
       <source>Peer</source>
       <translation>Peer</translation>
     </message>
     <message>
-      <location filename="../../../features/bittorrent_pack/detail_cards.py" line="106"/>
+      <location filename="../../../features/bittorrent_pack/detail_cards.py" line="111"/>
       <source>任务运行时显示</source>
       <translation>Hiển thị khi tác vụ đang chạy</translation>
     </message>
     <message>
-      <location filename="../../../features/bittorrent_pack/detail_cards.py" line="129"/>
+      <location filename="../../../features/bittorrent_pack/detail_cards.py" line="127"/>
       <source>工作中</source>
       <translation>Đang hoạt động</translation>
     </message>
     <message>
-      <location filename="../../../features/bittorrent_pack/detail_cards.py" line="130"/>
+      <location filename="../../../features/bittorrent_pack/detail_cards.py" line="128"/>
       <source>更新中</source>
       <translation>Đang cập nhật</translation>
     </message>
     <message>
-      <location filename="../../../features/bittorrent_pack/detail_cards.py" line="131"/>
+      <location filename="../../../features/bittorrent_pack/detail_cards.py" line="129"/>
       <source>未联系</source>
       <translation>Chưa liên hệ</translation>
     </message>
     <message>
-      <location filename="../../../features/bittorrent_pack/detail_cards.py" line="132"/>
+      <location filename="../../../features/bittorrent_pack/detail_cards.py" line="130"/>
       <source>出错</source>
       <translation>Lỗi</translation>
     </message>
     <message>
-      <location filename="../../../features/bittorrent_pack/detail_cards.py" line="133"/>
+      <location filename="../../../features/bittorrent_pack/detail_cards.py" line="131"/>
       <source>已禁用</source>
       <translation>Đã tắt</translation>
     </message>
     <message>
-      <location filename="../../../features/bittorrent_pack/detail_cards.py" line="135"/>
+      <location filename="../../../features/bittorrent_pack/detail_cards.py" line="133"/>
       <source>{0}：{1}</source>
       <translation>{0}: {1}</translation>
     </message>
@@ -6351,7 +7043,7 @@ Các bước sau sẽ giúp bạn thiết lập nhanh những tùy chọn cơ b�
   <context>
     <name>YouTubePack</name>
     <message>
-      <location filename="../../../features/yt_dlp_pack/pack.py" line="87"/>
+      <location filename="../../../features/yt_dlp_pack/pack.py" line="85"/>
       <source>YouTube 视频</source>
       <translation>Video YouTube</translation>
     </message>
@@ -6425,39 +7117,44 @@ Các bước sau sẽ giúp bạn thiết lập nhanh những tùy chọn cơ b�
       <translation>Nhúng mốc chương vào tệp sau khi tải xong</translation>
     </message>
     <message>
-      <location filename="../../../features/yt_dlp_pack/setting_cards.py" line="23"/>
+      <location filename="../../../features/yt_dlp_pack/setting_cards.py" line="30"/>
+      <source>安装浏览器扩展后，下载 YouTube 视频时会自动携带登录信息，无需手动操作。
+如需手动导入，支持粘贴 Netscape 格式 cookies.txt（推荐在无痕窗口登录 YouTube，访问 youtube.com/robots.txt 后导出并立即关闭无痕窗口），或在 F12 Network 中复制 youtube.com 请求的 Cookie 请求头。</source>
+      <translation>Sau khi cài đặt tiện ích mở rộng trình duyệt, thông tin đăng nhập sẽ tự động được thêm vào khi tải video YouTube xuống, không cần can thiệp thủ công.
+Để nhập thủ công, bạn có thể dán tệp cookies.txt định dạng Netscape (nên đăng nhập vào YouTube trong cửa sổ ẩn danh, truy cập youtube.com/robots.txt, xuất tệp và sau đó đóng cửa sổ ẩn danh ngay lập tức), hoặc sao chép tiêu đề yêu cầu cookie từ youtube.com bằng phím F12 Network.</translation>
+    </message>
+    <message>
+      <location filename="../../../features/yt_dlp_pack/setting_cards.py" line="61"/>
+      <source>Cookie 无效</source>
+      <translation>Cookie không hợp lệ</translation>
+    </message>
+    <message>
+      <location filename="../../../features/yt_dlp_pack/setting_cards.py" line="79"/>
       <source>YouTube Cookie</source>
       <translation>Cookie YouTube</translation>
     </message>
     <message>
-      <location filename="../../../features/yt_dlp_pack/setting_cards.py" line="28"/>
+      <location filename="../../../features/yt_dlp_pack/setting_cards.py" line="84"/>
       <source>导入</source>
       <translation>Nhập</translation>
     </message>
     <message>
-      <location filename="../../../features/yt_dlp_pack/setting_cards.py" line="33"/>
+      <location filename="../../../features/yt_dlp_pack/setting_cards.py" line="89"/>
       <source>清除 Cookie</source>
       <translation>Xóa Cookie</translation>
     </message>
     <message>
-      <location filename="../../../features/yt_dlp_pack/setting_cards.py" line="52"/>
+      <location filename="../../../features/yt_dlp_pack/setting_cards.py" line="108"/>
       <source>已导入</source>
       <translation>Đã nhập</translation>
     </message>
     <message>
-      <location filename="../../../features/yt_dlp_pack/setting_cards.py" line="53"/>
+      <location filename="../../../features/yt_dlp_pack/setting_cards.py" line="109"/>
       <source>下载需要登录的内容时需要 Cookie，推荐通过浏览器扩展自动导入</source>
       <translation>Cần có Cookie để tải nội dung yêu cầu đăng nhập, khuyên dùng tiện ích trình duyệt để tự động nhập</translation>
     </message>
     <message>
-      <location filename="../../../features/yt_dlp_pack/setting_cards.py" line="76"/>
-      <source>安装浏览器扩展后，下载 YouTube 视频时会自动携带登录信息，无需手动操作。
-如需手动导入：打开 YouTube 并登录，按 F12 打开开发者工具，在 Network 标签中找到任意请求，复制其 Cookie 请求头的值并粘贴到下方。</source>
-      <translation>Khi đã cài tiện ích trình duyệt, thông tin đăng nhập sẽ tự động gửi kèm khi tải video YouTube mà không cần làm thủ công.
-Nếu muốn nhập thủ công: Mở YouTube và đăng nhập, nhấn F12 mở DevTools, vào tab Network, chọn một yêu cầu bất kỳ rồi sao chép giá trị Cookie dán vào đây.</translation>
-    </message>
-    <message>
-      <location filename="../../../features/yt_dlp_pack/setting_cards.py" line="71"/>
+      <location filename="../../../features/yt_dlp_pack/setting_cards.py" line="26"/>
       <source>导入 YouTube Cookie</source>
       <translation>Nhập Cookie YouTube</translation>
     </message>
@@ -6471,29 +7168,35 @@ Nếu muốn nhập thủ công: Mở YouTube và đăng nhập, nhấn F12 mở
       <source>嵌入元数据</source>
       <translation>Nhúng siêu dữ liệu</translation>
     </message>
+    <message>
+      <location filename="../../../features/yt_dlp_pack/android.py" line="283"/>
+      <location filename="../../../features/yt_dlp_pack/setting_cards.py" line="62"/>
+      <source>未检测到有效的 YouTube 登录态（需包含 LOGIN_INFO 与 SAPISID），请重新复制后粘贴</source>
+      <translation>Không tìm thấy thông tin đăng nhập YouTube hợp lệ (phải bao gồm LOGIN_INFO và SAPISID). Vui lòng sao chép và dán lại</translation>
+    </message>
   </context>
   <context>
     <name>YtDlpDraftCard</name>
     <message>
-      <location filename="../../../features/yt_dlp_pack/android.py" line="64"/>
+      <location filename="../../../features/yt_dlp_pack/android.py" line="110"/>
       <location filename="../../../features/yt_dlp_pack/cards.py" line="249"/>
       <source>音频语言</source>
       <translation>Ngôn ngữ âm thanh</translation>
     </message>
     <message>
-      <location filename="../../../features/yt_dlp_pack/android.py" line="29"/>
+      <location filename="../../../features/yt_dlp_pack/android.py" line="76"/>
       <location filename="../../../features/yt_dlp_pack/cards.py" line="260"/>
       <source>最佳画质</source>
       <translation>Hình ảnh tốt nhất</translation>
     </message>
     <message>
-      <location filename="../../../features/yt_dlp_pack/android.py" line="30"/>
+      <location filename="../../../features/yt_dlp_pack/android.py" line="77"/>
       <location filename="../../../features/yt_dlp_pack/cards.py" line="261"/>
       <source>最佳音质</source>
       <translation>Âm thanh tốt nhất</translation>
     </message>
     <message>
-      <location filename="../../../features/yt_dlp_pack/android.py" line="73"/>
+      <location filename="../../../features/yt_dlp_pack/android.py" line="121"/>
       <location filename="../../../features/yt_dlp_pack/cards.py" line="434"/>
       <source>自动</source>
       <translation>tự động</translation>
@@ -6504,6 +7207,7 @@ Nếu muốn nhập thủ công: Mở YouTube và đăng nhập, nhấn F12 mở
       <translation>Cắt đoạn</translation>
     </message>
     <message>
+      <location filename="../../../features/yt_dlp_pack/android.py" line="40"/>
       <location filename="../../../features/yt_dlp_pack/cards.py" line="288"/>
       <source>选择视频</source>
       <translation>Chọn video</translation>
@@ -6532,26 +7236,31 @@ Nếu muốn nhập thủ công: Mở YouTube và đăng nhập, nhấn F12 mở
       <translation>{0} video · {1}</translation>
     </message>
     <message>
+      <location filename="../../../features/yt_dlp_pack/android.py" line="28"/>
       <location filename="../../../features/yt_dlp_pack/cards.py" line="38"/>
       <source>提取信息</source>
       <translation>Đang trích xuất thông tin</translation>
     </message>
     <message>
+      <location filename="../../../features/yt_dlp_pack/android.py" line="30"/>
       <location filename="../../../features/yt_dlp_pack/cards.py" line="40"/>
       <source>下载视频</source>
       <translation>Đang tải video</translation>
     </message>
     <message>
+      <location filename="../../../features/yt_dlp_pack/android.py" line="30"/>
       <location filename="../../../features/yt_dlp_pack/cards.py" line="40"/>
       <source>下载音频</source>
       <translation>Đang tải âm thanh</translation>
     </message>
     <message>
+      <location filename="../../../features/yt_dlp_pack/android.py" line="32"/>
       <location filename="../../../features/yt_dlp_pack/cards.py" line="42"/>
       <source>合并</source>
       <translation>Đang ghép nối</translation>
     </message>
     <message>
+      <location filename="../../../features/yt_dlp_pack/android.py" line="34"/>
       <location filename="../../../features/yt_dlp_pack/cards.py" line="44"/>
       <source>下载字幕</source>
       <translation>Đang tải phụ đề</translation>

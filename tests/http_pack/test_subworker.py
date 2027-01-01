@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import asyncio
+from contextlib import suppress
 import gzip
 from pathlib import Path
 from struct import pack
@@ -39,6 +40,7 @@ def buildFullBodyHandler(content: bytes):
     return handler
 
 
+@pytest.mark.asyncio(loop_factories=["asyncio", "uvloop"])
 @pytest.mark.parametrize("subworkerCount", [1, 2, 10])
 async def test_run_writes_served_file(startServer, tmp_path, subworkerCount):
     content = buildFileContent(1000)
@@ -106,7 +108,7 @@ async def test_finish_keeps_received_stream_as_file(startServer, tmp_path):
                            canUseRangeRequests=False)
     run = asyncio.create_task(runStep(step))
     path = tmp_path / "test.bin"
-    while not path.exists() or path.stat().st_size == 0:
+    while step.receivedBytes == 0:
         await asyncio.sleep(0.01)
 
     step.finish()
@@ -130,15 +132,15 @@ async def test_run_falls_back_when_range_is_ignored(startServer, tmp_path):
 
 async def test_run_sends_user_agent_on_every_request(startServer, tmp_path):
     userAgents = []
-    content = buildFileContent(100)
-    handler = buildRangeHandler(content)
+    content = buildFileContent(40_000)
+    handler = buildSlowHandler(content)
 
     async def recording(request):
         userAgents.append(request.headers.get("User-Agent"))
         return await handler(request)
 
     url = await startServer(recording)
-    task, step = buildStep(url, tmp_path, fileSize=100, subworkerCount=2, userAgent="GhostTest/1.0")
+    task, step = buildStep(url, tmp_path, fileSize=len(content), subworkerCount=2, userAgent="GhostTest/1.0")
 
     await runStep(step)
 
@@ -188,6 +190,7 @@ async def test_run_splits_slow_range_when_another_finishes(startServer, tmp_path
     assert len(ranges) > 2
 
 
+@pytest.mark.asyncio(loop_factories=["asyncio", "uvloop"])
 async def test_resume_requests_only_missing_bytes(startServer, tmp_path):
     content = buildFileContent(1000)
     ranges = []
@@ -324,10 +327,10 @@ async def test_run_writes_original_bytes_when_range_total_disagrees(startServer,
 
 
 async def test_run_sends_one_request_per_subworker(startServer, tmp_path):
-    content = buildFileContent(1000)
+    content = buildFileContent(40_000)
     ranges = []
-    url = await startServer(buildRangeRecorder(buildRangeHandler(content), ranges))
-    task, step = buildStep(url, tmp_path, fileSize=1000, subworkerCount=4)
+    url = await startServer(buildRangeRecorder(buildSlowHandler(content), ranges))
+    task, step = buildStep(url, tmp_path, fileSize=len(content), subworkerCount=4)
 
     await runStep(step)
 
@@ -479,7 +482,7 @@ async def test_run_does_not_truncate_existing_file_on_permanent_error(startServe
 
 
 async def test_run_stops_speed_up_when_server_rejects_new_connections(startServer, tmp_path):
-    # 自动加速约每 10 秒判定一次
+    # 自动加速约每 10 秒判定一次，24 MB 保证在精确 50ms 定时器的 Linux/macOS 上也越过第二次脉冲窗口
     content = buildFileContent(24 * 1024 * 1024)
     requestCount = rejectedCount = 0
 
@@ -506,26 +509,8 @@ async def test_run_stops_speed_up_when_server_rejects_new_connections(startServe
     await runStep(step)
 
     assert (tmp_path / "test.bin").read_bytes() == content
-    assert rejectedCount <= 4
-
-
-async def test_run_finishes_when_rejection_arrives_after_left_subworker_ends(startServer, tmp_path):
-    content = buildFileContent(20_000)
-    fullBody = buildFullBodyHandler(content)
-
-    async def slowRejection(request: web.Request) -> web.StreamResponse:
-        if "Range" not in request.headers:
-            return await fullBody(request)
-        await asyncio.sleep(0.3)
-        return web.Response(status=567, text="<html>blocked</html>")
-
-    url = await startServer(slowRejection)
-    task, step = buildStep(url, tmp_path, fileSize=len(content), subworkerCount=2)
-
-    async with asyncio.timeout(3):
-        await runStep(step)
-
-    assert (tmp_path / "test.bin").read_bytes() == content
+    assert step.isAccelerated is True
+    assert 0 < rejectedCount <= 4
 
 
 async def test_run_exits_subworker_absorbed_during_write(startServer, tmp_path, monkeypatch):
@@ -607,7 +592,7 @@ async def test_run_keeps_progress_and_pausable_when_tail_subworker_gets_200(star
     assert fullGets == 1
 
 
-@pytest.mark.parametrize("lateStatus", [200, 403])
+@pytest.mark.parametrize("lateStatus", [200, 403, 567])
 async def test_run_ignores_error_from_subworker_absorbed_in_flight(startServer, tmp_path, lateStatus):
     content = buildFileContent(20_000)
     fullBody = buildFullBodyHandler(content)
@@ -615,7 +600,7 @@ async def test_run_ignores_error_from_subworker_absorbed_in_flight(startServer, 
     async def lateResponse(request: web.Request) -> web.StreamResponse:
         if "Range" not in request.headers:
             return await fullBody(request)
-        await asyncio.sleep(0.3)
+        await asyncio.sleep(0.2)
         if lateStatus == 200:
             return web.Response(status=200, body=content, headers={"Content-Length": str(len(content))})
         return web.Response(status=lateStatus, text="Forbidden")
@@ -762,3 +747,235 @@ async def test_run_single_byte_range_step_reads_only_one_byte(startServer, tmp_p
     await runStep(step)
 
     assert (tmp_path / "test.bin").read_bytes() == content[500:501]
+
+
+async def test_run_matches_emulation_from_header_user_agent(config, startServer, tmp_path):
+    content = buildFileContent(500)
+    seen: dict[str, str] = {}
+
+    async def recording(request: web.Request) -> web.StreamResponse:
+        seen.update({k.lower(): v for k, v in request.headers.items()})
+        return await buildRangeHandler(content)(request)
+
+    url = await startServer(recording)
+    chromeUa = (
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+        "(KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+    )
+    step = HttpTaskStep(
+        stepIndex=0, url=url, fileSize=500, subworkerCount=1,
+        canUseRangeRequests=True, headers={"user-agent": chromeUa},
+    )
+    task = HttpTask(name="test.bin", url=url, outputFolder=tmp_path, fileSize=500, steps=[step])
+    task.setStatus(TaskStatus.RUNNING)
+
+    await runStep(step)
+
+    assert (tmp_path / "test.bin").read_bytes() == content
+    assert seen["user-agent"] == chromeUa
+    assert '"Google Chrome";v="140"' in seen.get("sec-ch-ua", "")
+
+
+@pytest.mark.parametrize("clientProfile", ["raw", ""])
+async def test_run_overrides_browser_headers_when_user_agent_is_set(config, startServer, tmp_path, clientProfile):
+    content = buildFileContent(500)
+    seen: dict[str, str] = {}
+
+    async def recording(request: web.Request) -> web.StreamResponse:
+        seen.update({k.lower(): v for k, v in request.headers.items()})
+        return await buildRangeHandler(content)(request)
+
+    url = await startServer(recording)
+    step = HttpTaskStep(
+        stepIndex=0, url=url, fileSize=500, subworkerCount=1, canUseRangeRequests=True,
+        clientProfile=clientProfile, userAgent="pan.baidu.com",
+        headers={
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/140.0.0.0 Safari/537.36",
+            "sec-ch-ua": '"Google Chrome";v="140"',
+            "sec-ch-ua-mobile": "?0",
+            "cookie": "sid=abc",
+            "referer": "https://pan.baidu.com/",
+        },
+    )
+    task = HttpTask(name="test.bin", url=url, outputFolder=tmp_path, fileSize=500, steps=[step])
+    task.setStatus(TaskStatus.RUNNING)
+
+    await runStep(step)
+
+    assert (tmp_path / "test.bin").read_bytes() == content
+    assert seen["user-agent"] == "pan.baidu.com"
+    assert not any(k.startswith("sec-ch-ua") for k in seen)
+    assert seen["cookie"] == "sid=abc"
+    assert seen["referer"] == "https://pan.baidu.com/"
+
+
+async def test_run_strips_browser_ua_and_client_hints_when_profile_is_explicit(config, startServer, tmp_path):
+    content = buildFileContent(500)
+    seen: dict[str, str] = {}
+
+    async def recording(request: web.Request) -> web.StreamResponse:
+        seen.update({k.lower(): v for k, v in request.headers.items()})
+        return await buildRangeHandler(content)(request)
+
+    url = await startServer(recording)
+    step = HttpTaskStep(
+        stepIndex=0, url=url, fileSize=500, subworkerCount=1, canUseRangeRequests=True,
+        clientProfile="firefox",
+        headers={
+            "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/140.0.0.0 Safari/537.36",
+            "sec-ch-ua": '"Google Chrome";v="140"',
+            "cookie": "sid=abc",
+            "referer": "https://origin.example/",
+        },
+    )
+    task = HttpTask(name="test.bin", url=url, outputFolder=tmp_path, fileSize=500, steps=[step])
+    task.setStatus(TaskStatus.RUNNING)
+
+    await runStep(step)
+
+    assert (tmp_path / "test.bin").read_bytes() == content
+    assert "Firefox/" in seen["user-agent"]
+    assert not any(k.startswith("sec-ch-ua") for k in seen)
+    assert seen["cookie"] == "sid=abc"
+    assert seen["referer"] == "https://origin.example/"
+
+
+async def test_run_cancels_absorbed_subworker_without_waiting_for_slow_response(startServer, tmp_path):
+    content = buildFileContent(20_000)
+    fullBody = buildFullBodyHandler(content)
+    done = asyncio.Event()
+
+    async def slowSecondRange(request: web.Request) -> web.StreamResponse:
+        if "Range" not in request.headers:
+            return await fullBody(request)
+        with suppress(TimeoutError):
+            await asyncio.wait_for(done.wait(), timeout=10)
+        return await buildRangeHandler(content)(request)
+
+    url = await startServer(slowSecondRange)
+    task, step = buildStep(url, tmp_path, fileSize=len(content), subworkerCount=2)
+
+    try:
+        async with asyncio.timeout(2):
+            await runStep(step)
+    finally:
+        done.set()
+
+    assert (tmp_path / "test.bin").read_bytes() == content
+
+
+async def test_run_splits_slower_range_by_eta(config, startServer, tmp_path):
+    size = 3_000_000
+    third = size // 3
+    content = buildFileContent(size)
+    reassignedStarts: list[int] = []
+    reassigned = asyncio.Event()
+
+    async def unequalRanges(request: web.Request) -> web.StreamResponse:
+        if "Range" not in request.headers:
+            response = web.StreamResponse(status=200, headers={"Content-Length": str(size)})
+            await response.prepare(request)
+            await response.write(content[:third - 100_000])
+            await asyncio.sleep(3.3)
+            with suppress(ConnectionResetError):
+                await response.write(content[third - 100_000:])
+            return response
+
+        start = int(request.headers["Range"].removeprefix("bytes=").partition("-")[0])
+        if start == third:
+            # 先快下 350 KB 使剩余量小于 #2，随后停滞满 2 秒，验证按 ETA 优先拆分它而非按剩余字节拆 #2
+            response = web.StreamResponse(status=206, headers={
+                "Content-Range": f"bytes {start}-{size - 1}/{size}",
+                "Content-Length": str(size - start),
+            })
+            await response.prepare(request)
+            await response.write(content[start:start + 350_000])
+            with suppress(TimeoutError):
+                await asyncio.wait_for(reassigned.wait(), timeout=6)
+            with suppress(ConnectionResetError):
+                await response.write(content[start + 350_000:])
+            return response
+        if start == 2 * third:
+            # 剩余量大于 #1，但保持稳定出流
+            await asyncio.sleep(1.8)
+            response = web.StreamResponse(status=206, headers={
+                "Content-Range": f"bytes {start}-{size - 1}/{size}",
+                "Content-Length": str(size - start),
+            })
+            await response.prepare(request)
+            offset = start
+            while offset < size and not reassigned.is_set():
+                end = min(offset + 100_000, size)
+                with suppress(ConnectionResetError):
+                    await response.write(content[offset:end])
+                offset = end
+                await asyncio.sleep(0.5)
+            if offset < size:
+                with suppress(ConnectionResetError):
+                    await response.write(content[offset:])
+            return response
+
+        reassignedStarts.append(start)
+        reassigned.set()
+        return await buildRangeHandler(content)(request)
+
+    url = await startServer(unequalRanges)
+    task, step = buildStep(url, tmp_path, fileSize=size, subworkerCount=3)
+
+    try:
+        async with asyncio.timeout(10):
+            await runStep(step)
+    finally:
+        reassigned.set()
+
+    assert (tmp_path / "test.bin").read_bytes() == content
+    assert reassignedStarts and third < reassignedStarts[0] < 2 * third
+
+
+async def test_run_takes_over_stalled_tail_subworker(config, startServer, tmp_path):
+    size = 900_000
+    half = size // 2
+    content = buildFileContent(size)
+    tailInitial = 32_768
+    takeoverRanges: list[str] = []
+    done = asyncio.Event()
+
+    async def stalledTail(request: web.Request) -> web.StreamResponse:
+        if "Range" not in request.headers:
+            response = web.StreamResponse(status=200, headers={"Content-Length": str(size)})
+            await response.prepare(request)
+            # 维持出流并等到右侧尾段停滞满 5 秒后收尾触发接管
+            for offset in range(0, half, 75_000):
+                await response.write(content[offset:min(offset + 75_000, half)])
+                await asyncio.sleep(1.0)
+            with suppress(ConnectionResetError):
+                await response.write(content[half:])
+            return response
+
+        rangeHeader = request.headers["Range"]
+        start = int(rangeHeader.removeprefix("bytes=").partition("-")[0])
+        if start == half:
+            response = web.StreamResponse(status=206, headers={
+                "Content-Range": f"bytes {start}-{size - 1}/{size}",
+                "Content-Length": str(size - start),
+            })
+            await response.prepare(request)
+            await response.write(content[start:start + tailInitial])
+            with suppress(TimeoutError):
+                await asyncio.wait_for(done.wait(), timeout=30)
+            return response
+
+        takeoverRanges.append(rangeHeader)
+        return await buildRangeHandler(content)(request)
+
+    url = await startServer(stalledTail)
+    task, step = buildStep(url, tmp_path, fileSize=size, subworkerCount=2)
+
+    try:
+        async with asyncio.timeout(12):
+            await runStep(step)
+    finally:
+        done.set()
+
+    assert (tmp_path / "test.bin").read_bytes() == content
+    assert takeoverRanges == [f"bytes={half + tailInitial}-{size - 1}"]

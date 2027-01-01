@@ -23,8 +23,13 @@ desktopCfg = importlib.import_module("app.config.cfg")
 # 主题与语言在 Android 走 SharedPreferences（见 android/CLAUDE.md「Config 按消费者分路」）
 DESKTOP_ONLY = {
     ("Browser", "UrlSchemeRegistered"),
+    ("FeaturePack", "DisabledPacks"),
     ("GeneralDownload", "HistoryDownloadFolder"),
     ("GeneralDownload", "RecentFolders"),
+    ("Market", "AutoUpdate"),
+    ("Market", "Registries"),
+    ("Market", "ShowInNav"),
+    ("Market", "UseGitHubMirror"),
     ("Notice", "TaskPopupPlace"),
     ("Notice", "SoundEnabled"),
     ("Notice", "Style"),
@@ -34,6 +39,7 @@ DESKTOP_ONLY = {
     ("Personalization", "ShowDockIcon"),
     ("Personalization", "ShowDockSpeed"),
     ("Personalization", "ShowMenuBarSpeed"),
+    ("Personalization", "ShowTrayIcon"),
     ("Personalization", "ThemeMode"),
     ("Software", "AutoRun"),
     ("Software", "ClipboardIgnoredPacks"),
@@ -41,6 +47,7 @@ DESKTOP_ONLY = {
     ("Software", "ClipboardListener"),
     ("Software", "CloseMode"),
     ("Software", "Geometry"),
+    ("UI", "DraftPinned"),
     ("UI", "ExpandedSettingGroups"),
     ("UI", "SettingGroupOrder"),
 }
@@ -123,7 +130,7 @@ def test_load_every_pack_on_android(tmp_path):
 
     result = subprocess.run(
         [sys.executable, "-I", str(SCRIPT), str(tmp_path / "tree"), *packs],
-        capture_output=True, text=True, cwd=tmp_path,
+        capture_output=True, text=True, encoding="utf-8", errors="replace", cwd=tmp_path,
     )
 
     assert result.returncode == 0, result.stderr

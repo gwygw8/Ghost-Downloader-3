@@ -5,6 +5,7 @@ import asyncio
 import pytest
 from aiohttp import web
 
+from app.config.cfg import cfg
 from app.models.pack import PackServices
 from app.models.task import ResourceTaskOptions, TaskOptions
 from http_pack.pack import HttpPack
@@ -12,11 +13,6 @@ from http_pack.task import HttpTask
 from tests.helpers import buildFileContent, buildRangeHandler
 
 CONTENT = buildFileContent(1000)
-
-
-@pytest.fixture(params=["desktop", "android"])
-def engine(startEngine, request):
-    return startEngine(request.param)
 
 
 @pytest.fixture
@@ -66,3 +62,37 @@ async def test_parse_resource_with_size_sends_no_request(http, startServer):
 
     assert task.name == "a.zip"
     assert requests == []
+
+
+async def test_parse_applies_identity_preset_over_browser_headers(http, startServer, monkeypatch):
+    requests: list[web.Request] = []
+    url = await startServer(buildNamedHandler("preset.bin", requests))
+    monkeypatch.setattr(
+        cfg.identityPresets,
+        "value",
+        [{
+            "name": "LocalPreset",
+            "isEnabled": True,
+            "clientProfile": "raw",
+            "userAgent": "pan.baidu.com",
+            "hosts": ["127.0.0.1"],
+        }],
+    )
+    browserUa = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/140.0.0.0 Safari/537.36"
+
+    task = await http.parse(ResourceTaskOptions(
+        url=url,
+        headers={
+            "user-agent": browserUa,
+            "sec-ch-ua": '"Google Chrome";v="140"',
+            "cookie": "sid=xyz",
+        },
+        sourceUserAgent=browserUa,
+    ))
+
+    assert isinstance(task, HttpTask)
+    assert len(requests) == 1
+    seen = {k.lower(): v for k, v in requests[0].headers.items()}
+    assert seen["user-agent"] == "pan.baidu.com"
+    assert not any(k.startswith("sec-ch-ua") for k in seen)
+    assert seen["cookie"] == "sid=xyz"
